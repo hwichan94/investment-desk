@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-29T08:42:07.103118+09:00",
+  "generated_at": "2026-11-29T16:28:50.650162+09:00",
   "benchmark": "QQQ",
   "securities": {
     "AMZN": {
@@ -399,7 +399,7 @@
       "rsi_14": 42.320524,
       "sma_20": 195.297262,
       "sma_50": 218.091151,
-      "sma_200": 270.673298,
+      "sma_200": 270.673299,
       "above_sma_20": false,
       "above_sma_50": false,
       "above_sma_200": false,

@@ -4,11 +4,13 @@
   "discovered": 20,
   "created": [],
   "updated": [],
-  "unchanged": 20,
-  "locked": 0,
-  "locked_ids": [],
+  "unchanged": 19,
+  "locked": 1,
+  "locked_ids": [
+    "234316"
+  ],
   "failures": [],
-  "last_run_at": "2026-11-29T16:27:35.325687+09:00",
-  "last_success_at": "2026-11-29T16:27:35.325687+09:00",
+  "last_run_at": "2026-11-30T02:51:25.052607+09:00",
+  "last_success_at": "2026-11-30T02:51:25.052607+09:00",
   "consecutive_failures": 0
 }

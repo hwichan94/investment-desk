@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-30T09:16:45.809985+09:00",
+  "generated_at": "2026-11-30T17:34:33.527146+09:00",
   "as_of": "2026-11-30",
   "regime": "RISK_OFF",
   "score": -2,
@@ -12,11 +12,11 @@
   ],
   "components": {
     "vix": {
-      "as_of": "2026-11-27",
-      "price": 23.809999,
-      "sma_20": 23.821,
-      "sma_50": 19.4276,
-      "return_20d": 0.226056,
+      "as_of": "2026-11-30",
+      "price": 23.299999,
+      "sma_20": 23.9285,
+      "sma_50": 19.5962,
+      "return_20d": 0.101655,
       "reason": "vix mixed or insufficient directional signal"
     },
     "us_10y": {
@@ -29,11 +29,11 @@
     },
     "dollar": {
       "as_of": "2026-11-30",
-      "price": 104.079002,
-      "sma_20": 103.042451,
-      "sma_50": 102.28658,
-      "return_20d": 0.021584,
-      "reason": "Dollar index rising over 20 sessions (+2.2%)"
+      "price": 104.177002,
+      "sma_20": 103.047351,
+      "sma_50": 102.28854,
+      "return_20d": 0.022546,
+      "reason": "Dollar index rising over 20 sessions (+2.3%)"
     },
     "qqq": {
       "as_of": "2026-11-27",
@@ -63,7 +63,7 @@
       "as_of": "2026-11-27",
       "price": 104.0,
       "sma_20": 103.7415,
-      "sma_50": 103.094088,
+      "sma_50": 103.094089,
       "return_20d": 0.001732,
       "reason": "lqd mixed or insufficient directional signal"
     },

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-30T17:34:40.355485+09:00",
+  "generated_at": "2026-11-30T19:06:50.780153+09:00",
   "horizon_hours": 72,
   "portfolio": {
     "as_of": "2026-10-29",
@@ -749,6 +749,215 @@
   },
   "recent_analyses": [
     {
+      "post_id": "234465",
+      "analyzed_at": "2026-11-30T18:10:00+09:00",
+      "title": "레오폴드 AI 서한",
+      "author": "T3chfeed_테크피드",
+      "summary": "레오폴드 서한 관련 짧은 보충. 팔란티어가 프론티어 모델이 기업 노하우를 삼키는 과정의 걸림돌이 될 수 있으며 AIP로 오픈모델을 쓰는 비용·성능 사례를 공개한다고 주장한다. 팔란티어 실적에서 매출 확장이 기업의 프론티어 모델 기피 정도를 보여주는 지표일 수 있다는 의견이다.",
+      "relevance": "LOW",
+      "claims": [
+        {
+          "kind": "OPINION",
+          "text": "팔란티어 AIP는 'AI 주권' 수요를 받아 프론티어 모델의 기업 데이터 흡수를 방해한다",
+          "tickers": [
+            "PLTR"
+          ],
+          "verification": "NOT_APPLICABLE",
+          "evidence_url": null,
+          "evidence_note": null,
+          "due": null
+        }
+      ],
+      "thesis_impacts": [
+        {
+          "ticker": "PLTR",
+          "direction": "STRENGTHEN",
+          "magnitude": "LOW",
+          "rationale": "의견 수준이며 새 공식 데이터 없음. 다음 실적에서 매출·고객 수로 확인 필요."
+        }
+      ],
+      "new_candidates": [],
+      "portfolio_implication": "변경 없음. 의견 글이며 검증 가능한 사실 주장이 없다."
+    },
+    {
+      "post_id": "234443",
+      "analyzed_at": "2026-11-30T18:10:00+09:00",
+      "title": "레오폴드: 현재는 새로운 AI 수요 폭발의 폭풍전야다...?",
+      "author": "세상학개론 - 한정수 작가",
+      "summary": "레오폴드 아셴브레너(Situational Awareness LP) 3분기 투자자 서한 요약. 핵심 주장은 AI 랩 매출이 모델 역량 개선 속도에 비례하며 월가 2027 전망은 역량 성장 0.3~0.6배만 반영한다는 것, 랩 내부 토큰 사용량이 월 약 2배씩 증가하며 외부 수요를 선행한다는 것이다. 대규모 일관 연산 인프라 임대가는 상승하고 네오클라우드는 가동·계약 용량의 1.0~1.2배로 거래되어 전력 자산이 저평가라는 해석을 전한다. 작가는 숏 결론은 과격하다고 걸러 듣고 서한 전체를 확인하라고 권한다. 앤트로픽 암호해독 돌파구 소문은 RSA 관련일 가능성이 높고 비트코인 ECC까지는 아닐 것이라 본다.",
+      "relevance": "MEDIUM",
+      "claims": [
+        {
+          "kind": "FACT",
+          "text": "SALP 3분기 서한(167쪽) 발행, 랩 직원 토큰 사용량 월 약 2배 증가, 앤트로픽 내부 연산 15% 배분 등",
+          "tickers": [],
+          "verification": "UNVERIFIED",
+          "evidence_url": null,
+          "evidence_note": "서한 원문 비공개·미확인. 검색은 13F만 확인.",
+          "due": null
+        },
+        {
+          "kind": "FACT",
+          "text": "SALP가 네오클라우드(코어위브·네비우스·아이렌)를 비대칭 기회 섹터로 평가",
+          "tickers": [
+            "CRWV"
+          ],
+          "verification": "CONFLICT",
+          "evidence_url": "https://fourweekmba.com/ai-situational-awareness-sold-8-8b-of-ai-stocks-exited-micron/",
+          "evidence_note": "Q3 13F(2026-09-30 기준) 보도에 따르면 SALP는 CoreWeave·Nebius·Micron·TSMC를 전량 청산하고 IREN을 94% 축소, 13F 평가액 약 $20.2B→$1.58B. 서한의 의견과 실제 보유가 다르며 서한이 현재 포지션을 반영하는지 불명.",
+          "due": null
+        },
+        {
+          "kind": "FACT",
+          "text": "앤트로픽 암호해독 돌파구 소문, MIT 워크숍 발표, 월요일 공개 발표 예상",
+          "tickers": [],
+          "verification": "UNVERIFIED",
+          "evidence_url": null,
+          "evidence_note": "검색으로 확인하지 못함.",
+          "due": null
+        },
+        {
+          "kind": "PREDICTION",
+          "text": "2027년 AI 역량 성장이 평년의 3배(서한), 중간 어디쯤이 현실적(작가)",
+          "tickers": [],
+          "verification": "NOT_APPLICABLE",
+          "evidence_url": null,
+          "evidence_note": null,
+          "due": "2027-12-31"
+        },
+        {
+          "kind": "OPINION",
+          "text": "AI 수요 폭발로 연산력·전력 공급 부족이 더 커진다",
+          "tickers": [
+            "NVDA",
+            "AVGO",
+            "VRT"
+          ],
+          "verification": "NOT_APPLICABLE",
+          "evidence_url": null,
+          "evidence_note": null,
+          "due": null
+        }
+      ],
+      "thesis_impacts": [
+        {
+          "ticker": "NVDA",
+          "direction": "STRENGTHEN",
+          "magnitude": "LOW",
+          "rationale": "수요 가속 의견은 우호적이나 비공개 서한 기반이고 SALP의 실제 포지션 축소와 상충해 신뢰도 낮음."
+        },
+        {
+          "ticker": "VRT",
+          "direction": "STRENGTHEN",
+          "magnitude": "LOW",
+          "rationale": "전력·연산 공급 부족 서술은 전력·냉각 수요에 우호적이나 공식 KPI 확인 아님."
+        }
+      ],
+      "new_candidates": [],
+      "portfolio_implication": "변경 없음. 단일 비공개 서한의 2차 요약이며 핵심 FACT가 미확인이거나 13F와 상충한다. 점수·목표 비중 변경 근거 불충분."
+    },
+    {
+      "post_id": "234431",
+      "analyzed_at": "2026-11-30T18:10:00+09:00",
+      "title": "🎓11월 4주차 유튜브 라이브(11.29)",
+      "author": "세상학개론 - 한정수 작가",
+      "summary": "11/29 일요 라이브 녹화본 정리. 작가는 변동성 장세에도 AI 장기 확신이 더 커졌다고 하며 내년 하반기 인플레 둔화와 2027년 새 AI 시장 개방을 기대한다. 프론티어 랩 내부 토큰 사용량 재급증을 선행지표로 본다. 아이렌(IREN)·네오클라우드 중심 개인 보유 이야기가 대부분이며 매수·매도 추천은 하지 않는다고 반복한다. 엔비디아 선행 PER 8배, 하이닉스·마이크론 1~2배 등 밸류에이션 수치를 제시하나 출처는 없다.",
+      "relevance": "MEDIUM",
+      "claims": [
+        {
+          "kind": "FACT",
+          "text": "중국 국무원이 장중 이례적으로 증시 안정·유동성 공급을 언급, 나스닥 골든드래곤 지수 약 15% 반등",
+          "tickers": [],
+          "verification": "UNVERIFIED",
+          "evidence_url": null,
+          "evidence_note": "WebSearch로 2026-11 국무원 성명·15% 반등을 확인하지 못함. 날짜 미상의 SCMP/iTiger 기사에서 국무원 증시안정 메커니즘 언급과 골든드래곤 +1.67%만 확인되어 15%와 불일치 가능.",
+          "due": null
+        },
+        {
+          "kind": "FACT",
+          "text": "네비우스·코어위브가 월요일부터 나스닥 지수에서 제외된다는 이야기, 아이렌 MSCI 미드캡→스몰캡 이동",
+          "tickers": [
+            "CRWV"
+          ],
+          "verification": "UNVERIFIED",
+          "evidence_url": null,
+          "evidence_note": "검색 결과는 2026-06 나스닥100 편입(CoreWeave, Nebius)만 확인. 12월 제외·MSCI 변경은 공식 공지 못 찾음(Nasdaq/MSCI 공지 직접 열람 불가).",
+          "due": null
+        },
+        {
+          "kind": "FACT",
+          "text": "엔비디아 선행 PER 약 8배, SK하이닉스·마이크론 1~2배(0.87배)",
+          "tickers": [
+            "NVDA"
+          ],
+          "verification": "UNVERIFIED",
+          "evidence_url": null,
+          "evidence_note": "출처·산식 없음. 하이닉스·마이크론 1배 이하 PER는 비정상적으로 낮아 컨센서스 가정 확인 전에는 사용 불가.",
+          "due": null
+        },
+        {
+          "kind": "FACT",
+          "text": "신용스프레드·CDS 프리미엄이 코어위브·오라클 주가를 따라 상승",
+          "tickers": [
+            "ORCL",
+            "CRWV"
+          ],
+          "verification": "UNVERIFIED",
+          "evidence_url": null,
+          "evidence_note": "공식 자료 미확인. data/market/regime.json의 credit 지표만 참고 가능.",
+          "due": null
+        },
+        {
+          "kind": "PREDICTION",
+          "text": "2027년 AI 새 시장이 더 크고 빠르게 열리고 내년 하반기부터 인플레가 하락 추세",
+          "tickers": [],
+          "verification": "NOT_APPLICABLE",
+          "evidence_url": null,
+          "evidence_note": null,
+          "due": "2027-12-31"
+        },
+        {
+          "kind": "OPINION",
+          "text": "프론티어 랩 내부 토큰 사용량 재증가가 AI 반등의 핵심 선행지표",
+          "tickers": [
+            "NVDA",
+            "AVGO"
+          ],
+          "verification": "NOT_APPLICABLE",
+          "evidence_url": null,
+          "evidence_note": null,
+          "due": null
+        },
+        {
+          "kind": "OPINION",
+          "text": "네오클라우드 중 코어위브보다 아이렌·네비우스가 재무 안정성이 높다",
+          "tickers": [
+            "CRWV"
+          ],
+          "verification": "NOT_APPLICABLE",
+          "evidence_url": null,
+          "evidence_note": null,
+          "due": null
+        }
+      ],
+      "thesis_impacts": [
+        {
+          "ticker": "NVDA",
+          "direction": "NEUTRAL",
+          "magnitude": "LOW",
+          "rationale": "AI 수요 확신 서술이며 새 공식 수치 없음. 의회 청문 관련 언급도 헤드라인 수준."
+        },
+        {
+          "ticker": "AVGO",
+          "direction": "NEUTRAL",
+          "magnitude": "LOW",
+          "rationale": "프론티어 랩 수요 낙관론은 간접적이며 근거가 의견 수준."
+        }
+      ],
+      "new_candidates": [],
+      "portfolio_implication": "변경 없음. 개인 포트폴리오 서술·낙관론 위주이고 FACT는 미확인이다. 작가 자신이 평단 대비 손실 중이며 상관집중(AI CAPEX) 관점에서 신규 위험 추가 근거가 되지 않는다."
+    },
+    {
       "post_id": "234295",
       "analyzed_at": "2026-11-30T10:30:00+09:00",
       "title": "반등이 계속될까? 이번 주 봐야하는 것들 | 11-30 미국 시황 정리",
@@ -973,6 +1182,48 @@
       "portfolio_implication": "변경 없음. 새 공식 실적·가이던스가 없고 시장 해석은 단일 의견이다. RISK_OFF(레짐 -2)·현금 0.8% 상태에서 급반등 추격은 근거가 안 된다. 거시 위험(금리·고용)은 신규 Tactical 크기 축소 근거로만 참고한다."
     },
     {
+      "post_id": "233965",
+      "analyzed_at": "2026-11-27T22:30:00+09:00",
+      "title": "일론 머스크, 스페이스X 주식 기부",
+      "author": "T3chfeed_테크피드",
+      "summary": "머스크의 스페이스X 주식 기부를 소유권 분산이라는 새로운 해자로 해석하고 테슬라를 AI/로보틱스 소유 수단으로 평가한다. 말미에 레버리지 경고(물타기 각오 없이는 금지)를 덧붙인다. 구체 수치·공식 근거는 거의 없다.",
+      "relevance": "LOW",
+      "claims": [
+        {
+          "kind": "FACT",
+          "text": "머스크가 스페이스X 주식을 기부한다는 구상을 밝힘",
+          "tickers": [
+            "TSLA"
+          ],
+          "verification": "UNVERIFIED",
+          "evidence_url": null,
+          "evidence_note": "본문에 기부 규모·조건 없음. 웹 검증 시도 안 함(TSLA thesis와 직접 무관한 SpaceX 이슈, 공식 출처 불명).",
+          "due": null
+        },
+        {
+          "kind": "OPINION",
+          "text": "주식 기부가 새로운 해자·운동이 될 수 있다 / 레버리지는 지양",
+          "tickers": [
+            "TSLA"
+          ],
+          "verification": "NOT_APPLICABLE",
+          "evidence_url": null,
+          "evidence_note": null,
+          "due": null
+        }
+      ],
+      "thesis_impacts": [
+        {
+          "ticker": "TSLA",
+          "direction": "NEUTRAL",
+          "magnitude": "LOW",
+          "rationale": "저자의 TSLA 선호 의견일 뿐 공식 실적·가이던스 근거 없음."
+        }
+      ],
+      "new_candidates": [],
+      "portfolio_implication": "변경 없음. 의견 위주이고 근거가 약하다. 레버리지 지양은 현 정책과 일치."
+    },
+    {
       "post_id": "233923",
       "analyzed_at": "2026-11-27T22:30:00+09:00",
       "title": "🎓11월 4주차 독서학개론 라이브 (26.11.26)",
@@ -983,6 +1234,88 @@
       "thesis_impacts": [],
       "new_candidates": [],
       "portfolio_implication": "변경 없음. 투자 내용 없음."
+    },
+    {
+      "post_id": "233973",
+      "analyzed_at": "2026-11-27T22:30:00+09:00",
+      "title": "🐹 AI 정리본: 하락장에서 살아남기",
+      "author": "세상학개론 - 한정수 작가",
+      "summary": "11/26 독서학개론 라이브 AI 정리본(AI 요약이라 오류 가능 명시). 저자는 이란 전쟁 장기화·금리 인상·AI 채권 발행·중간선거·NVDA 이슈의 복합 악재로 하락 깊이를 과소평가했다고 복기하며 네오클라우드(IREN -85%, NBIS -70%)의 큰 손실을 인정한다. 인플레 정점 통과, 2027년 3월 전후 인상 마무리, 반도체 저평가(샌디스크 선행 PER 1.87배 등)를 근거로 낙관하되 현금이 부족해 아쉽다고 한다. 장기 원칙은 변동성을 시간으로 녹이고 레버리지 회피.",
+      "relevance": "MEDIUM",
+      "claims": [
+        {
+          "kind": "FACT",
+          "text": "이번 분기 미국 GDP 성장률이 4%대",
+          "tickers": [],
+          "verification": "PARTIAL",
+          "evidence_url": null,
+          "evidence_note": "기존 분석(233780 등)에서 BEA 속보치 3.4%만 확인됨. 4%대는 미확인.",
+          "due": null
+        },
+        {
+          "kind": "FACT",
+          "text": "샌디스크 선행 PER 1.87배, 마이크론·NVDA 10배 이하, 월마트 40배",
+          "tickers": [
+            "NVDA"
+          ],
+          "verification": "UNVERIFIED",
+          "evidence_url": null,
+          "evidence_note": "선행 PER은 컨센서스 의존·2차 인용이며 공식 근거 없음. 시가 기준 자체 계산 시도 안 함.",
+          "due": null
+        },
+        {
+          "kind": "FACT",
+          "text": "10월 물가를 정점으로 인플레이션 정점 통과(월가 판단)",
+          "tickers": [],
+          "verification": "UNVERIFIED",
+          "evidence_url": null,
+          "evidence_note": "BLS CPI 원문 확인 시도 안 함(이번 루틴 범위 밖). 의견성 서술.",
+          "due": null
+        },
+        {
+          "kind": "FACT",
+          "text": "앤스로픽 관련 두 애널리스트 목표가 59달러 vs 92달러(블룸버그)",
+          "tickers": [],
+          "verification": "UNVERIFIED",
+          "evidence_url": null,
+          "evidence_note": "비상장사 밸류에이션 인용으로 공식 근거 없음.",
+          "due": null
+        },
+        {
+          "kind": "PREDICTION",
+          "text": "금리 인상이 2027년 3월 전후 마무리되고 강한 반등",
+          "tickers": [],
+          "verification": "NOT_APPLICABLE",
+          "evidence_url": null,
+          "evidence_note": null,
+          "due": "2027-03-31"
+        },
+        {
+          "kind": "OPINION",
+          "text": "장기투자·현금비중 조절, 레버리지 회피",
+          "tickers": [],
+          "verification": "NOT_APPLICABLE",
+          "evidence_url": null,
+          "evidence_note": null,
+          "due": null
+        }
+      ],
+      "thesis_impacts": [
+        {
+          "ticker": "NVDA",
+          "direction": "NEUTRAL",
+          "magnitude": "LOW",
+          "rationale": "저평가 주장은 컨센서스 기반 미검증. 기존 thesis 유지."
+        },
+        {
+          "ticker": "CRWV",
+          "direction": "WEAKEN",
+          "magnitude": "LOW",
+          "rationale": "네오클라우드(IREN·NBIS)의 -70~85% 하락은 센티먼트·자금조달 리스크 사례. CRWV는 후보 감시 유지, 공식 근거 없어 점수 변경 안 함."
+        }
+      ],
+      "new_candidates": [],
+      "portfolio_implication": "변경 없음. 강의 복기성 의견이며 RISK_OFF·네오클라우드 신규 위험 보류 판단과 일치한다."
     },
     {
       "post_id": "233913",
@@ -1041,48 +1374,6 @@
       "thesis_impacts": [],
       "new_candidates": [],
       "portfolio_implication": "변경 없음. 비보유 바이오 섹터 글이며 시황 인물 포지션 변화는 2차 미확인이라 RISK_OFF 판단을 바꾸지 않는다."
-    },
-    {
-      "post_id": "233965",
-      "analyzed_at": "2026-11-27T22:30:00+09:00",
-      "title": "일론 머스크, 스페이스X 주식 기부",
-      "author": "T3chfeed_테크피드",
-      "summary": "머스크의 스페이스X 주식 기부를 소유권 분산이라는 새로운 해자로 해석하고 테슬라를 AI/로보틱스 소유 수단으로 평가한다. 말미에 레버리지 경고(물타기 각오 없이는 금지)를 덧붙인다. 구체 수치·공식 근거는 거의 없다.",
-      "relevance": "LOW",
-      "claims": [
-        {
-          "kind": "FACT",
-          "text": "머스크가 스페이스X 주식을 기부한다는 구상을 밝힘",
-          "tickers": [
-            "TSLA"
-          ],
-          "verification": "UNVERIFIED",
-          "evidence_url": null,
-          "evidence_note": "본문에 기부 규모·조건 없음. 웹 검증 시도 안 함(TSLA thesis와 직접 무관한 SpaceX 이슈, 공식 출처 불명).",
-          "due": null
-        },
-        {
-          "kind": "OPINION",
-          "text": "주식 기부가 새로운 해자·운동이 될 수 있다 / 레버리지는 지양",
-          "tickers": [
-            "TSLA"
-          ],
-          "verification": "NOT_APPLICABLE",
-          "evidence_url": null,
-          "evidence_note": null,
-          "due": null
-        }
-      ],
-      "thesis_impacts": [
-        {
-          "ticker": "TSLA",
-          "direction": "NEUTRAL",
-          "magnitude": "LOW",
-          "rationale": "저자의 TSLA 선호 의견일 뿐 공식 실적·가이던스 근거 없음."
-        }
-      ],
-      "new_candidates": [],
-      "portfolio_implication": "변경 없음. 의견 위주이고 근거가 약하다. 레버리지 지양은 현 정책과 일치."
     },
     {
       "post_id": "234010",
@@ -1171,88 +1462,6 @@
       ],
       "new_candidates": [],
       "portfolio_implication": "변경 없음. 정책 개입은 단기 센티먼트 요인이며 공식 확인이 불완전하다. 저자도 두 조건 미충족을 명시. RISK_OFF 유지, Core 자동 조정 없음."
-    },
-    {
-      "post_id": "233973",
-      "analyzed_at": "2026-11-27T22:30:00+09:00",
-      "title": "🐹 AI 정리본: 하락장에서 살아남기",
-      "author": "세상학개론 - 한정수 작가",
-      "summary": "11/26 독서학개론 라이브 AI 정리본(AI 요약이라 오류 가능 명시). 저자는 이란 전쟁 장기화·금리 인상·AI 채권 발행·중간선거·NVDA 이슈의 복합 악재로 하락 깊이를 과소평가했다고 복기하며 네오클라우드(IREN -85%, NBIS -70%)의 큰 손실을 인정한다. 인플레 정점 통과, 2027년 3월 전후 인상 마무리, 반도체 저평가(샌디스크 선행 PER 1.87배 등)를 근거로 낙관하되 현금이 부족해 아쉽다고 한다. 장기 원칙은 변동성을 시간으로 녹이고 레버리지 회피.",
-      "relevance": "MEDIUM",
-      "claims": [
-        {
-          "kind": "FACT",
-          "text": "이번 분기 미국 GDP 성장률이 4%대",
-          "tickers": [],
-          "verification": "PARTIAL",
-          "evidence_url": null,
-          "evidence_note": "기존 분석(233780 등)에서 BEA 속보치 3.4%만 확인됨. 4%대는 미확인.",
-          "due": null
-        },
-        {
-          "kind": "FACT",
-          "text": "샌디스크 선행 PER 1.87배, 마이크론·NVDA 10배 이하, 월마트 40배",
-          "tickers": [
-            "NVDA"
-          ],
-          "verification": "UNVERIFIED",
-          "evidence_url": null,
-          "evidence_note": "선행 PER은 컨센서스 의존·2차 인용이며 공식 근거 없음. 시가 기준 자체 계산 시도 안 함.",
-          "due": null
-        },
-        {
-          "kind": "FACT",
-          "text": "10월 물가를 정점으로 인플레이션 정점 통과(월가 판단)",
-          "tickers": [],
-          "verification": "UNVERIFIED",
-          "evidence_url": null,
-          "evidence_note": "BLS CPI 원문 확인 시도 안 함(이번 루틴 범위 밖). 의견성 서술.",
-          "due": null
-        },
-        {
-          "kind": "FACT",
-          "text": "앤스로픽 관련 두 애널리스트 목표가 59달러 vs 92달러(블룸버그)",
-          "tickers": [],
-          "verification": "UNVERIFIED",
-          "evidence_url": null,
-          "evidence_note": "비상장사 밸류에이션 인용으로 공식 근거 없음.",
-          "due": null
-        },
-        {
-          "kind": "PREDICTION",
-          "text": "금리 인상이 2027년 3월 전후 마무리되고 강한 반등",
-          "tickers": [],
-          "verification": "NOT_APPLICABLE",
-          "evidence_url": null,
-          "evidence_note": null,
-          "due": "2027-03-31"
-        },
-        {
-          "kind": "OPINION",
-          "text": "장기투자·현금비중 조절, 레버리지 회피",
-          "tickers": [],
-          "verification": "NOT_APPLICABLE",
-          "evidence_url": null,
-          "evidence_note": null,
-          "due": null
-        }
-      ],
-      "thesis_impacts": [
-        {
-          "ticker": "NVDA",
-          "direction": "NEUTRAL",
-          "magnitude": "LOW",
-          "rationale": "저평가 주장은 컨센서스 기반 미검증. 기존 thesis 유지."
-        },
-        {
-          "ticker": "CRWV",
-          "direction": "WEAKEN",
-          "magnitude": "LOW",
-          "rationale": "네오클라우드(IREN·NBIS)의 -70~85% 하락은 센티먼트·자금조달 리스크 사례. CRWV는 후보 감시 유지, 공식 근거 없어 점수 변경 안 함."
-        }
-      ],
-      "new_candidates": [],
-      "portfolio_implication": "변경 없음. 강의 복기성 의견이며 RISK_OFF·네오클라우드 신규 위험 보류 판단과 일치한다."
     }
   ],
   "new_candidates": [],

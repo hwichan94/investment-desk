@@ -1,0 +1,68 @@
+{
+ "post_id": "234443",
+ "content_hash": "ba219cfc9ba500453b233ac09285730666b2f9ece59e4b72e383d25a713fe7d9",
+ "analyzed_at": "2026-11-30T18:10:00+09:00",
+ "title": "레오폴드: 현재는 새로운 AI 수요 폭발의 폭풍전야다...?",
+ "author": "세상학개론 - 한정수 작가",
+ "summary": "레오폴드 아셴브레너(Situational Awareness LP) 3분기 투자자 서한 요약. 핵심 주장은 AI 랩 매출이 모델 역량 개선 속도에 비례하며 월가 2027 전망은 역량 성장 0.3~0.6배만 반영한다는 것, 랩 내부 토큰 사용량이 월 약 2배씩 증가하며 외부 수요를 선행한다는 것이다. 대규모 일관 연산 인프라 임대가는 상승하고 네오클라우드는 가동·계약 용량의 1.0~1.2배로 거래되어 전력 자산이 저평가라는 해석을 전한다. 작가는 숏 결론은 과격하다고 걸러 듣고 서한 전체를 확인하라고 권한다. 앤트로픽 암호해독 돌파구 소문은 RSA 관련일 가능성이 높고 비트코인 ECC까지는 아닐 것이라 본다.",
+ "relevance": "MEDIUM",
+ "claims": [
+  {
+   "kind": "FACT",
+   "text": "SALP 3분기 서한(167쪽) 발행, 랩 직원 토큰 사용량 월 약 2배 증가, 앤트로픽 내부 연산 15% 배분 등",
+   "tickers": [],
+   "verification": "UNVERIFIED",
+   "evidence_note": "서한 원문 비공개·미확인. 검색은 13F만 확인."
+  },
+  {
+   "kind": "FACT",
+   "text": "SALP가 네오클라우드(코어위브·네비우스·아이렌)를 비대칭 기회 섹터로 평가",
+   "tickers": [
+    "CRWV"
+   ],
+   "verification": "CONFLICT",
+   "evidence_note": "Q3 13F(2026-09-30 기준) 보도에 따르면 SALP는 CoreWeave·Nebius·Micron·TSMC를 전량 청산하고 IREN을 94% 축소, 13F 평가액 약 $20.2B→$1.58B. 서한의 의견과 실제 보유가 다르며 서한이 현재 포지션을 반영하는지 불명.",
+   "evidence_url": "https://fourweekmba.com/ai-situational-awareness-sold-8-8b-of-ai-stocks-exited-micron/"
+  },
+  {
+   "kind": "FACT",
+   "text": "앤트로픽 암호해독 돌파구 소문, MIT 워크숍 발표, 월요일 공개 발표 예상",
+   "tickers": [],
+   "verification": "UNVERIFIED",
+   "evidence_note": "검색으로 확인하지 못함."
+  },
+  {
+   "kind": "PREDICTION",
+   "text": "2027년 AI 역량 성장이 평년의 3배(서한), 중간 어디쯤이 현실적(작가)",
+   "tickers": [],
+   "verification": "NOT_APPLICABLE",
+   "due": "2027-12-31"
+  },
+  {
+   "kind": "OPINION",
+   "text": "AI 수요 폭발로 연산력·전력 공급 부족이 더 커진다",
+   "tickers": [
+    "NVDA",
+    "AVGO",
+    "VRT"
+   ],
+   "verification": "NOT_APPLICABLE"
+  }
+ ],
+ "thesis_impacts": [
+  {
+   "ticker": "NVDA",
+   "direction": "STRENGTHEN",
+   "magnitude": "LOW",
+   "rationale": "수요 가속 의견은 우호적이나 비공개 서한 기반이고 SALP의 실제 포지션 축소와 상충해 신뢰도 낮음."
+  },
+  {
+   "ticker": "VRT",
+   "direction": "STRENGTHEN",
+   "magnitude": "LOW",
+   "rationale": "전력·연산 공급 부족 서술은 전력·냉각 수요에 우호적이나 공식 KPI 확인 아님."
+  }
+ ],
+ "new_candidates": [],
+ "portfolio_implication": "변경 없음. 단일 비공개 서한의 2차 요약이며 핵심 FACT가 미확인이거나 13F와 상충한다. 점수·목표 비중 변경 근거 불충분."
+}

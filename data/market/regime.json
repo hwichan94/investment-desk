@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-30T02:52:51.414108+09:00",
-  "as_of": "2026-11-27",
+  "generated_at": "2026-11-30T09:16:45.809985+09:00",
+  "as_of": "2026-11-30",
   "regime": "RISK_OFF",
   "score": -2,
   "reasons": [
@@ -28,12 +28,12 @@
       "reason": "US 10Y yield falling over 20 sessions (-1.1%)"
     },
     "dollar": {
-      "as_of": "2026-11-27",
-      "price": 104.010002,
-      "sma_20": 102.932501,
-      "sma_50": 102.2094,
-      "return_20d": 0.019306,
-      "reason": "Dollar index rising over 20 sessions (+1.9%)"
+      "as_of": "2026-11-30",
+      "price": 104.079002,
+      "sma_20": 103.042451,
+      "sma_50": 102.28658,
+      "return_20d": 0.021584,
+      "reason": "Dollar index rising over 20 sessions (+2.2%)"
     },
     "qqq": {
       "as_of": "2026-11-27",
@@ -63,7 +63,7 @@
       "as_of": "2026-11-27",
       "price": 104.0,
       "sma_20": 103.7415,
-      "sma_50": 103.094089,
+      "sma_50": 103.094088,
       "return_20d": 0.001732,
       "reason": "lqd mixed or insufficient directional signal"
     },

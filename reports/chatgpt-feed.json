@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-30T02:52:58.738240+09:00",
+  "generated_at": "2026-11-30T09:16:53.828530+09:00",
   "horizon_hours": 72,
   "portfolio": {
     "as_of": "2026-10-29",
@@ -730,7 +730,7 @@
     ]
   },
   "technical_context": {
-    "generated_at": "2026-11-30T02:52:51.414108+09:00",
+    "generated_at": "2026-11-30T09:16:45.809985+09:00",
     "key_signals": [
       "AVGO | Relative Momentum WEAK | 50/200MA 하단 | QQQ 대비 상대강도 하락",
       "CCJ | Relative Momentum WEAK | 50/200MA 하단 | QQQ 대비 상대강도 하락",
@@ -738,7 +738,7 @@
     ],
     "regime": {
       "state": "RISK_OFF",
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-30",
       "reasons": [
         "credit HYG/LQD falling",
         "breadth RSP/SPY rising",
@@ -1157,224 +1157,6 @@
       ],
       "new_candidates": [],
       "portfolio_implication": "변경 없음. 정책 개입은 단기 센티먼트 요인이며 공식 확인이 불완전하다. 저자도 두 조건 미충족을 명시. RISK_OFF 유지, Core 자동 조정 없음."
-    },
-    {
-      "post_id": "233749",
-      "analyzed_at": "2026-11-27T04:20:00+09:00",
-      "title": "앱셀레라가 첫 무대로 이 학회를 고른 이유 (텐베거 시리즈)",
-      "author": "나스다큐",
-      "summary": "앱셀레라가 ABCL635 1/2상 데이터를 12/9 SABCS에서 포스터로 발표한다는 보도자료(11/25)를 해설한다. 새 데이터는 첫 1주 열감 감소와 65세 이상 결과 두 가지다. 항암 호르몬 치료로 열감을 겪는 환자(미국 약 100만 명 추정)는 기존 호르몬 치료가 금기라 수요가 크다는 논리다. 보유·후보 종목이 아니다.",
-      "relevance": "NONE",
-      "claims": [
-        {
-          "kind": "FACT",
-          "text": "앱셀레라가 ABCL635 데이터를 12/9 SABCS(포스터 P1-4-30)에서 발표",
-          "tickers": [],
-          "verification": "UNVERIFIED",
-          "evidence_url": null,
-          "evidence_note": "보도자료 원문을 검색으로 찾지 못함. ABCL635가 AET 유발 VMS용 NK3R 항체이며 1/2상(NCT07118891) 진행 중이라는 점만 회사 페이지로 확인(abcellera.com/pipeline/abcl635). 비보유 종목이라 추가 시도 안 함.",
-          "due": null
-        },
-        {
-          "kind": "OPINION",
-          "text": "첫 1주·65세 이상 두 데이터가 같은 방향을 가리킨다",
-          "tickers": [],
-          "verification": "NOT_APPLICABLE",
-          "evidence_url": null,
-          "evidence_note": null,
-          "due": null
-        }
-      ],
-      "thesis_impacts": [],
-      "new_candidates": [],
-      "portfolio_implication": "변경 없음. 비보유·비후보 바이오 종목이다."
-    },
-    {
-      "post_id": "233787",
-      "analyzed_at": "2026-11-27T04:20:00+09:00",
-      "title": "📌라이브 공지 : 11월 4주차 <독서학개론> 라이브!",
-      "author": "세상학개론 - 한정수 작가",
-      "summary": "11월 4주차 독서학개론 라이브(저녁 8시) 공지. 투자 내용 없음.",
-      "relevance": "NONE",
-      "claims": [],
-      "thesis_impacts": [],
-      "new_candidates": [],
-      "portfolio_implication": "변경 없음."
-    },
-    {
-      "post_id": "233813",
-      "analyzed_at": "2026-11-27T04:20:00+09:00",
-      "title": "코딩보다 크다는 AI 사이버보안 시장, 양자와 비트코인 영향은?",
-      "author": "세상학개론 - 한정수 작가",
-      "summary": "AI의 해킹 능력 향상과 '소인수분해 다항시간 해결' 소문(스콧 애런슨 언급)이 RSA 보안과 양자컴퓨터 투자 서사에 미칠 영향을 정리한 글이다. 소문은 미확인이며 ECC(비트코인)는 당장 위험하지 않다고 본다. 양자 섹터는 중립이고 사이버보안 시장은 커지지만 프론티어 AI 랩(앤트로픽·오픈AI)이 기존 보안 업체 몫을 가져갈 것으로 보아 직접 투자 대신 AI 랩에 노출하겠다는 입장이다. 시황은 PCE 부합, 마이클 버리의 숏 청산을 언급한다.",
-      "relevance": "LOW",
-      "claims": [
-        {
-          "kind": "FACT",
-          "text": "마이클 버리가 팔란티어·메트라이프 풋을 제외한 엔비디아·반도체 숏을 청산하고 현금 25%로 운용",
-          "tickers": [
-            "PLTR",
-            "NVDA"
-          ],
-          "verification": "UNVERIFIED",
-          "evidence_url": null,
-          "evidence_note": "13F/공식 자료로 확인 불가한 SNS·언론 발언 인용. 공식 근거 없음.",
-          "due": null
-        },
-        {
-          "kind": "FACT",
-          "text": "3분기 GDP 4.3%(예상 3.4~3.6%)",
-          "tickers": [],
-          "verification": "PARTIAL",
-          "evidence_url": "https://www.bea.gov/news/2026/gdp-advance-estimate-3rd-quarter-2026/",
-          "evidence_note": "BEA 속보치 3.4%만 확인. 수정치 4.3%는 원문 미확인.",
-          "due": null
-        },
-        {
-          "kind": "FACT",
-          "text": "앤트로픽이 Claude Security를 공개 베타로 판매 중",
-          "tickers": [],
-          "verification": "UNVERIFIED",
-          "evidence_url": null,
-          "evidence_note": "글에 인용된 claude.com 링크 기반. 이번 실행에서 직접 열람하지 않음.",
-          "due": null
-        },
-        {
-          "kind": "FACT",
-          "text": "올해 보안 결함(CVE) 10만 건 초과, 오픈AI·앤트로픽이 사이버보안을 매출 성장축으로 본다는 발언",
-          "tickers": [],
-          "verification": "UNVERIFIED",
-          "evidence_url": null,
-          "evidence_note": "공식 인터뷰·보도자료 미확인.",
-          "due": null
-        },
-        {
-          "kind": "OPINION",
-          "text": "프론티어 AI 랩이 기존 사이버보안 업체의 몫을 가져갈 것이다. 양자 섹터는 아직 중립",
-          "tickers": [],
-          "verification": "NOT_APPLICABLE",
-          "evidence_url": null,
-          "evidence_note": null,
-          "due": null
-        }
-      ],
-      "thesis_impacts": [
-        {
-          "ticker": "PLTR",
-          "direction": "NEUTRAL",
-          "magnitude": "LOW",
-          "rationale": "버리의 PLTR 풋 보유 언급은 단일 인물 포지션이며 thesis 근거가 아님."
-        }
-      ],
-      "new_candidates": [],
-      "portfolio_implication": "변경 없음. 사이버보안·양자는 보유·후보 종목과 직접 관련이 약하고 소문은 미확인이다."
-    },
-    {
-      "post_id": "233780",
-      "analyzed_at": "2026-11-27T04:20:00+09:00",
-      "title": "시장은 얼마나 더 떨어질까?",
-      "author": "T3chfeed_테크피드",
-      "summary": "조정은 금리 인상과 AI 기대 재조정 때문이며 경기침체·신용위기형이 아니라 20~30%에서 멈출 가능성이 크다는 주장이다. 근거로 GDP +4.3%, NVDA 분기 매출 +103%와 내년 성장 가이던스 70→75% 상향, 하이일드 스프레드 3.76%, 2000년 대비 낮은 선행 PER(17.1배 vs 24.4배)을 든다. 리스크로 스페이스X의 GPU 임대가 35% 인하가 부채 기반 네오클라우드를 압박할 수 있다고 본다. 결론은 상승추세 종료가 아니라 단기 조정 쪽에 무게를 둔다.",
-      "relevance": "MEDIUM",
-      "claims": [
-        {
-          "kind": "FACT",
-          "text": "NVDA 분기 매출 전년비 +103%",
-          "tickers": [
-            "NVDA"
-          ],
-          "verification": "CONFIRMED",
-          "evidence_url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/",
-          "evidence_note": "Q3 FY2027 매출 $115.8B, +103%, 데이터센터 $107.6B(+110%).",
-          "due": null
-        },
-        {
-          "kind": "FACT",
-          "text": "NVDA가 내년(FY28) 성장 가이던스를 70%에서 75%로 상향",
-          "tickers": [
-            "NVDA"
-          ],
-          "verification": "PARTIAL",
-          "evidence_url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/",
-          "evidence_note": "Q4 가이던스 $130B±3%(14주 분기)는 공식 확인. 70→75% 상향은 2차 보도(xenospectrum)로만 확인, 공식 문구는 미확인.",
-          "due": null
-        },
-        {
-          "kind": "FACT",
-          "text": "3분기 GDP 연율 +4.3%",
-          "tickers": [],
-          "verification": "PARTIAL",
-          "evidence_url": "https://www.bea.gov/news/2026/gdp-advance-estimate-3rd-quarter-2026/",
-          "evidence_note": "BEA 속보치는 3.4%(2026-10-29)로 확인. 4.3%(수정치) 원문은 검색되지 않음.",
-          "due": null
-        },
-        {
-          "kind": "FACT",
-          "text": "하이일드 스프레드 3.76%, 선행 PER 17.1배(2000년 24.4배)",
-          "tickers": [],
-          "verification": "UNVERIFIED",
-          "evidence_url": null,
-          "evidence_note": "FRED/지수 원문 미확인.",
-          "due": null
-        },
-        {
-          "kind": "FACT",
-          "text": "스페이스X가 GPU 임대가 35% 인하 발표",
-          "tickers": [
-            "CRWV"
-          ],
-          "verification": "UNVERIFIED",
-          "evidence_url": null,
-          "evidence_note": "검색 결과에 인하 보도 없음. SpaceX가 대형 GPU 임대사업자라는 보도만 확인(Goldman 인용 2차 기사).",
-          "due": null
-        },
-        {
-          "kind": "PREDICTION",
-          "text": "2027년 말 S&P500 8,150~9,000(현재 대비 +13~25%) 월가 전망",
-          "tickers": [],
-          "verification": "NOT_APPLICABLE",
-          "evidence_url": null,
-          "evidence_note": null,
-          "due": "2027-12-31"
-        },
-        {
-          "kind": "OPINION",
-          "text": "이번 조정은 금리 인상·기대 재조정형이라 폭락(50%)보다 20~30% 조정에서 멈출 가능성이 크다",
-          "tickers": [],
-          "verification": "NOT_APPLICABLE",
-          "evidence_url": null,
-          "evidence_note": null,
-          "due": null
-        }
-      ],
-      "thesis_impacts": [
-        {
-          "ticker": "NVDA",
-          "direction": "STRENGTHEN",
-          "magnitude": "LOW",
-          "rationale": "공식 확인된 +103% 매출과 Q4 $130B 가이던스는 이미 반영된 thesis 확인. 점수 변경 근거 아님."
-        },
-        {
-          "ticker": "CRWV",
-          "direction": "WEAKEN",
-          "magnitude": "LOW",
-          "rationale": "GPU 임대가 인하는 미확인. 사실이면 부채 기반 네오클라우드에 부담이나 근거가 약함."
-        }
-      ],
-      "new_candidates": [],
-      "portfolio_implication": "변경 없음. 거시 해석은 저자 의견이며 RISK_OFF 인식(신규 위험 확대 보류)과 일치한다. GDP 수정치와 스페이스X 임대가 인하는 확인되지 않아 목표 비중 근거로 쓰지 않는다."
-    },
-    {
-      "post_id": "233834",
-      "analyzed_at": "2026-11-27T04:20:00+09:00",
-      "title": "[팟캐스트 돌아보기] 테크피드가 기록하는 법",
-      "author": "T3chfeed_테크피드",
-      "summary": "하락장에서 기업·월간 자산·연간 영상으로 기록을 남기는 저자의 방법과 연회원 할인 안내. 2025년 12월 촬영 영상이라고 명시. 투자 판단 내용 없음.",
-      "relevance": "NONE",
-      "claims": [],
-      "thesis_impacts": [],
-      "new_candidates": [],
-      "portfolio_implication": "변경 없음."
     }
   ],
   "new_candidates": [],

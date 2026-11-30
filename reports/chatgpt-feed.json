@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-30T19:06:50.780153+09:00",
+  "generated_at": "2026-12-01T07:37:37.017359+09:00",
   "horizon_hours": 72,
   "portfolio": {
     "as_of": "2026-10-29",
     "confirmed_at": "2026-10-29",
     "currency": "USD",
-    "total_portfolio_value": 26315.48,
-    "equity_value": 26113.98,
-    "investable_total": 26315.48,
+    "total_portfolio_value": 26739.88,
+    "equity_value": 26538.38,
+    "investable_total": 26739.88,
     "cash_available_for_investing": 201.5,
     "cash_reserved_for_debt": 0.0,
     "reserved_cash_included_in_total": true,
@@ -18,8 +18,8 @@
         "ticker": "TSLA",
         "shares": 23.0,
         "average_cost": 419.799565,
-        "current_value": 9200.0,
-        "current_weight": 0.34960411,
+        "current_value": 9515.79,
+        "current_weight": 0.3558651,
         "category": "AI / Robotics",
         "themes": [
           "Autonomy",
@@ -31,8 +31,8 @@
         "ticker": "PLTR",
         "shares": 45.0,
         "average_cost": 160.890222,
-        "current_value": 7747.65,
-        "current_weight": 0.29441416,
+        "current_value": 7577.55,
+        "current_weight": 0.2833801,
         "category": "AI Software",
         "themes": [
           "AI Applications",
@@ -44,8 +44,8 @@
         "ticker": "AVGO",
         "shares": 12.0,
         "average_cost": null,
-        "current_value": 3748.08,
-        "current_weight": 0.14242871,
+        "current_value": 3891.6,
+        "current_weight": 0.14553543,
         "category": "Semiconductors / Networking",
         "themes": [
           "AI CAPEX",
@@ -57,8 +57,8 @@
         "ticker": "CCJ",
         "shares": 21.0,
         "average_cost": 96.7914,
-        "current_value": 1343.37,
-        "current_weight": 0.05104866,
+        "current_value": 1378.44,
+        "current_weight": 0.05154997,
         "category": "Nuclear Energy",
         "themes": [
           "Nuclear Renaissance",
@@ -70,8 +70,8 @@
         "ticker": "INTC",
         "shares": 11.0,
         "average_cost": 137.33,
-        "current_value": 631.4,
-        "current_weight": 0.02399348,
+        "current_value": 651.2,
+        "current_weight": 0.02435314,
         "category": "Semiconductors",
         "themes": [
           "AI Compute",
@@ -83,8 +83,8 @@
         "ticker": "VRT",
         "shares": 4.0,
         "average_cost": 290.98,
-        "current_value": 714.84,
-        "current_weight": 0.02716424,
+        "current_value": 750.96,
+        "current_weight": 0.0280839,
         "category": "Data Center Infrastructure",
         "themes": [
           "AI CAPEX",
@@ -97,8 +97,8 @@
         "ticker": "NVDA",
         "shares": 8.0,
         "average_cost": 216.79,
-        "current_value": 1203.92,
-        "current_weight": 0.0457495,
+        "current_value": 1220.4,
+        "current_weight": 0.0456397,
         "category": "Semiconductors / AI Compute",
         "themes": [
           "AI CAPEX",
@@ -110,8 +110,8 @@
         "ticker": "AMZN",
         "shares": 6.0,
         "average_cost": 251.17,
-        "current_value": 1524.72,
-        "current_weight": 0.05794004,
+        "current_value": 1552.44,
+        "current_weight": 0.0580571,
         "category": "Cloud / E-commerce",
         "themes": [
           "AWS",
@@ -128,15 +128,16 @@
     "objective": "maximize expected return within acceptable loss and concentration constraints",
     "cash_target": 0.05,
     "portfolio_score": {
-      "total": 69.9,
+      "total": 69.0,
       "components": {
-        "quality": 67.7,
-        "thesis": 88.9,
-        "concentration": 91.2,
-        "cash": 15.3,
-        "alignment": 55.3
+        "quality": 67.6,
+        "thesis": 88.8,
+        "concentration": 89.2,
+        "cash": 15.1,
+        "alignment": 52.1
       },
       "notes": [
+        "TSLA 상한 초과 0.6%p",
         "상위 2종목 합 64%"
       ]
     },
@@ -152,29 +153,31 @@
       "notes": []
     },
     "alerts": [
+      "AMZN 축소를 차단했습니다: 펀더멘털·추정치 수정·상대 모멘텀이 모두 개선 중입니다.",
+      "TSLA 현재 비중 35.6%가 상한 35%를 넘습니다.",
       "투자 가능 현금 0.8%가 최소 5%보다 낮습니다."
     ],
     "target_errors": [],
     "funding": {
-      "cash_target_amount": 1315.77,
+      "cash_target_amount": 1336.99,
       "cash_available_for_buys_after_target": 0.0,
-      "desired_buy_amount": 1595.47,
-      "recommended_buy_amount": 1595.47,
-      "planned_sell_proceeds": 3356.39,
+      "desired_buy_amount": 1744.14,
+      "recommended_buy_amount": 1744.14,
+      "planned_sell_proceeds": 3098.22,
       "cash_first_allocations": {},
-      "sales_funded_buy_amount": 1595.47,
+      "sales_funded_buy_amount": 1744.14,
       "funding_shortfall": 0.0,
       "cash_is_not_an_automatic_buy_signal": true
     },
     "actions": [
       {
         "ticker": "TSLA",
-        "current_weight": 0.34960411,
+        "current_weight": 0.3558651,
         "target_weight": 0.24,
-        "change_weight": -0.10960411,
+        "change_weight": -0.1158651,
         "action": "축소",
         "urgency": "높음",
-        "estimated_amount": -2884.28,
+        "estimated_amount": -3098.22,
         "fundamentals": "STABLE",
         "estimate_revisions": "UNKNOWN",
         "expectations_gap": "UNKNOWN",
@@ -195,10 +198,10 @@
         "technical_signal": "TSLA | Relative Momentum NEUTRAL | 50/200MA 상단 | QQQ 대비 상대강도 상승",
         "timing_note": null,
         "key_technicals": {
-          "as_of": "2026-11-27",
+          "as_of": "2026-11-30",
           "above_sma_50": true,
           "above_sma_200": true,
-          "relative_volume_20": 0.748791,
+          "relative_volume_20": 1.276402,
           "relative_strength_qqq_trend": "RISING",
           "relative_momentum": "NEUTRAL"
         },
@@ -210,55 +213,55 @@
         ]
       },
       {
-        "ticker": "VRT",
-        "current_weight": 0.02716424,
-        "target_weight": 0.07,
-        "change_weight": 0.04283576,
+        "ticker": "PLTR",
+        "current_weight": 0.2833801,
+        "target_weight": 0.33,
+        "change_weight": 0.0466199,
         "action": "추가매수",
         "urgency": "중간",
-        "estimated_amount": 1127.24,
+        "estimated_amount": 623.31,
         "fundamentals": "STRENGTHENING",
         "estimate_revisions": "UNKNOWN",
         "expectations_gap": "UNKNOWN",
-        "relative_momentum": "WEAK",
+        "relative_momentum": "NEUTRAL",
         "position_and_correlation_risk": {
-          "risk_control": 65.0,
+          "risk_control": 55.0,
           "portfolio_fit": 85.0
         },
         "regime_alignment": "NEGATIVE",
         "asymmetry": "UNKNOWN",
-        "core_floor_weight": null,
-        "tactical_weight": null,
+        "core_floor_weight": 0.3,
+        "tactical_weight": 0.03,
         "trim_source": null,
         "winner_protection_active": false,
         "winner_protection_blocked": false,
         "winner_protection_source": null,
         "asymmetric_starter": false,
-        "technical_signal": "VRT | Relative Momentum WEAK | 50/200MA 하단 | QQQ 대비 상대강도 하락",
-        "timing_note": "Relative Momentum WEAK: 추격매수 금지, 분할·반전 확인",
+        "technical_signal": "PLTR | Relative Momentum NEUTRAL",
+        "timing_note": "RISK_OFF: Tactical 추가매수 1차 크기를 절반으로 축소",
         "key_technicals": {
-          "as_of": "2026-11-27",
+          "as_of": "2026-11-30",
           "above_sma_50": false,
-          "above_sma_200": false,
-          "relative_volume_20": 0.442849,
-          "relative_strength_qqq_trend": "FALLING",
-          "relative_momentum": "WEAK"
+          "above_sma_200": true,
+          "relative_volume_20": 1.167,
+          "relative_strength_qqq_trend": "FLAT",
+          "relative_momentum": "NEUTRAL"
         },
         "winner_protection_override_reason": null,
         "invalidation_signals": [
-          "유기적 성장률 급락",
-          "수주와 매출 전환의 괴리 확대",
-          "공급 차질로 인한 마진 훼손"
+          "미국 상업과 정부 성장률의 동시 급락",
+          "잔여계약가치 증가율과 실제 매출 전환의 지속적인 괴리",
+          "GAAP 마진과 현금흐름의 동반 악화"
         ]
       },
       {
         "ticker": "CASH",
-        "current_weight": 0.00765709,
+        "current_weight": 0.00753556,
         "target_weight": 0.05,
-        "change_weight": 0.04234291,
+        "change_weight": 0.04246444,
         "action": "현금 조정",
         "urgency": "중간",
-        "estimated_amount": 1114.27,
+        "estimated_amount": 1135.49,
         "fundamentals": "NOT_APPLICABLE",
         "estimate_revisions": "NOT_APPLICABLE",
         "expectations_gap": "NOT_APPLICABLE",
@@ -280,81 +283,81 @@
         "invalidation_signals": []
       },
       {
-        "ticker": "PLTR",
-        "current_weight": 0.29441416,
-        "target_weight": 0.33,
-        "change_weight": 0.03558584,
+        "ticker": "VRT",
+        "current_weight": 0.0280839,
+        "target_weight": 0.07,
+        "change_weight": 0.0419161,
         "action": "추가매수",
         "urgency": "중간",
-        "estimated_amount": 468.23,
+        "estimated_amount": 1120.83,
         "fundamentals": "STRENGTHENING",
         "estimate_revisions": "UNKNOWN",
         "expectations_gap": "UNKNOWN",
-        "relative_momentum": "NEUTRAL",
+        "relative_momentum": "WEAK",
         "position_and_correlation_risk": {
-          "risk_control": 55.0,
+          "risk_control": 65.0,
           "portfolio_fit": 85.0
-        },
-        "regime_alignment": "NEGATIVE",
-        "asymmetry": "UNKNOWN",
-        "core_floor_weight": 0.3,
-        "tactical_weight": 0.03,
-        "trim_source": null,
-        "winner_protection_active": false,
-        "winner_protection_blocked": false,
-        "winner_protection_source": null,
-        "asymmetric_starter": false,
-        "technical_signal": "PLTR | Relative Momentum NEUTRAL",
-        "timing_note": "RISK_OFF: Tactical 추가매수 1차 크기를 절반으로 축소",
-        "key_technicals": {
-          "as_of": "2026-11-27",
-          "above_sma_50": false,
-          "above_sma_200": true,
-          "relative_volume_20": 0.582847,
-          "relative_strength_qqq_trend": "FLAT",
-          "relative_momentum": "NEUTRAL"
-        },
-        "winner_protection_override_reason": null,
-        "invalidation_signals": [
-          "미국 상업과 정부 성장률의 동시 급락",
-          "잔여계약가치 증가율과 실제 매출 전환의 지속적인 괴리",
-          "GAAP 마진과 현금흐름의 동반 악화"
-        ]
-      },
-      {
-        "ticker": "AMZN",
-        "current_weight": 0.05794004,
-        "target_weight": 0.04,
-        "change_weight": -0.01794004,
-        "action": "소폭 조정 검토",
-        "urgency": "낮음",
-        "estimated_amount": -472.1,
-        "fundamentals": "STRENGTHENING",
-        "estimate_revisions": "UNKNOWN",
-        "expectations_gap": "UNKNOWN",
-        "relative_momentum": "NEUTRAL",
-        "position_and_correlation_risk": {
-          "risk_control": 70.0,
-          "portfolio_fit": 80.0
         },
         "regime_alignment": "NEGATIVE",
         "asymmetry": "UNKNOWN",
         "core_floor_weight": null,
         "tactical_weight": null,
-        "trim_source": "UNSPECIFIED",
+        "trim_source": null,
         "winner_protection_active": false,
         "winner_protection_blocked": false,
         "winner_protection_source": null,
         "asymmetric_starter": false,
-        "technical_signal": "AMZN | Relative Momentum NEUTRAL | QQQ 대비 상대강도 상승",
+        "technical_signal": "VRT | Relative Momentum WEAK | 50/200MA 하단 | QQQ 대비 상대강도 하락",
+        "timing_note": "Relative Momentum WEAK: 추격매수 금지, 분할·반전 확인",
+        "key_technicals": {
+          "as_of": "2026-11-30",
+          "above_sma_50": false,
+          "above_sma_200": false,
+          "relative_volume_20": 0.872128,
+          "relative_strength_qqq_trend": "FALLING",
+          "relative_momentum": "WEAK"
+        },
+        "winner_protection_override_reason": null,
+        "invalidation_signals": [
+          "유기적 성장률 급락",
+          "수주와 매출 전환의 괴리 확대",
+          "공급 차질로 인한 마진 훼손"
+        ]
+      },
+      {
+        "ticker": "AMZN",
+        "current_weight": 0.0580571,
+        "target_weight": 0.04,
+        "change_weight": -0.0180571,
+        "action": "유지",
+        "urgency": "없음",
+        "estimated_amount": 0.0,
+        "fundamentals": "STRENGTHENING",
+        "estimate_revisions": "UNKNOWN",
+        "expectations_gap": "UNKNOWN",
+        "relative_momentum": "STRONG",
+        "position_and_correlation_risk": {
+          "risk_control": 70.0,
+          "portfolio_fit": 80.0
+        },
+        "regime_alignment": "NEUTRAL",
+        "asymmetry": "UNKNOWN",
+        "core_floor_weight": null,
+        "tactical_weight": null,
+        "trim_source": "UNSPECIFIED",
+        "winner_protection_active": true,
+        "winner_protection_blocked": true,
+        "winner_protection_source": "TECHNICAL_CONFIRMATION",
+        "asymmetric_starter": false,
+        "technical_signal": "AMZN — Winner Protection ON | Relative Momentum STRONG | 50/200MA 상단 | QQQ 대비 상대강도 상승 → RSI 과열만으로 축소 금지",
         "timing_note": null,
         "key_technicals": {
-          "as_of": "2026-11-27",
-          "above_sma_50": false,
+          "as_of": "2026-11-30",
+          "above_sma_50": true,
           "above_sma_200": true,
-          "relative_volume_20": 0.492499,
+          "relative_volume_20": 0.861235,
           "relative_strength_qqq_trend": "RISING",
-          "relative_momentum": "NEUTRAL"
+          "relative_momentum": "STRONG"
         },
         "winner_protection_override_reason": null,
         "invalidation_signals": [
@@ -365,9 +368,9 @@
       },
       {
         "ticker": "CCJ",
-        "current_weight": 0.05104866,
+        "current_weight": 0.05154997,
         "target_weight": 0.06,
-        "change_weight": 0.00895134,
+        "change_weight": 0.00845003,
         "action": "유지",
         "urgency": "없음",
         "estimated_amount": 0.0,
@@ -391,10 +394,10 @@
         "technical_signal": "CCJ | Relative Momentum WEAK | 50/200MA 하단 | QQQ 대비 상대강도 하락",
         "timing_note": null,
         "key_technicals": {
-          "as_of": "2026-11-27",
+          "as_of": "2026-11-30",
           "above_sma_50": false,
           "above_sma_200": false,
-          "relative_volume_20": 0.499086,
+          "relative_volume_20": 0.910938,
           "relative_strength_qqq_trend": "FALLING",
           "relative_momentum": "WEAK"
         },
@@ -406,10 +409,52 @@
         ]
       },
       {
+        "ticker": "AVGO",
+        "current_weight": 0.14553543,
+        "target_weight": 0.14,
+        "change_weight": -0.00553543,
+        "action": "유지",
+        "urgency": "없음",
+        "estimated_amount": 0.0,
+        "fundamentals": "STRENGTHENING",
+        "estimate_revisions": "UNKNOWN",
+        "expectations_gap": "UNKNOWN",
+        "relative_momentum": "NEUTRAL",
+        "position_and_correlation_risk": {
+          "risk_control": 70.0,
+          "portfolio_fit": 90.0
+        },
+        "regime_alignment": "NEGATIVE",
+        "asymmetry": "UNKNOWN",
+        "core_floor_weight": null,
+        "tactical_weight": null,
+        "trim_source": "UNSPECIFIED",
+        "winner_protection_active": false,
+        "winner_protection_blocked": false,
+        "winner_protection_source": null,
+        "asymmetric_starter": false,
+        "technical_signal": "AVGO | Relative Momentum NEUTRAL | 50/200MA 하단 | QQQ 대비 상대강도 상승",
+        "timing_note": null,
+        "key_technicals": {
+          "as_of": "2026-11-30",
+          "above_sma_50": false,
+          "above_sma_200": false,
+          "relative_volume_20": 1.095458,
+          "relative_strength_qqq_trend": "RISING",
+          "relative_momentum": "NEUTRAL"
+        },
+        "winner_protection_override_reason": null,
+        "invalidation_signals": [
+          "AI 매출 성장의 급격한 둔화",
+          "주요 고객 이탈 또는 자체칩 전환 가속",
+          "마진과 현금흐름의 동반 하락"
+        ]
+      },
+      {
         "ticker": "NVDA",
-        "current_weight": 0.0457495,
+        "current_weight": 0.0456397,
         "target_weight": 0.05,
-        "change_weight": 0.0042505,
+        "change_weight": 0.0043603,
         "action": "유지",
         "urgency": "없음",
         "estimated_amount": 0.0,
@@ -433,10 +478,10 @@
         "technical_signal": "NVDA | Relative Momentum WEAK | 50/200MA 하단 | QQQ 대비 상대강도 하락",
         "timing_note": null,
         "key_technicals": {
-          "as_of": "2026-11-27",
+          "as_of": "2026-11-30",
           "above_sma_50": false,
           "above_sma_200": false,
-          "relative_volume_20": 0.52926,
+          "relative_volume_20": 0.785108,
           "relative_strength_qqq_trend": "FALLING",
           "relative_momentum": "WEAK"
         },
@@ -449,9 +494,9 @@
       },
       {
         "ticker": "INTC",
-        "current_weight": 0.02399348,
+        "current_weight": 0.02435314,
         "target_weight": 0.02,
-        "change_weight": -0.00399348,
+        "change_weight": -0.00435314,
         "action": "유지",
         "urgency": "없음",
         "estimated_amount": 0.0,
@@ -475,10 +520,10 @@
         "technical_signal": "INTC | Relative Momentum NEUTRAL | 50/200MA 하단",
         "timing_note": null,
         "key_technicals": {
-          "as_of": "2026-11-27",
+          "as_of": "2026-11-30",
           "above_sma_50": false,
           "above_sma_200": false,
-          "relative_volume_20": 0.474144,
+          "relative_volume_20": 0.787216,
           "relative_strength_qqq_trend": "FLAT",
           "relative_momentum": "NEUTRAL"
         },
@@ -487,48 +532,6 @@
           "매출 성장 재둔화",
           "파운드리 손실 확대",
           "잉여현금흐름 적자 장기화"
-        ]
-      },
-      {
-        "ticker": "AVGO",
-        "current_weight": 0.14242871,
-        "target_weight": 0.14,
-        "change_weight": -0.00242871,
-        "action": "유지",
-        "urgency": "없음",
-        "estimated_amount": 0.0,
-        "fundamentals": "STRENGTHENING",
-        "estimate_revisions": "UNKNOWN",
-        "expectations_gap": "UNKNOWN",
-        "relative_momentum": "WEAK",
-        "position_and_correlation_risk": {
-          "risk_control": 70.0,
-          "portfolio_fit": 90.0
-        },
-        "regime_alignment": "NEGATIVE",
-        "asymmetry": "UNKNOWN",
-        "core_floor_weight": null,
-        "tactical_weight": null,
-        "trim_source": "UNSPECIFIED",
-        "winner_protection_active": false,
-        "winner_protection_blocked": false,
-        "winner_protection_source": null,
-        "asymmetric_starter": false,
-        "technical_signal": "AVGO | Relative Momentum WEAK | 50/200MA 하단 | QQQ 대비 상대강도 하락",
-        "timing_note": null,
-        "key_technicals": {
-          "as_of": "2026-11-27",
-          "above_sma_50": false,
-          "above_sma_200": false,
-          "relative_volume_20": 0.527734,
-          "relative_strength_qqq_trend": "FALLING",
-          "relative_momentum": "WEAK"
-        },
-        "winner_protection_override_reason": null,
-        "invalidation_signals": [
-          "AI 매출 성장의 급격한 둔화",
-          "주요 고객 이탈 또는 자체칩 전환 가속",
-          "마진과 현금흐름의 동반 하락"
         ]
       },
       {
@@ -559,10 +562,10 @@
         "technical_signal": "AXON | Relative Momentum NEUTRAL | 50/200MA 하단",
         "timing_note": null,
         "key_technicals": {
-          "as_of": "2026-11-27",
+          "as_of": "2026-11-30",
           "above_sma_50": false,
           "above_sma_200": false,
-          "relative_volume_20": 0.619952,
+          "relative_volume_20": 0.966774,
           "relative_strength_qqq_trend": "FLAT",
           "relative_momentum": "NEUTRAL"
         },
@@ -601,10 +604,10 @@
         "technical_signal": "CRWV | Relative Momentum WEAK | 50/200MA 하단 | QQQ 대비 상대강도 하락",
         "timing_note": null,
         "key_technicals": {
-          "as_of": "2026-11-27",
+          "as_of": "2026-11-30",
           "above_sma_50": false,
           "above_sma_200": false,
-          "relative_volume_20": 0.574275,
+          "relative_volume_20": 0.903218,
           "relative_strength_qqq_trend": "FALLING",
           "relative_momentum": "WEAK"
         },
@@ -643,10 +646,10 @@
         "technical_signal": "ETN | Relative Momentum WEAK | 50/200MA 하단 | QQQ 대비 상대강도 하락",
         "timing_note": null,
         "key_technicals": {
-          "as_of": "2026-11-27",
+          "as_of": "2026-11-30",
           "above_sma_50": false,
           "above_sma_200": false,
-          "relative_volume_20": 0.381016,
+          "relative_volume_20": 1.013542,
           "relative_strength_qqq_trend": "FALLING",
           "relative_momentum": "WEAK"
         },
@@ -685,10 +688,10 @@
         "technical_signal": "ORCL | Relative Momentum WEAK | 50/200MA 하단 | QQQ 대비 상대강도 하락",
         "timing_note": null,
         "key_technicals": {
-          "as_of": "2026-11-27",
+          "as_of": "2026-11-30",
           "above_sma_50": false,
           "above_sma_200": false,
-          "relative_volume_20": 0.381981,
+          "relative_volume_20": 0.869363,
           "relative_strength_qqq_trend": "FALLING",
           "relative_momentum": "WEAK"
         },
@@ -730,9 +733,9 @@
     ]
   },
   "technical_context": {
-    "generated_at": "2026-11-30T17:34:33.527146+09:00",
+    "generated_at": "2026-12-01T07:37:28.306782+09:00",
     "key_signals": [
-      "AVGO | Relative Momentum WEAK | 50/200MA 하단 | QQQ 대비 상대강도 하락",
+      "AMZN — Winner Protection ON | Relative Momentum STRONG | 50/200MA 상단 | QQQ 대비 상대강도 상승 → RSI 과열만으로 축소 금지",
       "CCJ | Relative Momentum WEAK | 50/200MA 하단 | QQQ 대비 상대강도 하락",
       "CRWV | Relative Momentum WEAK | 50/200MA 하단 | QQQ 대비 상대강도 하락"
     ],
@@ -748,114 +751,6 @@
     }
   },
   "recent_analyses": [
-    {
-      "post_id": "234465",
-      "analyzed_at": "2026-11-30T18:10:00+09:00",
-      "title": "레오폴드 AI 서한",
-      "author": "T3chfeed_테크피드",
-      "summary": "레오폴드 서한 관련 짧은 보충. 팔란티어가 프론티어 모델이 기업 노하우를 삼키는 과정의 걸림돌이 될 수 있으며 AIP로 오픈모델을 쓰는 비용·성능 사례를 공개한다고 주장한다. 팔란티어 실적에서 매출 확장이 기업의 프론티어 모델 기피 정도를 보여주는 지표일 수 있다는 의견이다.",
-      "relevance": "LOW",
-      "claims": [
-        {
-          "kind": "OPINION",
-          "text": "팔란티어 AIP는 'AI 주권' 수요를 받아 프론티어 모델의 기업 데이터 흡수를 방해한다",
-          "tickers": [
-            "PLTR"
-          ],
-          "verification": "NOT_APPLICABLE",
-          "evidence_url": null,
-          "evidence_note": null,
-          "due": null
-        }
-      ],
-      "thesis_impacts": [
-        {
-          "ticker": "PLTR",
-          "direction": "STRENGTHEN",
-          "magnitude": "LOW",
-          "rationale": "의견 수준이며 새 공식 데이터 없음. 다음 실적에서 매출·고객 수로 확인 필요."
-        }
-      ],
-      "new_candidates": [],
-      "portfolio_implication": "변경 없음. 의견 글이며 검증 가능한 사실 주장이 없다."
-    },
-    {
-      "post_id": "234443",
-      "analyzed_at": "2026-11-30T18:10:00+09:00",
-      "title": "레오폴드: 현재는 새로운 AI 수요 폭발의 폭풍전야다...?",
-      "author": "세상학개론 - 한정수 작가",
-      "summary": "레오폴드 아셴브레너(Situational Awareness LP) 3분기 투자자 서한 요약. 핵심 주장은 AI 랩 매출이 모델 역량 개선 속도에 비례하며 월가 2027 전망은 역량 성장 0.3~0.6배만 반영한다는 것, 랩 내부 토큰 사용량이 월 약 2배씩 증가하며 외부 수요를 선행한다는 것이다. 대규모 일관 연산 인프라 임대가는 상승하고 네오클라우드는 가동·계약 용량의 1.0~1.2배로 거래되어 전력 자산이 저평가라는 해석을 전한다. 작가는 숏 결론은 과격하다고 걸러 듣고 서한 전체를 확인하라고 권한다. 앤트로픽 암호해독 돌파구 소문은 RSA 관련일 가능성이 높고 비트코인 ECC까지는 아닐 것이라 본다.",
-      "relevance": "MEDIUM",
-      "claims": [
-        {
-          "kind": "FACT",
-          "text": "SALP 3분기 서한(167쪽) 발행, 랩 직원 토큰 사용량 월 약 2배 증가, 앤트로픽 내부 연산 15% 배분 등",
-          "tickers": [],
-          "verification": "UNVERIFIED",
-          "evidence_url": null,
-          "evidence_note": "서한 원문 비공개·미확인. 검색은 13F만 확인.",
-          "due": null
-        },
-        {
-          "kind": "FACT",
-          "text": "SALP가 네오클라우드(코어위브·네비우스·아이렌)를 비대칭 기회 섹터로 평가",
-          "tickers": [
-            "CRWV"
-          ],
-          "verification": "CONFLICT",
-          "evidence_url": "https://fourweekmba.com/ai-situational-awareness-sold-8-8b-of-ai-stocks-exited-micron/",
-          "evidence_note": "Q3 13F(2026-09-30 기준) 보도에 따르면 SALP는 CoreWeave·Nebius·Micron·TSMC를 전량 청산하고 IREN을 94% 축소, 13F 평가액 약 $20.2B→$1.58B. 서한의 의견과 실제 보유가 다르며 서한이 현재 포지션을 반영하는지 불명.",
-          "due": null
-        },
-        {
-          "kind": "FACT",
-          "text": "앤트로픽 암호해독 돌파구 소문, MIT 워크숍 발표, 월요일 공개 발표 예상",
-          "tickers": [],
-          "verification": "UNVERIFIED",
-          "evidence_url": null,
-          "evidence_note": "검색으로 확인하지 못함.",
-          "due": null
-        },
-        {
-          "kind": "PREDICTION",
-          "text": "2027년 AI 역량 성장이 평년의 3배(서한), 중간 어디쯤이 현실적(작가)",
-          "tickers": [],
-          "verification": "NOT_APPLICABLE",
-          "evidence_url": null,
-          "evidence_note": null,
-          "due": "2027-12-31"
-        },
-        {
-          "kind": "OPINION",
-          "text": "AI 수요 폭발로 연산력·전력 공급 부족이 더 커진다",
-          "tickers": [
-            "NVDA",
-            "AVGO",
-            "VRT"
-          ],
-          "verification": "NOT_APPLICABLE",
-          "evidence_url": null,
-          "evidence_note": null,
-          "due": null
-        }
-      ],
-      "thesis_impacts": [
-        {
-          "ticker": "NVDA",
-          "direction": "STRENGTHEN",
-          "magnitude": "LOW",
-          "rationale": "수요 가속 의견은 우호적이나 비공개 서한 기반이고 SALP의 실제 포지션 축소와 상충해 신뢰도 낮음."
-        },
-        {
-          "ticker": "VRT",
-          "direction": "STRENGTHEN",
-          "magnitude": "LOW",
-          "rationale": "전력·연산 공급 부족 서술은 전력·냉각 수요에 우호적이나 공식 KPI 확인 아님."
-        }
-      ],
-      "new_candidates": [],
-      "portfolio_implication": "변경 없음. 단일 비공개 서한의 2차 요약이며 핵심 FACT가 미확인이거나 13F와 상충한다. 점수·목표 비중 변경 근거 불충분."
-    },
     {
       "post_id": "234431",
       "analyzed_at": "2026-11-30T18:10:00+09:00",
@@ -956,6 +851,114 @@
       ],
       "new_candidates": [],
       "portfolio_implication": "변경 없음. 개인 포트폴리오 서술·낙관론 위주이고 FACT는 미확인이다. 작가 자신이 평단 대비 손실 중이며 상관집중(AI CAPEX) 관점에서 신규 위험 추가 근거가 되지 않는다."
+    },
+    {
+      "post_id": "234443",
+      "analyzed_at": "2026-11-30T18:10:00+09:00",
+      "title": "레오폴드: 현재는 새로운 AI 수요 폭발의 폭풍전야다...?",
+      "author": "세상학개론 - 한정수 작가",
+      "summary": "레오폴드 아셴브레너(Situational Awareness LP) 3분기 투자자 서한 요약. 핵심 주장은 AI 랩 매출이 모델 역량 개선 속도에 비례하며 월가 2027 전망은 역량 성장 0.3~0.6배만 반영한다는 것, 랩 내부 토큰 사용량이 월 약 2배씩 증가하며 외부 수요를 선행한다는 것이다. 대규모 일관 연산 인프라 임대가는 상승하고 네오클라우드는 가동·계약 용량의 1.0~1.2배로 거래되어 전력 자산이 저평가라는 해석을 전한다. 작가는 숏 결론은 과격하다고 걸러 듣고 서한 전체를 확인하라고 권한다. 앤트로픽 암호해독 돌파구 소문은 RSA 관련일 가능성이 높고 비트코인 ECC까지는 아닐 것이라 본다.",
+      "relevance": "MEDIUM",
+      "claims": [
+        {
+          "kind": "FACT",
+          "text": "SALP 3분기 서한(167쪽) 발행, 랩 직원 토큰 사용량 월 약 2배 증가, 앤트로픽 내부 연산 15% 배분 등",
+          "tickers": [],
+          "verification": "UNVERIFIED",
+          "evidence_url": null,
+          "evidence_note": "서한 원문 비공개·미확인. 검색은 13F만 확인.",
+          "due": null
+        },
+        {
+          "kind": "FACT",
+          "text": "SALP가 네오클라우드(코어위브·네비우스·아이렌)를 비대칭 기회 섹터로 평가",
+          "tickers": [
+            "CRWV"
+          ],
+          "verification": "CONFLICT",
+          "evidence_url": "https://fourweekmba.com/ai-situational-awareness-sold-8-8b-of-ai-stocks-exited-micron/",
+          "evidence_note": "Q3 13F(2026-09-30 기준) 보도에 따르면 SALP는 CoreWeave·Nebius·Micron·TSMC를 전량 청산하고 IREN을 94% 축소, 13F 평가액 약 $20.2B→$1.58B. 서한의 의견과 실제 보유가 다르며 서한이 현재 포지션을 반영하는지 불명.",
+          "due": null
+        },
+        {
+          "kind": "FACT",
+          "text": "앤트로픽 암호해독 돌파구 소문, MIT 워크숍 발표, 월요일 공개 발표 예상",
+          "tickers": [],
+          "verification": "UNVERIFIED",
+          "evidence_url": null,
+          "evidence_note": "검색으로 확인하지 못함.",
+          "due": null
+        },
+        {
+          "kind": "PREDICTION",
+          "text": "2027년 AI 역량 성장이 평년의 3배(서한), 중간 어디쯤이 현실적(작가)",
+          "tickers": [],
+          "verification": "NOT_APPLICABLE",
+          "evidence_url": null,
+          "evidence_note": null,
+          "due": "2027-12-31"
+        },
+        {
+          "kind": "OPINION",
+          "text": "AI 수요 폭발로 연산력·전력 공급 부족이 더 커진다",
+          "tickers": [
+            "NVDA",
+            "AVGO",
+            "VRT"
+          ],
+          "verification": "NOT_APPLICABLE",
+          "evidence_url": null,
+          "evidence_note": null,
+          "due": null
+        }
+      ],
+      "thesis_impacts": [
+        {
+          "ticker": "NVDA",
+          "direction": "STRENGTHEN",
+          "magnitude": "LOW",
+          "rationale": "수요 가속 의견은 우호적이나 비공개 서한 기반이고 SALP의 실제 포지션 축소와 상충해 신뢰도 낮음."
+        },
+        {
+          "ticker": "VRT",
+          "direction": "STRENGTHEN",
+          "magnitude": "LOW",
+          "rationale": "전력·연산 공급 부족 서술은 전력·냉각 수요에 우호적이나 공식 KPI 확인 아님."
+        }
+      ],
+      "new_candidates": [],
+      "portfolio_implication": "변경 없음. 단일 비공개 서한의 2차 요약이며 핵심 FACT가 미확인이거나 13F와 상충한다. 점수·목표 비중 변경 근거 불충분."
+    },
+    {
+      "post_id": "234465",
+      "analyzed_at": "2026-11-30T18:10:00+09:00",
+      "title": "레오폴드 AI 서한",
+      "author": "T3chfeed_테크피드",
+      "summary": "레오폴드 서한 관련 짧은 보충. 팔란티어가 프론티어 모델이 기업 노하우를 삼키는 과정의 걸림돌이 될 수 있으며 AIP로 오픈모델을 쓰는 비용·성능 사례를 공개한다고 주장한다. 팔란티어 실적에서 매출 확장이 기업의 프론티어 모델 기피 정도를 보여주는 지표일 수 있다는 의견이다.",
+      "relevance": "LOW",
+      "claims": [
+        {
+          "kind": "OPINION",
+          "text": "팔란티어 AIP는 'AI 주권' 수요를 받아 프론티어 모델의 기업 데이터 흡수를 방해한다",
+          "tickers": [
+            "PLTR"
+          ],
+          "verification": "NOT_APPLICABLE",
+          "evidence_url": null,
+          "evidence_note": null,
+          "due": null
+        }
+      ],
+      "thesis_impacts": [
+        {
+          "ticker": "PLTR",
+          "direction": "STRENGTHEN",
+          "magnitude": "LOW",
+          "rationale": "의견 수준이며 새 공식 데이터 없음. 다음 실적에서 매출·고객 수로 확인 필요."
+        }
+      ],
+      "new_candidates": [],
+      "portfolio_implication": "변경 없음. 의견 글이며 검증 가능한 사실 주장이 없다."
     },
     {
       "post_id": "234295",
@@ -1180,288 +1183,6 @@
       ],
       "new_candidates": [],
       "portfolio_implication": "변경 없음. 새 공식 실적·가이던스가 없고 시장 해석은 단일 의견이다. RISK_OFF(레짐 -2)·현금 0.8% 상태에서 급반등 추격은 근거가 안 된다. 거시 위험(금리·고용)은 신규 Tactical 크기 축소 근거로만 참고한다."
-    },
-    {
-      "post_id": "233965",
-      "analyzed_at": "2026-11-27T22:30:00+09:00",
-      "title": "일론 머스크, 스페이스X 주식 기부",
-      "author": "T3chfeed_테크피드",
-      "summary": "머스크의 스페이스X 주식 기부를 소유권 분산이라는 새로운 해자로 해석하고 테슬라를 AI/로보틱스 소유 수단으로 평가한다. 말미에 레버리지 경고(물타기 각오 없이는 금지)를 덧붙인다. 구체 수치·공식 근거는 거의 없다.",
-      "relevance": "LOW",
-      "claims": [
-        {
-          "kind": "FACT",
-          "text": "머스크가 스페이스X 주식을 기부한다는 구상을 밝힘",
-          "tickers": [
-            "TSLA"
-          ],
-          "verification": "UNVERIFIED",
-          "evidence_url": null,
-          "evidence_note": "본문에 기부 규모·조건 없음. 웹 검증 시도 안 함(TSLA thesis와 직접 무관한 SpaceX 이슈, 공식 출처 불명).",
-          "due": null
-        },
-        {
-          "kind": "OPINION",
-          "text": "주식 기부가 새로운 해자·운동이 될 수 있다 / 레버리지는 지양",
-          "tickers": [
-            "TSLA"
-          ],
-          "verification": "NOT_APPLICABLE",
-          "evidence_url": null,
-          "evidence_note": null,
-          "due": null
-        }
-      ],
-      "thesis_impacts": [
-        {
-          "ticker": "TSLA",
-          "direction": "NEUTRAL",
-          "magnitude": "LOW",
-          "rationale": "저자의 TSLA 선호 의견일 뿐 공식 실적·가이던스 근거 없음."
-        }
-      ],
-      "new_candidates": [],
-      "portfolio_implication": "변경 없음. 의견 위주이고 근거가 약하다. 레버리지 지양은 현 정책과 일치."
-    },
-    {
-      "post_id": "233923",
-      "analyzed_at": "2026-11-27T22:30:00+09:00",
-      "title": "🎓11월 4주차 독서학개론 라이브 (26.11.26)",
-      "author": "세상학개론 - 한정수 작가",
-      "summary": "투자전공반 11월 4주차 라이브 녹화본 안내와 댓글 요청 공지.",
-      "relevance": "NONE",
-      "claims": [],
-      "thesis_impacts": [],
-      "new_candidates": [],
-      "portfolio_implication": "변경 없음. 투자 내용 없음."
-    },
-    {
-      "post_id": "233973",
-      "analyzed_at": "2026-11-27T22:30:00+09:00",
-      "title": "🐹 AI 정리본: 하락장에서 살아남기",
-      "author": "세상학개론 - 한정수 작가",
-      "summary": "11/26 독서학개론 라이브 AI 정리본(AI 요약이라 오류 가능 명시). 저자는 이란 전쟁 장기화·금리 인상·AI 채권 발행·중간선거·NVDA 이슈의 복합 악재로 하락 깊이를 과소평가했다고 복기하며 네오클라우드(IREN -85%, NBIS -70%)의 큰 손실을 인정한다. 인플레 정점 통과, 2027년 3월 전후 인상 마무리, 반도체 저평가(샌디스크 선행 PER 1.87배 등)를 근거로 낙관하되 현금이 부족해 아쉽다고 한다. 장기 원칙은 변동성을 시간으로 녹이고 레버리지 회피.",
-      "relevance": "MEDIUM",
-      "claims": [
-        {
-          "kind": "FACT",
-          "text": "이번 분기 미국 GDP 성장률이 4%대",
-          "tickers": [],
-          "verification": "PARTIAL",
-          "evidence_url": null,
-          "evidence_note": "기존 분석(233780 등)에서 BEA 속보치 3.4%만 확인됨. 4%대는 미확인.",
-          "due": null
-        },
-        {
-          "kind": "FACT",
-          "text": "샌디스크 선행 PER 1.87배, 마이크론·NVDA 10배 이하, 월마트 40배",
-          "tickers": [
-            "NVDA"
-          ],
-          "verification": "UNVERIFIED",
-          "evidence_url": null,
-          "evidence_note": "선행 PER은 컨센서스 의존·2차 인용이며 공식 근거 없음. 시가 기준 자체 계산 시도 안 함.",
-          "due": null
-        },
-        {
-          "kind": "FACT",
-          "text": "10월 물가를 정점으로 인플레이션 정점 통과(월가 판단)",
-          "tickers": [],
-          "verification": "UNVERIFIED",
-          "evidence_url": null,
-          "evidence_note": "BLS CPI 원문 확인 시도 안 함(이번 루틴 범위 밖). 의견성 서술.",
-          "due": null
-        },
-        {
-          "kind": "FACT",
-          "text": "앤스로픽 관련 두 애널리스트 목표가 59달러 vs 92달러(블룸버그)",
-          "tickers": [],
-          "verification": "UNVERIFIED",
-          "evidence_url": null,
-          "evidence_note": "비상장사 밸류에이션 인용으로 공식 근거 없음.",
-          "due": null
-        },
-        {
-          "kind": "PREDICTION",
-          "text": "금리 인상이 2027년 3월 전후 마무리되고 강한 반등",
-          "tickers": [],
-          "verification": "NOT_APPLICABLE",
-          "evidence_url": null,
-          "evidence_note": null,
-          "due": "2027-03-31"
-        },
-        {
-          "kind": "OPINION",
-          "text": "장기투자·현금비중 조절, 레버리지 회피",
-          "tickers": [],
-          "verification": "NOT_APPLICABLE",
-          "evidence_url": null,
-          "evidence_note": null,
-          "due": null
-        }
-      ],
-      "thesis_impacts": [
-        {
-          "ticker": "NVDA",
-          "direction": "NEUTRAL",
-          "magnitude": "LOW",
-          "rationale": "저평가 주장은 컨센서스 기반 미검증. 기존 thesis 유지."
-        },
-        {
-          "ticker": "CRWV",
-          "direction": "WEAKEN",
-          "magnitude": "LOW",
-          "rationale": "네오클라우드(IREN·NBIS)의 -70~85% 하락은 센티먼트·자금조달 리스크 사례. CRWV는 후보 감시 유지, 공식 근거 없어 점수 변경 안 함."
-        }
-      ],
-      "new_candidates": [],
-      "portfolio_implication": "변경 없음. 강의 복기성 의견이며 RISK_OFF·네오클라우드 신규 위험 보류 판단과 일치한다."
-    },
-    {
-      "post_id": "233913",
-      "analyzed_at": "2026-11-27T22:30:00+09:00",
-      "title": "Thanksgiving 반등 선물, 버리가 숏을 닫았습니다",
-      "author": "나스다큐",
-      "summary": "버리가 나스닥100 풋을 전부 정리하고 미너비니도 S&P 숏을 청산했다는 소개와 함께, 금리 4.85%에도 바이오(XBI÷QQQ)가 상대강세라는 분석이다. 근거로 제약 인수합병 급증(사노피-인스메드)을 들고, 12/9 연준 점도표와 비율선 0.247 유지 여부를 판가름 조건으로 제시한다. 비보유 바이오(ABCL·ABSI) 12월 데이터 이벤트가 언급된다. 보유 종목과 직접 관련은 약하다.",
-      "relevance": "LOW",
-      "claims": [
-        {
-          "kind": "FACT",
-          "text": "버리가 11/25 남은 나스닥100 풋을 모두 매도하고 거의 전부 롱이라고 밝힘",
-          "tickers": [],
-          "verification": "UNVERIFIED",
-          "evidence_url": null,
-          "evidence_note": "웹 검색에서 확인 불가. 검색 결과는 11월 중순 풋을 늘렸다는 과거 보도뿐이며 11/25 청산 보도는 찾지 못함(2차 소스 상충). 보유 종목 판단에 쓰지 않음.",
-          "due": null
-        },
-        {
-          "kind": "FACT",
-          "text": "사노피가 11/24 인스메드를 약 410억 달러에 인수 발표",
-          "tickers": [],
-          "verification": "PARTIAL",
-          "evidence_url": "https://www.sec.gov/Archives/edgar/data/0001121404/000119312526473314/d130092dex991.htm",
-          "evidence_note": "사노피 6-K 'Sanofi to acquire Insmed' 존재를 검색으로 확인(EPS 2028말 accretive 문구). 410억 달러 금액은 sec.gov 접근 불가로 원문 미확인.",
-          "due": null
-        },
-        {
-          "kind": "FACT",
-          "text": "10년물 4.85%",
-          "tickers": [],
-          "verification": "CONFIRMED",
-          "evidence_url": null,
-          "evidence_note": "data/market/regime.json us_10y 4.848%(11/25).",
-          "due": null
-        },
-        {
-          "kind": "PREDICTION",
-          "text": "12/9 FOMC 후 2027 점도표 중간값 4.375% 이상이면 연속 인상 우려",
-          "tickers": [],
-          "verification": "NOT_APPLICABLE",
-          "evidence_url": null,
-          "evidence_note": null,
-          "due": "2026-12-10"
-        },
-        {
-          "kind": "OPINION",
-          "text": "바이오가 금리를 이겨낸다면 주도 섹터 전환",
-          "tickers": [],
-          "verification": "NOT_APPLICABLE",
-          "evidence_url": null,
-          "evidence_note": null,
-          "due": null
-        }
-      ],
-      "thesis_impacts": [],
-      "new_candidates": [],
-      "portfolio_implication": "변경 없음. 비보유 바이오 섹터 글이며 시황 인물 포지션 변화는 2차 미확인이라 RISK_OFF 판단을 바꾸지 않는다."
-    },
-    {
-      "post_id": "234010",
-      "analyzed_at": "2026-11-27T22:30:00+09:00",
-      "title": "증시안정을 위해 강수를 꺼내든 중국, 분위기가 바뀔까?",
-      "author": "세상학개론 - 한정수 작가",
-      "summary": "중국 국무원이 장중에 자본시장 안정 성명(자사주·배당 확대, 국가대표팀·중앙회금 역할 강화)을 내 CSI300 +4%, 스타50 +15%가 나왔고, 미국이 젠슨 황 복귀를 용인했다고 전한다. 중국 AI는 칩 우회·증류가 막혀 모델 격차가 3~6개월에서 9개월로 벌어졌다고 주장한다. 저자는 저점 가능성을 느끼나 본격 상승에는 연준 긴축 종료 타임라인과 AI 수요의 계단식 성장 재개 두 조건이 필요하다고 본다.",
-      "relevance": "MEDIUM",
-      "claims": [
-        {
-          "kind": "FACT",
-          "text": "중국 국무원이 11/27 장중 자본시장 안정 성명을 내고 추가 정책을 예고",
-          "tickers": [],
-          "verification": "PARTIAL",
-          "evidence_url": "https://www.globaltimes.cn/page/202611/1373716.shtml",
-          "evidence_note": "Global Times 11월 기사에 국무원이 중앙회금 준평준기금 역할 지원·안정 메커니즘 개선을 언급했다는 내용은 확인. 11/27 날짜·장중 발표는 1차 소스(신화·국무원)에서 미확인.",
-          "due": null
-        },
-        {
-          "kind": "FACT",
-          "text": "CSI300 +4%, 스타50 +15% 상승",
-          "tickers": [],
-          "verification": "UNVERIFIED",
-          "evidence_url": null,
-          "evidence_note": "장중 수치로 검색 확인 불가.",
-          "due": null
-        },
-        {
-          "kind": "FACT",
-          "text": "미국 정부가 젠슨 황 복귀를 용인",
-          "tickers": [
-            "NVDA"
-          ],
-          "verification": "UNVERIFIED",
-          "evidence_url": null,
-          "evidence_note": "기존 official_research의 NVDA CEO 교체(8-K 11/11~12) 외 복귀 용인 공식 근거 못 찾음.",
-          "due": null
-        },
-        {
-          "kind": "FACT",
-          "text": "오픈라우터 토큰 가격 하락·사용량 증가, 지출 증가율은 10월부터 둔화",
-          "tickers": [
-            "NVDA",
-            "AVGO"
-          ],
-          "verification": "UNVERIFIED",
-          "evidence_url": null,
-          "evidence_note": "openrouter 데이터 직접 확인 불가(웹 도구 한계).",
-          "due": null
-        },
-        {
-          "kind": "PREDICTION",
-          "text": "앤스로픽·오픈AI 신모델과 새 시장 신호가 나와야 AI 수요 재가속",
-          "tickers": [
-            "NVDA",
-            "AVGO"
-          ],
-          "verification": "NOT_APPLICABLE",
-          "evidence_url": null,
-          "evidence_note": null,
-          "due": "2027-03-31"
-        },
-        {
-          "kind": "OPINION",
-          "text": "지금이 공포의 저점일 가능성",
-          "tickers": [],
-          "verification": "NOT_APPLICABLE",
-          "evidence_url": null,
-          "evidence_note": null,
-          "due": null
-        }
-      ],
-      "thesis_impacts": [
-        {
-          "ticker": "NVDA",
-          "direction": "NEUTRAL",
-          "magnitude": "LOW",
-          "rationale": "중국 우회 수출 규제 강화는 중국 매출 제외 가이던스와 일치, 신규 공식 근거 없음."
-        },
-        {
-          "ticker": "AVGO",
-          "direction": "NEUTRAL",
-          "magnitude": "LOW",
-          "rationale": "AI 지출 둔화 우려는 조건부 시나리오일 뿐 미검증."
-        }
-      ],
-      "new_candidates": [],
-      "portfolio_implication": "변경 없음. 정책 개입은 단기 센티먼트 요인이며 공식 확인이 불완전하다. 저자도 두 조건 미충족을 명시. RISK_OFF 유지, Core 자동 조정 없음."
     }
   ],
   "new_candidates": [],

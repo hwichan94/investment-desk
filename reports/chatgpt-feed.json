@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-30T09:16:53.828530+09:00",
+  "generated_at": "2026-11-30T10:06:33.616910+09:00",
   "horizon_hours": 72,
   "portfolio": {
     "as_of": "2026-10-29",
@@ -877,6 +877,60 @@
       "portfolio_implication": "변경 없음. 새 공식 실적·가이던스가 없고 시장 해석은 단일 의견이다. RISK_OFF(레짐 -2)·현금 0.8% 상태에서 급반등 추격은 근거가 안 된다. 거시 위험(금리·고용)은 신규 Tactical 크기 축소 근거로만 참고한다."
     },
     {
+      "post_id": "233965",
+      "analyzed_at": "2026-11-27T22:30:00+09:00",
+      "title": "일론 머스크, 스페이스X 주식 기부",
+      "author": "T3chfeed_테크피드",
+      "summary": "머스크의 스페이스X 주식 기부를 소유권 분산이라는 새로운 해자로 해석하고 테슬라를 AI/로보틱스 소유 수단으로 평가한다. 말미에 레버리지 경고(물타기 각오 없이는 금지)를 덧붙인다. 구체 수치·공식 근거는 거의 없다.",
+      "relevance": "LOW",
+      "claims": [
+        {
+          "kind": "FACT",
+          "text": "머스크가 스페이스X 주식을 기부한다는 구상을 밝힘",
+          "tickers": [
+            "TSLA"
+          ],
+          "verification": "UNVERIFIED",
+          "evidence_url": null,
+          "evidence_note": "본문에 기부 규모·조건 없음. 웹 검증 시도 안 함(TSLA thesis와 직접 무관한 SpaceX 이슈, 공식 출처 불명).",
+          "due": null
+        },
+        {
+          "kind": "OPINION",
+          "text": "주식 기부가 새로운 해자·운동이 될 수 있다 / 레버리지는 지양",
+          "tickers": [
+            "TSLA"
+          ],
+          "verification": "NOT_APPLICABLE",
+          "evidence_url": null,
+          "evidence_note": null,
+          "due": null
+        }
+      ],
+      "thesis_impacts": [
+        {
+          "ticker": "TSLA",
+          "direction": "NEUTRAL",
+          "magnitude": "LOW",
+          "rationale": "저자의 TSLA 선호 의견일 뿐 공식 실적·가이던스 근거 없음."
+        }
+      ],
+      "new_candidates": [],
+      "portfolio_implication": "변경 없음. 의견 위주이고 근거가 약하다. 레버리지 지양은 현 정책과 일치."
+    },
+    {
+      "post_id": "233923",
+      "analyzed_at": "2026-11-27T22:30:00+09:00",
+      "title": "🎓11월 4주차 독서학개론 라이브 (26.11.26)",
+      "author": "세상학개론 - 한정수 작가",
+      "summary": "투자전공반 11월 4주차 라이브 녹화본 안내와 댓글 요청 공지.",
+      "relevance": "NONE",
+      "claims": [],
+      "thesis_impacts": [],
+      "new_candidates": [],
+      "portfolio_implication": "변경 없음. 투자 내용 없음."
+    },
+    {
       "post_id": "233973",
       "analyzed_at": "2026-11-27T22:30:00+09:00",
       "title": "🐹 AI 정리본: 하락장에서 살아남기",
@@ -1015,60 +1069,6 @@
       "thesis_impacts": [],
       "new_candidates": [],
       "portfolio_implication": "변경 없음. 비보유 바이오 섹터 글이며 시황 인물 포지션 변화는 2차 미확인이라 RISK_OFF 판단을 바꾸지 않는다."
-    },
-    {
-      "post_id": "233965",
-      "analyzed_at": "2026-11-27T22:30:00+09:00",
-      "title": "일론 머스크, 스페이스X 주식 기부",
-      "author": "T3chfeed_테크피드",
-      "summary": "머스크의 스페이스X 주식 기부를 소유권 분산이라는 새로운 해자로 해석하고 테슬라를 AI/로보틱스 소유 수단으로 평가한다. 말미에 레버리지 경고(물타기 각오 없이는 금지)를 덧붙인다. 구체 수치·공식 근거는 거의 없다.",
-      "relevance": "LOW",
-      "claims": [
-        {
-          "kind": "FACT",
-          "text": "머스크가 스페이스X 주식을 기부한다는 구상을 밝힘",
-          "tickers": [
-            "TSLA"
-          ],
-          "verification": "UNVERIFIED",
-          "evidence_url": null,
-          "evidence_note": "본문에 기부 규모·조건 없음. 웹 검증 시도 안 함(TSLA thesis와 직접 무관한 SpaceX 이슈, 공식 출처 불명).",
-          "due": null
-        },
-        {
-          "kind": "OPINION",
-          "text": "주식 기부가 새로운 해자·운동이 될 수 있다 / 레버리지는 지양",
-          "tickers": [
-            "TSLA"
-          ],
-          "verification": "NOT_APPLICABLE",
-          "evidence_url": null,
-          "evidence_note": null,
-          "due": null
-        }
-      ],
-      "thesis_impacts": [
-        {
-          "ticker": "TSLA",
-          "direction": "NEUTRAL",
-          "magnitude": "LOW",
-          "rationale": "저자의 TSLA 선호 의견일 뿐 공식 실적·가이던스 근거 없음."
-        }
-      ],
-      "new_candidates": [],
-      "portfolio_implication": "변경 없음. 의견 위주이고 근거가 약하다. 레버리지 지양은 현 정책과 일치."
-    },
-    {
-      "post_id": "233923",
-      "analyzed_at": "2026-11-27T22:30:00+09:00",
-      "title": "🎓11월 4주차 독서학개론 라이브 (26.11.26)",
-      "author": "세상학개론 - 한정수 작가",
-      "summary": "투자전공반 11월 4주차 라이브 녹화본 안내와 댓글 요청 공지.",
-      "relevance": "NONE",
-      "claims": [],
-      "thesis_impacts": [],
-      "new_candidates": [],
-      "portfolio_implication": "변경 없음. 투자 내용 없음."
     },
     {
       "post_id": "234010",

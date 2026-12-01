@@ -1,91 +1,92 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-01T07:37:28.306782+09:00",
-  "as_of": "2026-11-30",
-  "regime": "RISK_OFF",
-  "score": -2,
+  "generated_at": "2026-12-02T01:06:57.269546+09:00",
+  "as_of": "2026-12-01",
+  "regime": "NEUTRAL",
+  "score": 1,
   "reasons": [
     "QQQ below SMA50",
     "SPY below SMA50",
-    "credit HYG/LQD falling",
+    "VIX falling below SMA20",
+    "credit HYG/LQD rising",
     "breadth RSP/SPY rising"
   ],
   "components": {
     "vix": {
-      "as_of": "2026-11-30",
-      "price": 21.959999,
-      "sma_20": 23.8615,
-      "sma_50": 19.5694,
-      "return_20d": 0.038298,
-      "reason": "vix mixed or insufficient directional signal"
+      "as_of": "2026-12-01",
+      "price": 19.84,
+      "sma_20": 23.812,
+      "sma_50": 19.682,
+      "return_20d": -0.047528,
+      "reason": "VIX falling below SMA20"
     },
     "us_10y": {
-      "as_of": "2026-11-30",
-      "price": 4.923,
-      "sma_20": 4.96605,
-      "sma_50": 5.06924,
-      "return_20d": -0.001217,
-      "reason": "US 10Y yield falling over 20 sessions (-0.1%)"
+      "as_of": "2026-12-01",
+      "price": 5.042,
+      "sma_20": 4.97345,
+      "sma_50": 5.07082,
+      "return_20d": 0.030241,
+      "reason": "US 10Y yield rising over 20 sessions (+3.0%)"
     },
     "dollar": {
-      "as_of": "2026-11-30",
-      "price": 104.422997,
-      "sma_20": 103.059651,
-      "sma_50": 102.29346,
-      "return_20d": 0.024961,
-      "reason": "Dollar index rising over 20 sessions (+2.5%)"
+      "as_of": "2026-12-01",
+      "price": 104.541,
+      "sma_20": 103.197551,
+      "sma_50": 102.37502,
+      "return_20d": 0.02743,
+      "reason": "Dollar index rising over 20 sessions (+2.7%)"
     },
     "qqq": {
-      "as_of": "2026-11-30",
-      "price": 658.150024,
-      "sma_20": 661.896002,
-      "sma_50": 704.465002,
-      "return_20d": -0.046836,
+      "as_of": "2026-12-01",
+      "price": 667.75,
+      "sma_20": 661.229001,
+      "sma_50": 702.990603,
+      "return_20d": -0.019586,
       "reason": "QQQ below SMA50"
     },
     "spy": {
-      "as_of": "2026-11-30",
-      "price": 732.919983,
-      "sma_20": 737.136996,
-      "sma_50": 756.627795,
-      "return_20d": -0.03017,
+      "as_of": "2026-12-01",
+      "price": 738.960022,
+      "sma_20": 736.479999,
+      "sma_50": 755.936996,
+      "return_20d": -0.017471,
       "reason": "SPY below SMA50"
     },
     "hyg": {
-      "as_of": "2026-11-30",
-      "price": 76.620003,
-      "sma_20": 76.8715,
-      "sma_50": 76.859138,
-      "return_20d": -0.00531,
+      "as_of": "2026-12-01",
+      "price": 76.195,
+      "sma_20": 76.83675,
+      "sma_50": 76.824521,
+      "return_20d": -0.009039,
       "reason": "hyg mixed or insufficient directional signal"
     },
     "lqd": {
-      "as_of": "2026-11-30",
-      "price": 103.970001,
-      "sma_20": 103.7465,
-      "sma_50": 103.096484,
-      "return_20d": 0.000963,
+      "as_of": "2026-12-01",
+      "price": 102.724998,
+      "sma_20": 103.69725,
+      "sma_50": 103.066242,
+      "return_20d": -0.009498,
       "reason": "lqd mixed or insufficient directional signal"
     },
     "rsp": {
-      "as_of": "2026-11-30",
-      "price": 217.699997,
-      "sma_20": 217.482,
-      "sma_50": 215.033399,
-      "return_20d": -0.002794,
+      "as_of": "2026-12-01",
+      "price": 218.715515,
+      "sma_20": 217.418776,
+      "sma_50": 215.154109,
+      "return_20d": -0.005748,
       "reason": "rsp mixed or insufficient directional signal"
     },
     "credit_hyg_lqd": {
-      "value": 0.736943,
-      "sma_20": 0.740971,
-      "return_20d": -0.006266,
-      "trend": "FALLING",
-      "reason": "credit HYG/LQD falling"
+      "value": 0.741738,
+      "sma_20": 0.740988,
+      "return_20d": 0.000463,
+      "trend": "RISING",
+      "reason": "credit HYG/LQD rising"
     },
     "breadth_rsp_spy": {
-      "value": 0.297031,
-      "sma_20": 0.295097,
-      "return_20d": 0.028227,
+      "value": 0.295977,
+      "sma_20": 0.295271,
+      "return_20d": 0.011931,
       "trend": "RISING",
       "reason": "breadth RSP/SPY rising"
     }

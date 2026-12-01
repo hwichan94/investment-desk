@@ -1,0 +1,68 @@
+{
+ "summary": "11/30 장전 시황. 나스닥100이 11월 AI 부진으로 5% 조정받은 뒤 기술적 반등 중이며 시장은 12월 25bp 인상과 2027년 2~3회 인상을 반영한다고 한다. 모건스탠리는 금융여건이 이미 긴축돼 매수 시점이라 평가한다. WSJ가 테슬라-스페이스X 합병 논의와 교환비율 협의를 보도했고, 엔비디아가 네오클라우드 GPU 할당 심사를 강화(중국 고객 비중 상한)한다는 소식을 전한다.",
+ "relevance": "MEDIUM",
+ "claims": [
+  {
+   "kind": "FACT",
+   "text": "엔비디아가 네오클라우드의 GPU 할당 심사를 강화하고 중국 고객 비중 상한(최소 51% 비중국)을 도입",
+   "tickers": [
+    "NVDA",
+    "CRWV"
+   ],
+   "verification": "PARTIAL",
+   "evidence_url": "https://www.datacenterdynamics.com/en/news/nvidia-tells-data-center-partners-to-cut-china-exposure-limits-rtx-chip-sales-to-mainland",
+   "evidence_note": "FT 보도를 인용한 2차 매체 다수가 일치. 엔비디아는 51% 수치를 확인·부인하지 않았고 공식 문서 없음. 신규 계약 대상이라는 보도."
+  },
+  {
+   "kind": "FACT",
+   "text": "WSJ가 테슬라-스페이스X 합병 논의 재보도, 양측 위원회가 교환비율까지 논의, 연말 합의 가능",
+   "tickers": [
+    "TSLA"
+   ],
+   "verification": "PARTIAL",
+   "evidence_url": "https://247wallst.com/investing/2026/11/13/tesla-and-spacex-could-announce-a-merger-as-soon-as-december/",
+   "evidence_note": "합병 논의·12월 발표 가능성은 블룸버그·로이터 인용 2차 보도로 확인. WSJ 원문과 교환비율은 확인 못함(교환비율 미확정 보도)."
+  },
+  {
+   "kind": "FACT",
+   "text": "시장은 12월 25bp 인상, 2027년 2~3회 인상을 반영",
+   "tickers": [],
+   "verification": "UNVERIFIED",
+   "evidence_note": "CME FedWatch 등 공식 확률 직접 확인 못함."
+  },
+  {
+   "kind": "FACT",
+   "text": "나스닥100이 11월 들어 AI 부진으로 5% 조정",
+   "tickers": [],
+   "verification": "UNVERIFIED",
+   "evidence_note": "가격 지수 직접 확인 못함."
+  }
+ ],
+ "thesis_impacts": [
+  {
+   "ticker": "TSLA",
+   "direction": "NEUTRAL",
+   "magnitude": "LOW",
+   "rationale": "합병 기대가 주가를 지지하나 미확정 보도이며 비중 상한 초과·축소 제안은 독립 사유로 유지."
+  },
+  {
+   "ticker": "CRWV",
+   "direction": "WEAKEN",
+   "magnitude": "LOW",
+   "rationale": "GPU 할당·중국 고객 상한은 네오클라우드 운영 제약이나 CRWV는 미국 중심으로 직접 영향 불명."
+  },
+  {
+   "ticker": "NVDA",
+   "direction": "NEUTRAL",
+   "magnitude": "LOW",
+   "rationale": "규제 준수 강화는 단기 중국 매출 제약, 새 공식 실적 없음."
+  }
+ ],
+ "new_candidates": [],
+ "portfolio_implication": "변경 없음. 12/2~12/4 NVDA 이벤트·12/9 FOMC 전후 분할 실행 권고는 유지하며 단일 시황 글로 비중을 바꾸지 않는다.",
+ "post_id": "234630",
+ "content_hash": "e368cc746986618244eca1215d5bf4ce955ef0e63546306c6df425719cdc1666",
+ "analyzed_at": "2026-12-01T10:30:00+09:00",
+ "title": "반등하고 있는 AI 섹터 | 11-30 미국 장전 시황",
+ "author": "T3chfeed_테크피드"
+}

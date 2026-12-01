@@ -1,0 +1,47 @@
+{
+ "summary": "세상학개론 11월 Q&A 정리. AI는 선행 PER이 낮고 성장이 빨라 버블로 보기 어렵고 최근 하락은 헤지펀드 디레버리징이라는 해석이다. IREN은 사업계획이 실현되는데 청산가치 수준까지 내려와 비이성적 구간이며 증자 우려는 크지 않다고 본다. 작가는 앤트로픽 상장에 소액 참여 예정이고, 레버리지 ETF는 장기 보유에 부적합하다는 사례(MU vs MUU)를 든다.",
+ "relevance": "MEDIUM",
+ "claims": [
+  {
+   "kind": "FACT",
+   "text": "메모리·AI 주식 선행 PER이 바이오·금융·부동산·소프트웨어보다 낮다",
+   "tickers": [],
+   "verification": "UNVERIFIED",
+   "evidence_note": "출처 이미지 표만 제시. 공식 자료로 확인 불가, 업종 정의에 따라 달라질 수 있음."
+  },
+  {
+   "kind": "FACT",
+   "text": "MU는 2026-05-01~11-25 +10.9%, 2배 레버리지 ETF MUU는 -36.2%",
+   "tickers": [],
+   "verification": "UNVERIFIED",
+   "evidence_note": "가격 데이터 직접 확인 못함. 일일 복리 감쇠는 구조상 사실이나 수치는 미검증."
+  },
+  {
+   "kind": "FACT",
+   "text": "IREN은 이번 실적에서 담보 미설정 데이터센터·GPU 자산이 수십억 달러라고 언급, 주가는 청산가치 수준",
+   "tickers": [],
+   "verification": "UNVERIFIED",
+   "evidence_note": "IREN은 추적 종목이 아니라 data/market/docs에 원문 없음. 청산가치 주장은 작가 추정."
+  },
+  {
+   "kind": "OPINION",
+   "text": "AI는 버블이 아니라 디레버리징 국면이다",
+   "tickers": [],
+   "verification": "NOT_APPLICABLE"
+  },
+  {
+   "kind": "PREDICTION",
+   "text": "비트코인 4년 주기가 유지되어 2026년 10~11월경 저점 후 2~3년 상승",
+   "tickers": [],
+   "verification": "NOT_APPLICABLE"
+  }
+ ],
+ "thesis_impacts": [],
+ "new_candidates": [],
+ "portfolio_implication": "변경 없음. 보유 종목과 직접 관련 없는 거시·비보유 종목(IREN, 앤트로픽) 의견이며 검증된 새 사실이 없다.",
+ "post_id": "233928",
+ "content_hash": "af98c761c090412eb5305e96519c0706488668cd89d16db9b94d618911ef9db0",
+ "analyzed_at": "2026-12-01T10:30:00+09:00",
+ "title": "[11월 Q&A 애프터 노트] AI 버블이 정말 터지는 걸까요?",
+ "author": "세상학개론 - 한정수 작가"
+}

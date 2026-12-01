@@ -1,0 +1,79 @@
+{
+ "summary": "테크피드가 레오폴드 서한을 요약하며 프론티어 랩에 이익이 쏠리고 엔비디아 마진(70%대 중반)·팔란티어 통합 해자·머스크 프리미엄이 약화될 수 있다는 논지를 소개한다. 반면 메모리·광통신·전력 같은 병목 자원은 낙관적이라고 한다. 작가는 엔비디아의 자체 RSI와 팔란티어 AI 주권 포지셔닝을 반론으로 들며 해자가 유지될지는 지켜볼 일이라고 한다.",
+ "relevance": "MEDIUM",
+ "claims": [
+  {
+   "kind": "FACT",
+   "text": "레오폴드가 Claude를 AMD에서 인간 개입 없이 3일 만에 구동했다고 서한에 언급",
+   "tickers": [
+    "NVDA"
+   ],
+   "verification": "UNVERIFIED",
+   "evidence_note": "서한 원문 비공개. 세상학개론 글(233928)도 같은 이야기를 전하나 독립 출처 없음."
+  },
+  {
+   "kind": "FACT",
+   "text": "SALP 9/30 13F에서 블룸에너지 콜옵션이 9.6배 증가",
+   "tickers": [],
+   "verification": "UNVERIFIED",
+   "evidence_note": "13F 원문 미열람. 앞선 분석(234443)의 13F 2차 보도는 대규모 포지션 축소를 전해 방향이 엇갈릴 수 있음."
+  },
+  {
+   "kind": "OPINION",
+   "text": "엔비디아 CUDA 해자가 AI 소프트웨어 설계로 약화되어 마진 유지가 의문이다",
+   "tickers": [
+    "NVDA"
+   ],
+   "verification": "NOT_APPLICABLE"
+  },
+  {
+   "kind": "OPINION",
+   "text": "팔란티어는 AI 주권 포지셔닝으로 오픈모델 경제성이 입증되는 한 가치가 커질 수 있다",
+   "tickers": [
+    "PLTR"
+   ],
+   "verification": "NOT_APPLICABLE"
+  },
+  {
+   "kind": "OPINION",
+   "text": "초지능이 머스크 프리미엄과 테슬라 밸류에이션을 낮출 수 있다",
+   "tickers": [
+    "TSLA"
+   ],
+   "verification": "NOT_APPLICABLE"
+  },
+  {
+   "kind": "PREDICTION",
+   "text": "2027년 OpenAI·앤트로픽 연환산 매출 1조 달러 도달(레오폴드 전망)",
+   "tickers": [],
+   "verification": "NOT_APPLICABLE"
+  }
+ ],
+ "thesis_impacts": [
+  {
+   "ticker": "NVDA",
+   "direction": "WEAKEN",
+   "magnitude": "LOW",
+   "rationale": "마진 해자 의문은 서한 의견이며 새 공식 데이터 없음. 작가도 반론 제시."
+  },
+  {
+   "ticker": "PLTR",
+   "direction": "NEUTRAL",
+   "magnitude": "LOW",
+   "rationale": "통합 해자 위협과 AI 주권 포지셔닝이 상충하며 의견 수준."
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "WEAKEN",
+   "magnitude": "LOW",
+   "rationale": "머스크 프리미엄 축소는 장기 가설이며 12개월 KPI와 무관."
+  }
+ ],
+ "new_candidates": [],
+ "portfolio_implication": "변경 없음. 의견·미확인 사실 위주이며 NVDA/PLTR/TSLA 영향은 LOW. 단일 의견으로 비중을 바꾸지 않는다.",
+ "post_id": "234284",
+ "content_hash": "154a38dcac9ff925d7c8933de1c62a810e710ffd87d0eedbf3fe9c3e09e97caa",
+ "analyzed_at": "2026-12-01T10:30:00+09:00",
+ "title": "레오폴드가 보는 AI",
+ "author": "T3chfeed_테크피드"
+}

@@ -1,0 +1,28 @@
+{
+ "summary": "나스닥 작가가 에이바(Aeva) 3분기 10-Q·실적자료를 근거로 LG이노텍 투자가(9.26달러)와 현재 주가가 비슷해졌고 개발 용역 매출이 2.6배 늘었으며 광 연결 사업은 주가에 반영되지 않았다고 본다. 로켓랩 101번째 일렉트론 소식도 언급한다. 에바·로켓랩은 보유·후보 종목이 아니다.",
+ "relevance": "NONE",
+ "claims": [
+  {
+   "kind": "FACT",
+   "text": "에바는 LG이노텍에 주당 9.26달러로 투자를 받았고 2026년 6월 공모가는 22.25달러",
+   "tickers": [],
+   "verification": "UNVERIFIED",
+   "evidence_note": "검색 결과는 LG이노텍 $32.5M 투자만 확인(출처: https://www.businesswire.com/news/home/20251105400450/en). 주당 가격과 2026 공모는 확인 못함. 추적 종목 아님."
+  },
+  {
+   "kind": "FACT",
+   "text": "에바 개발 용역 매출이 1년 새 2.6배",
+   "tickers": [],
+   "verification": "UNVERIFIED",
+   "evidence_note": "검색 결과에 개발 매출 분리 수치 없음(분기 매출 $3.6M만 확인)."
+  }
+ ],
+ "thesis_impacts": [],
+ "new_candidates": [],
+ "portfolio_implication": "변경 없음. 보유·후보 종목과 무관한 소형주 글이다.",
+ "post_id": "234541",
+ "content_hash": "55491fc5379e0f46c7d3a4e1db161cf7a00630fb9b74f8b38b86657b4982d4c3",
+ "analyzed_at": "2026-12-01T10:30:00+09:00",
+ "title": "9.26달러, 2.6배, 그리고 '계획 밖'(feat.로켓랩 101번째 일렉트론)",
+ "author": "나스다큐"
+}

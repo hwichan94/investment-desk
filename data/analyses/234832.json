@@ -1,0 +1,33 @@
+{
+ "post_id": "234832",
+ "content_hash": "584ba4e4accf24b5535f99046205683a016802c539890af3dba76b8622996b23",
+ "analyzed_at": "2026-12-02T01:30:00+09:00",
+ "title": "AI의 다음 칸 1탄｜분자의 세계엔 아직 '린'이 없습니다",
+ "author": "나스다큐",
+ "summary": "나스다큐가 'AI가 수학을 먼저 푼 이유는 린이라는 채점기 때문'이라며, 신약·신소재에는 아직 채점기가 없고 물리 기반 계산으로 실험 전에 후보를 걸러 주는 슈뢰딩거(SDGR)가 그 자리에 가장 가깝다고 본다. 시장은 SDGR을 'AI에 밀리는 회사'로 보지만 저자는 반대로 본다. 공개 부분은 여기까지이고 밸류에이션·실적 근거는 본문에 없다.",
+ "relevance": "LOW",
+ "claims": [
+  {
+   "kind": "FACT",
+   "text": "슈뢰딩거는 세계 상위 20개 제약사가 모두 고객이고 물리 기반 계산으로 합성 전 후보를 평가",
+   "tickers": [
+    "SDGR"
+   ],
+   "verification": "UNVERIFIED",
+   "evidence_note": "Q3 2026 보도자료(11/4)는 ACV 약 $45M(+17%)·연간 가이던스 상향까지 2차 요약으로 확인했으나 '상위 20개 고객' 주장은 확인 못함. https://www.sec.gov/Archives/edgar/data/0001490978/000149097826000075/sdgr-20260930x8kxexx991.htm 원문 미열람."
+  },
+  {
+   "kind": "OPINION",
+   "text": "SDGR이 분자 세계에서 '린'에 가장 가까운 도구이며 시장 평가는 과도하게 비관적",
+   "tickers": [
+    "SDGR"
+   ],
+   "verification": "NOT_APPLICABLE"
+  }
+ ],
+ "thesis_impacts": [],
+ "new_candidates": [
+  "SDGR"
+ ],
+ "portfolio_implication": "변경 없음. SDGR은 universe 밖이며 가치판단·편입 5개 질문 근거(밸류에이션, 12개월 KPI, 재원)가 글에 없어 관찰만 한다. 사용자가 요청하면 별도 아이디어 평가."
+}

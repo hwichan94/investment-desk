@@ -15,8 +15,9 @@
    "kind": "FACT",
    "text": "SALP 9/30 13F에서 블룸에너지 콜옵션이 9.6배 증가",
    "tickers": [],
-   "verification": "UNVERIFIED",
-   "evidence_note": "13F 원문 미열람. 앞선 분석(234443)의 13F 2차 보도는 대규모 포지션 축소를 전해 방향이 엇갈릴 수 있음."
+   "verification": "PARTIAL",
+   "evidence_note": "2차 보도로 SALP 9/30 13F에 블룸·네비우스 콜 약 $722M 확인. 9.6배 증가 수치와 EDGAR 원문(CIK 2045724)은 미확인.",
+   "evidence_url": "https://fourweekmba.com/ai-situational-awareness-holds-722m-of-calls-on-nebius-bloom/"
   },
   {
    "kind": "OPINION",

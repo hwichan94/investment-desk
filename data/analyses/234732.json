@@ -1,0 +1,35 @@
+{
+ "post_id": "234732",
+ "content_hash": "a5703062259128beeb977c1243b7d1a087fa2661a6792555205de3cf5e706b49",
+ "analyzed_at": "2026-12-02T01:30:00+09:00",
+ "title": "AI 암호의 틈은 '은하급 계산', 뉴트론은 가상 비행 100만 번 (11/30 데일리 시황)",
+ "author": "나스다큐",
+ "summary": "11/30 미국 마감 시황. 나스닥 +1.45%, S&P500 +0.65%이며 11월은 나스닥 -3.8%로 2008년 이후 최악의 11월이라고 한다. 앤트로픽 내부 모델이 NIST 양자내성암호(ML-KEM·ML-DSA)의 구조화 격자 가정을 공격하는 양자 알고리즘을 찾았으나 실제 표준 크기에선 쓸 수 없고 RSA와는 무관하다고 한다. 암호학자 그룹(CIRG)은 '은하급 계산'이 필요해 당장 위험은 없고 하이브리드·암호 민첩성을 권고했다고 소개한다. 보안·양자 ETF가 같이 올랐다.",
+ "relevance": "LOW",
+ "claims": [
+  {
+   "kind": "FACT",
+   "text": "앤트로픽 내부 모델이 NIST PQC 표준의 격자 가정을 겨냥한 양자 알고리즘을 발견, 실제 표준 크기에선 비실용적",
+   "tickers": [],
+   "verification": "PARTIAL",
+   "evidence_url": "https://www.entrust.com/blog/2026/08/why-mythos-finding-a-flaw-in-hawk-is-good-for-pqc",
+   "evidence_note": "검색에서 앤트로픽 Mythos의 격자 암호(HAWK) 취약점 공개(2026-07)는 2차 자료로 확인되나 11/30 발표·CIRG 평가문 자체는 검색에서 찾지 못함. ML-KEM 비영향이라는 점은 일치."
+  },
+  {
+   "kind": "FACT",
+   "text": "11월 나스닥 -3.8%, S&P500 -3.1%, 2008년 이후 최악의 11월",
+   "tickers": [],
+   "verification": "UNVERIFIED",
+   "evidence_note": "지수 데이터 직접 확인 못함(가격은 Actions 소관)."
+  },
+  {
+   "kind": "OPINION",
+   "text": "AI가 암호학 최전선에 처음 직접 들어온 날이며 '한 번 바꾸고 끝'이라는 전제가 무너졌다",
+   "tickers": [],
+   "verification": "NOT_APPLICABLE"
+  }
+ ],
+ "thesis_impacts": [],
+ "new_candidates": [],
+ "portfolio_implication": "변경 없음. 보유·후보 종목과 직접 연결된 주장이 없고 사이버보안·양자 테마는 추적 대상이 아니다."
+}

@@ -43,8 +43,9 @@
       "kind": "FACT",
       "text": "2027년 연준 금리 1~2회 인상이 컨센서스",
       "tickers": [],
-      "verification": "UNVERIFIED",
-      "evidence_note": "FOMC 12/9 전 공식 점도표·CME FedWatch 원문 미확인. 2차 발언이며 이 글 단독으로 사용하지 않음."
+      "verification": "PARTIAL",
+      "evidence_note": "2026-12-02 KST 2차 보도 기준 12월 인상 확률·2027 인상/동결/인하 전망이 엇갈려 컨센서스 단정 불가.",
+      "evidence_url": "https://www.morningstar.com/economy/warsh-pounds-table-inflation-fight-we-see-rate-cuts-2027"
     }
   ],
   "thesis_impacts": [

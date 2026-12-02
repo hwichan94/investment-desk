@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-02T01:08:32.381419+09:00",
+  "generated_at": "2026-12-02T19:07:04.637370+09:00",
   "horizon_hours": 72,
   "portfolio": {
     "as_of": "2026-10-29",
@@ -749,6 +749,144 @@
   },
   "recent_analyses": [
     {
+      "post_id": "234942",
+      "analyzed_at": "2026-12-02T01:30:00+09:00",
+      "title": "앤트로픽의 '중대 발견', 비트코인과 이더리움은 괜찮을까? (ft. PQC)",
+      "author": "세상학개론 - 한정수 작가",
+      "summary": "한정수 작가가 앤트로픽 발견이 RSA/ECC가 아니라 NIST 격자 기반 PQC(ML-KEM·ML-DSA)를 겨냥한 양자 알고리즘이며 당장 영향은 없고 하이브리드 암호·암호 민첩성 흐름이 가속된다고 정리한다. 비트코인은 서명(ECC) 전환이 2028~29년 이후라 이론적 위험은 있으나 물리적 안전마진이 있다고 본다. 레오폴드 펀드 3Q 보고서 등으로 AI 내러티브 회복, 12월 FOMC 이후 유동성 전망을 보겠다는 스탠스이다.",
+      "relevance": "LOW",
+      "claims": [
+        {
+          "kind": "FACT",
+          "text": "앤트로픽이 찾은 것은 RSA/ECC가 아니라 NIST 격자 기반 PQC 대상 양자 알고리즘이며 현재 표준 크기에선 기존 공격보다 느림",
+          "tickers": [],
+          "verification": "PARTIAL",
+          "evidence_url": "https://www.entrust.com/blog/2026/08/why-mythos-finding-a-flaw-in-hawk-is-good-for-pqc",
+          "evidence_note": "앤트로픽 모델의 격자 기반 PQC 공격 연구는 2차 자료로 확인, ML-KEM 비영향 일치. 11/30 공개분 원문은 미확인.",
+          "due": null
+        },
+        {
+          "kind": "FACT",
+          "text": "비트코인 서명 해독에 오류정정 논리 큐비트 1,200~1,500개 이상 필요, 퀀티뉴엄 2027 하반기 100개 목표",
+          "tickers": [],
+          "verification": "UNVERIFIED",
+          "evidence_url": null,
+          "evidence_note": "공식 자료 확인 못함.",
+          "due": null
+        },
+        {
+          "kind": "PREDICTION",
+          "text": "비트코인 PQ 서명 메인넷 전환은 빨라야 2028~2029년",
+          "tickers": [],
+          "verification": "NOT_APPLICABLE",
+          "evidence_url": null,
+          "evidence_note": null,
+          "due": "2029-12-31"
+        },
+        {
+          "kind": "OPINION",
+          "text": "12월 FOMC 이후에야 유동성 전망이 잡히며 AI 새 수요 개방 기대가 커지는 중",
+          "tickers": [],
+          "verification": "NOT_APPLICABLE",
+          "evidence_url": null,
+          "evidence_note": null,
+          "due": null
+        }
+      ],
+      "thesis_impacts": [],
+      "new_candidates": [],
+      "portfolio_implication": "변경 없음. 암호화폐·보안 주제는 보유와 무관하고 12/9 FOMC 전후 분할 실행 권고만 유지."
+    },
+    {
+      "post_id": "234732",
+      "analyzed_at": "2026-12-02T01:30:00+09:00",
+      "title": "AI 암호의 틈은 '은하급 계산', 뉴트론은 가상 비행 100만 번 (11/30 데일리 시황)",
+      "author": "나스다큐",
+      "summary": "11/30 미국 마감 시황. 나스닥 +1.45%, S&P500 +0.65%이며 11월은 나스닥 -3.8%로 2008년 이후 최악의 11월이라고 한다. 앤트로픽 내부 모델이 NIST 양자내성암호(ML-KEM·ML-DSA)의 구조화 격자 가정을 공격하는 양자 알고리즘을 찾았으나 실제 표준 크기에선 쓸 수 없고 RSA와는 무관하다고 한다. 암호학자 그룹(CIRG)은 '은하급 계산'이 필요해 당장 위험은 없고 하이브리드·암호 민첩성을 권고했다고 소개한다. 보안·양자 ETF가 같이 올랐다.",
+      "relevance": "LOW",
+      "claims": [
+        {
+          "kind": "FACT",
+          "text": "앤트로픽 내부 모델이 NIST PQC 표준의 격자 가정을 겨냥한 양자 알고리즘을 발견, 실제 표준 크기에선 비실용적",
+          "tickers": [],
+          "verification": "PARTIAL",
+          "evidence_url": "https://www.entrust.com/blog/2026/08/why-mythos-finding-a-flaw-in-hawk-is-good-for-pqc",
+          "evidence_note": "검색에서 앤트로픽 Mythos의 격자 암호(HAWK) 취약점 공개(2026-07)는 2차 자료로 확인되나 11/30 발표·CIRG 평가문 자체는 검색에서 찾지 못함. ML-KEM 비영향이라는 점은 일치.",
+          "due": null
+        },
+        {
+          "kind": "FACT",
+          "text": "11월 나스닥 -3.8%, S&P500 -3.1%, 2008년 이후 최악의 11월",
+          "tickers": [],
+          "verification": "UNVERIFIED",
+          "evidence_url": null,
+          "evidence_note": "지수 데이터 직접 확인 못함(가격은 Actions 소관).",
+          "due": null
+        },
+        {
+          "kind": "OPINION",
+          "text": "AI가 암호학 최전선에 처음 직접 들어온 날이며 '한 번 바꾸고 끝'이라는 전제가 무너졌다",
+          "tickers": [],
+          "verification": "NOT_APPLICABLE",
+          "evidence_url": null,
+          "evidence_note": null,
+          "due": null
+        }
+      ],
+      "thesis_impacts": [],
+      "new_candidates": [],
+      "portfolio_implication": "변경 없음. 보유·후보 종목과 직접 연결된 주장이 없고 사이버보안·양자 테마는 추적 대상이 아니다."
+    },
+    {
+      "post_id": "234763",
+      "analyzed_at": "2026-12-02T01:30:00+09:00",
+      "title": "투자전공반 12월 일정 및 도서 공지!",
+      "author": "세상학개론 - 한정수 작가",
+      "summary": "투자전공반 12월 라이브·독서 일정과 도서 공지. 투자 내용 없음.",
+      "relevance": "NONE",
+      "claims": [],
+      "thesis_impacts": [],
+      "new_candidates": [],
+      "portfolio_implication": "변경 없음. 공지 글."
+    },
+    {
+      "post_id": "234832",
+      "analyzed_at": "2026-12-02T01:30:00+09:00",
+      "title": "AI의 다음 칸 1탄｜분자의 세계엔 아직 '린'이 없습니다",
+      "author": "나스다큐",
+      "summary": "나스다큐가 'AI가 수학을 먼저 푼 이유는 린이라는 채점기 때문'이라며, 신약·신소재에는 아직 채점기가 없고 물리 기반 계산으로 실험 전에 후보를 걸러 주는 슈뢰딩거(SDGR)가 그 자리에 가장 가깝다고 본다. 시장은 SDGR을 'AI에 밀리는 회사'로 보지만 저자는 반대로 본다. 공개 부분은 여기까지이고 밸류에이션·실적 근거는 본문에 없다.",
+      "relevance": "LOW",
+      "claims": [
+        {
+          "kind": "FACT",
+          "text": "슈뢰딩거는 세계 상위 20개 제약사가 모두 고객이고 물리 기반 계산으로 합성 전 후보를 평가",
+          "tickers": [
+            "SDGR"
+          ],
+          "verification": "UNVERIFIED",
+          "evidence_url": null,
+          "evidence_note": "Q3 2026 보도자료(11/4)는 ACV 약 $45M(+17%)·연간 가이던스 상향까지 2차 요약으로 확인했으나 '상위 20개 고객' 주장은 확인 못함. https://www.sec.gov/Archives/edgar/data/0001490978/000149097826000075/sdgr-20260930x8kxexx991.htm 원문 미열람.",
+          "due": null
+        },
+        {
+          "kind": "OPINION",
+          "text": "SDGR이 분자 세계에서 '린'에 가장 가까운 도구이며 시장 평가는 과도하게 비관적",
+          "tickers": [
+            "SDGR"
+          ],
+          "verification": "NOT_APPLICABLE",
+          "evidence_url": null,
+          "evidence_note": null,
+          "due": null
+        }
+      ],
+      "thesis_impacts": [],
+      "new_candidates": [
+        "SDGR"
+      ],
+      "portfolio_implication": "변경 없음. SDGR은 universe 밖이며 가치판단·편입 5개 질문 근거(밸류에이션, 12개월 KPI, 재원)가 글에 없어 관찰만 한다. 사용자가 요청하면 별도 아이디어 평가."
+    },
+    {
       "post_id": "233928",
       "analyzed_at": "2026-12-01T10:30:00+09:00",
       "title": "[11월 Q&A 애프터 노트] AI 버블이 정말 터지는 걸까요?",
@@ -1135,9 +1273,9 @@
           "tickers": [
             "CRWV"
           ],
-          "verification": "UNVERIFIED",
-          "evidence_url": null,
-          "evidence_note": "검색 결과는 2026-06 나스닥100 편입(CoreWeave, Nebius)만 확인. 12월 제외·MSCI 변경은 공식 공지 못 찾음(Nasdaq/MSCI 공지 직접 열람 불가).",
+          "verification": "CONFLICT",
+          "evidence_url": "https://mondovisione.com/news/nasdaq-100-index-june-2026-quarterly-changes-2026612/",
+          "evidence_note": "2026-06 정기변경에서 CRWV·NBIS가 Nasdaq-100에 편입됨(Nasdaq 공지). 12월 제외 보도는 검색에서 확인 안 됨(2026-12-02 KST).",
           "due": null
         },
         {
@@ -1310,7 +1448,9 @@
       "portfolio_implication": "변경 없음. 새 공식 실적·가이던스가 없고 매크로 이벤트(12/4 고용, 12/9 FOMC)와 NVDA 청문은 일정 점검 사항이다. 신규 Tactical 위험 추가는 이벤트 이후로 미루는 것이 합리적이나 목표 비중은 바꾸지 않는다."
     }
   ],
-  "new_candidates": [],
+  "new_candidates": [
+    "SDGR"
+  ],
   "report_paths": {
     "analyst_latest": "reports/analyst-latest.md",
     "decision_latest": "reports/decision-latest.md",

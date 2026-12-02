@@ -1,86 +1,87 @@
 {
- "post_id": "234431",
- "content_hash": "9c6210a7c784799872082622599977ac2b26f5a244d92d307b62989cffdee3d7",
- "analyzed_at": "2026-11-30T18:10:00+09:00",
- "title": "🎓11월 4주차 유튜브 라이브(11.29)",
- "author": "세상학개론 - 한정수 작가",
- "summary": "11/29 일요 라이브 녹화본 정리. 작가는 변동성 장세에도 AI 장기 확신이 더 커졌다고 하며 내년 하반기 인플레 둔화와 2027년 새 AI 시장 개방을 기대한다. 프론티어 랩 내부 토큰 사용량 재급증을 선행지표로 본다. 아이렌(IREN)·네오클라우드 중심 개인 보유 이야기가 대부분이며 매수·매도 추천은 하지 않는다고 반복한다. 엔비디아 선행 PER 8배, 하이닉스·마이크론 1~2배 등 밸류에이션 수치를 제시하나 출처는 없다.",
- "relevance": "MEDIUM",
- "claims": [
-  {
-   "kind": "FACT",
-   "text": "중국 국무원이 장중 이례적으로 증시 안정·유동성 공급을 언급, 나스닥 골든드래곤 지수 약 15% 반등",
-   "tickers": [],
-   "verification": "UNVERIFIED",
-   "evidence_note": "WebSearch로 2026-11 국무원 성명·15% 반등을 확인하지 못함. 날짜 미상의 SCMP/iTiger 기사에서 국무원 증시안정 메커니즘 언급과 골든드래곤 +1.67%만 확인되어 15%와 불일치 가능."
-  },
-  {
-   "kind": "FACT",
-   "text": "네비우스·코어위브가 월요일부터 나스닥 지수에서 제외된다는 이야기, 아이렌 MSCI 미드캡→스몰캡 이동",
-   "tickers": [
-    "CRWV"
-   ],
-   "verification": "UNVERIFIED",
-   "evidence_note": "검색 결과는 2026-06 나스닥100 편입(CoreWeave, Nebius)만 확인. 12월 제외·MSCI 변경은 공식 공지 못 찾음(Nasdaq/MSCI 공지 직접 열람 불가)."
-  },
-  {
-   "kind": "FACT",
-   "text": "엔비디아 선행 PER 약 8배, SK하이닉스·마이크론 1~2배(0.87배)",
-   "tickers": [
-    "NVDA"
-   ],
-   "verification": "UNVERIFIED",
-   "evidence_note": "출처·산식 없음. 하이닉스·마이크론 1배 이하 PER는 비정상적으로 낮아 컨센서스 가정 확인 전에는 사용 불가."
-  },
-  {
-   "kind": "FACT",
-   "text": "신용스프레드·CDS 프리미엄이 코어위브·오라클 주가를 따라 상승",
-   "tickers": [
-    "ORCL",
-    "CRWV"
-   ],
-   "verification": "UNVERIFIED",
-   "evidence_note": "공식 자료 미확인. data/market/regime.json의 credit 지표만 참고 가능."
-  },
-  {
-   "kind": "PREDICTION",
-   "text": "2027년 AI 새 시장이 더 크고 빠르게 열리고 내년 하반기부터 인플레가 하락 추세",
-   "tickers": [],
-   "verification": "NOT_APPLICABLE",
-   "due": "2027-12-31"
-  },
-  {
-   "kind": "OPINION",
-   "text": "프론티어 랩 내부 토큰 사용량 재증가가 AI 반등의 핵심 선행지표",
-   "tickers": [
-    "NVDA",
-    "AVGO"
-   ],
-   "verification": "NOT_APPLICABLE"
-  },
-  {
-   "kind": "OPINION",
-   "text": "네오클라우드 중 코어위브보다 아이렌·네비우스가 재무 안정성이 높다",
-   "tickers": [
-    "CRWV"
-   ],
-   "verification": "NOT_APPLICABLE"
-  }
- ],
- "thesis_impacts": [
-  {
-   "ticker": "NVDA",
-   "direction": "NEUTRAL",
-   "magnitude": "LOW",
-   "rationale": "AI 수요 확신 서술이며 새 공식 수치 없음. 의회 청문 관련 언급도 헤드라인 수준."
-  },
-  {
-   "ticker": "AVGO",
-   "direction": "NEUTRAL",
-   "magnitude": "LOW",
-   "rationale": "프론티어 랩 수요 낙관론은 간접적이며 근거가 의견 수준."
-  }
- ],
- "new_candidates": [],
- "portfolio_implication": "변경 없음. 개인 포트폴리오 서술·낙관론 위주이고 FACT는 미확인이다. 작가 자신이 평단 대비 손실 중이며 상관집중(AI CAPEX) 관점에서 신규 위험 추가 근거가 되지 않는다."
+  "post_id": "234431",
+  "content_hash": "9c6210a7c784799872082622599977ac2b26f5a244d92d307b62989cffdee3d7",
+  "analyzed_at": "2026-11-30T18:10:00+09:00",
+  "title": "🎓11월 4주차 유튜브 라이브(11.29)",
+  "author": "세상학개론 - 한정수 작가",
+  "summary": "11/29 일요 라이브 녹화본 정리. 작가는 변동성 장세에도 AI 장기 확신이 더 커졌다고 하며 내년 하반기 인플레 둔화와 2027년 새 AI 시장 개방을 기대한다. 프론티어 랩 내부 토큰 사용량 재급증을 선행지표로 본다. 아이렌(IREN)·네오클라우드 중심 개인 보유 이야기가 대부분이며 매수·매도 추천은 하지 않는다고 반복한다. 엔비디아 선행 PER 8배, 하이닉스·마이크론 1~2배 등 밸류에이션 수치를 제시하나 출처는 없다.",
+  "relevance": "MEDIUM",
+  "claims": [
+    {
+      "kind": "FACT",
+      "text": "중국 국무원이 장중 이례적으로 증시 안정·유동성 공급을 언급, 나스닥 골든드래곤 지수 약 15% 반등",
+      "tickers": [],
+      "verification": "UNVERIFIED",
+      "evidence_note": "WebSearch로 2026-11 국무원 성명·15% 반등을 확인하지 못함. 날짜 미상의 SCMP/iTiger 기사에서 국무원 증시안정 메커니즘 언급과 골든드래곤 +1.67%만 확인되어 15%와 불일치 가능."
+    },
+    {
+      "kind": "FACT",
+      "text": "네비우스·코어위브가 월요일부터 나스닥 지수에서 제외된다는 이야기, 아이렌 MSCI 미드캡→스몰캡 이동",
+      "tickers": [
+        "CRWV"
+      ],
+      "verification": "CONFLICT",
+      "evidence_note": "2026-06 정기변경에서 CRWV·NBIS가 Nasdaq-100에 편입됨(Nasdaq 공지). 12월 제외 보도는 검색에서 확인 안 됨(2026-12-02 KST).",
+      "evidence_url": "https://mondovisione.com/news/nasdaq-100-index-june-2026-quarterly-changes-2026612/"
+    },
+    {
+      "kind": "FACT",
+      "text": "엔비디아 선행 PER 약 8배, SK하이닉스·마이크론 1~2배(0.87배)",
+      "tickers": [
+        "NVDA"
+      ],
+      "verification": "UNVERIFIED",
+      "evidence_note": "출처·산식 없음. 하이닉스·마이크론 1배 이하 PER는 비정상적으로 낮아 컨센서스 가정 확인 전에는 사용 불가."
+    },
+    {
+      "kind": "FACT",
+      "text": "신용스프레드·CDS 프리미엄이 코어위브·오라클 주가를 따라 상승",
+      "tickers": [
+        "ORCL",
+        "CRWV"
+      ],
+      "verification": "UNVERIFIED",
+      "evidence_note": "공식 자료 미확인. data/market/regime.json의 credit 지표만 참고 가능."
+    },
+    {
+      "kind": "PREDICTION",
+      "text": "2027년 AI 새 시장이 더 크고 빠르게 열리고 내년 하반기부터 인플레가 하락 추세",
+      "tickers": [],
+      "verification": "NOT_APPLICABLE",
+      "due": "2027-12-31"
+    },
+    {
+      "kind": "OPINION",
+      "text": "프론티어 랩 내부 토큰 사용량 재증가가 AI 반등의 핵심 선행지표",
+      "tickers": [
+        "NVDA",
+        "AVGO"
+      ],
+      "verification": "NOT_APPLICABLE"
+    },
+    {
+      "kind": "OPINION",
+      "text": "네오클라우드 중 코어위브보다 아이렌·네비우스가 재무 안정성이 높다",
+      "tickers": [
+        "CRWV"
+      ],
+      "verification": "NOT_APPLICABLE"
+    }
+  ],
+  "thesis_impacts": [
+    {
+      "ticker": "NVDA",
+      "direction": "NEUTRAL",
+      "magnitude": "LOW",
+      "rationale": "AI 수요 확신 서술이며 새 공식 수치 없음. 의회 청문 관련 언급도 헤드라인 수준."
+    },
+    {
+      "ticker": "AVGO",
+      "direction": "NEUTRAL",
+      "magnitude": "LOW",
+      "rationale": "프론티어 랩 수요 낙관론은 간접적이며 근거가 의견 수준."
+    }
+  ],
+  "new_candidates": [],
+  "portfolio_implication": "변경 없음. 개인 포트폴리오 서술·낙관론 위주이고 FACT는 미확인이다. 작가 자신이 평단 대비 손실 중이며 상관집중(AI CAPEX) 관점에서 신규 위험 추가 근거가 되지 않는다."
 }

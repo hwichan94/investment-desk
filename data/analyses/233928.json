@@ -20,8 +20,9 @@
    "kind": "FACT",
    "text": "IREN은 이번 실적에서 담보 미설정 데이터센터·GPU 자산이 수십억 달러라고 언급, 주가는 청산가치 수준",
    "tickers": [],
-   "verification": "UNVERIFIED",
-   "evidence_note": "IREN은 추적 종목이 아니라 data/market/docs에 원문 없음. 청산가치 주장은 작가 추정."
+   "verification": "PARTIAL",
+   "evidence_note": "2026-12-03 검증: IR 보도자료로 총자산 $20.6B, 데이터센터 자산 $6B(토지·전력·DC 소유)는 확인. \"담보 미설정\" 표현과 청산가치 수준 주가 주장은 미확인.",
+   "evidence_url": "https://globenewswire.com/news-release/2026/11/05/3397020/0/en/iren-reports-q1-fy27-results.html"
   },
   {
    "kind": "OPINION",

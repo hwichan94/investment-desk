@@ -1,0 +1,75 @@
+{
+  "relevance": "HIGH",
+  "summary": "12/3 미국 시황 정리. 엔비디아 -3%(중국 수출 규정 관련 법무총괄 소환), ADP 11월 민간고용 7.6만명(예상 8만 하회), 호르무즈 충돌 격화로 10년물 5%대 유지. 테슬라 오스틴 로보택시 면적 확대·누적 1,000만 마일, 힘스 원격처방 규정, 플래닛랩스 발사계약을 소개. 버핏 별세 언급과 개인 소회 포함.",
+  "claims": [
+    {
+      "kind": "FACT",
+      "text": "엔비디아 -3%, 중국 수출 규정 준수 담당 법무총괄(Teter)이 의회에 소환됨",
+      "tickers": [
+        "NVDA"
+      ],
+      "verification": "PARTIAL",
+      "evidence_note": "2026-12-04 웹검색: 하원 3개 위원회가 Huang·법무총괄 Tim Teter 출석 요청(12/1~2), 상원 은행위가 12/3 공개청문회 요청한 보도 확인. 실제 출석·소환 경과와 주가 -3%는 확인 못함(언론 기반).",
+      "evidence_url": "https://www.aljazeera.com/amp/news/2026/11/13/nvidias-huang-lutnick-summoned-to-testify-to-us-senate"
+    },
+    {
+      "kind": "FACT",
+      "text": "ADP 11월 민간고용 7.6만명, 예상 8만명 하회",
+      "verification": "UNVERIFIED",
+      "evidence_note": "2026-12-04 웹검색에서 2026년 11월 ADP 보고서 확인 못함(검색 색인 미반영 가능). 10년물 5%대 수치도 공식 자료 미확인."
+    },
+    {
+      "kind": "FACT",
+      "text": "테슬라 오스틴 로보택시 면적 442→690 제곱마일(+56%), 누적 1,000만 마일, 일일 주행 8만→23만 마일",
+      "tickers": [
+        "TSLA"
+      ],
+      "verification": "UNVERIFIED",
+      "evidence_note": "2026-12-04 웹검색: 과거 확장 보도(약 443 제곱마일)는 확인되나 690 제곱마일·1,000만 마일은 확인 못함. 테슬라 IR/공식 X 근거 필요."
+    },
+    {
+      "kind": "FACT",
+      "text": "DEA 최종 규정으로 테스토스테론 원격 처방 제도화(힘스)",
+      "tickers": [
+        "HIMS"
+      ],
+      "verification": "UNVERIFIED",
+      "evidence_note": "공식 근거 확인 시도 없음/미발견. 보유·후보 아님."
+    },
+    {
+      "kind": "FACT",
+      "text": "호르무즈 충돌 격화, 상선 15척 운항불능, 선박보험·운송비→인플레이션 압력",
+      "verification": "UNVERIFIED",
+      "evidence_note": "NYT 인용 재전달. 공식 근거 미확인."
+    },
+    {
+      "kind": "OPINION",
+      "text": "로보택시는 확장 속도가 관건이며 자율주행 매출은 2027년 하반기부터 본격 기여",
+      "tickers": [
+        "TSLA"
+      ],
+      "verification": "NOT_APPLICABLE"
+    }
+  ],
+  "thesis_impacts": [
+    {
+      "ticker": "NVDA",
+      "direction": "NEUTRAL",
+      "magnitude": "LOW",
+      "rationale": "수출 규정 관련 정치 리스크 헤드라인. 공식 실적·가이던스 변화 없음. 이벤트 위험으로 모니터링."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "STRENGTHEN",
+      "magnitude": "LOW",
+      "rationale": "로보택시 확장 수치는 단일 의견·미검증이라 LOW."
+    }
+  ],
+  "new_candidates": [],
+  "portfolio_implication": "변경 없음. 미검증 단일 의견·헤드라인 위주이며 목표 비중을 바꿀 공식 근거 없음. NVDA 청문회 결과(12/3 밤)는 후속 공식 보도로 확인.",
+  "post_id": "235407",
+  "content_hash": "afa1fab7de00f6dbaafefeffe96258c44725d5918783a543d82069ccc075728d",
+  "title": "고용이 식어가지만 물가를 경계하는 시장 | 12-3 미국 시황 정리",
+  "author": "T3chfeed_테크피드",
+  "analyzed_at": "2026-12-04T03:00:00+09:00"
+}

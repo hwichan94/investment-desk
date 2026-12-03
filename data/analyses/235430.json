@@ -1,0 +1,48 @@
+{
+  "relevance": "MEDIUM",
+  "summary": "12/2 시황. 반도체(SOX -2.6%)와 바이오(XBI +2.5%)가 엇갈렸고 엔비디아 -3%가 반도체를 끌어내렸다. 10년물 5.08%, 연준 12·1월 연속 인상 확률 76% 반영, 바이오는 2년째 S&P500 초과성과이며 대형 제약사 M&A 수요가 상승을 받친다는 해석. 젠슨 황 청문회 결과를 확인한 뒤 판단하겠다는 입장.",
+  "claims": [
+    {
+      "kind": "FACT",
+      "text": "12/2 SOX -2.6%, XBI +2.5%, 나스닥 -0.45%",
+      "verification": "UNVERIFIED",
+      "evidence_note": "시장 데이터 공식 출처 미확인. data/market 가격 자료와 대조하지 않음."
+    },
+    {
+      "kind": "FACT",
+      "text": "10년물 5.08%, 12·1월 연속 인상 확률 76%",
+      "verification": "UNVERIFIED",
+      "evidence_note": "2026-12-04 웹검색 범위에서 확인 못함. data/market/regime.json 대조 필요."
+    },
+    {
+      "kind": "FACT",
+      "text": "젠슨 황 상원 은행위 공개청문회 12/3 예정",
+      "tickers": [
+        "NVDA"
+      ],
+      "verification": "PARTIAL",
+      "evidence_note": "상원 은행위원장이 12/3 출석 요청한 보도 확인, 이후 Lutnick은 12/10 출석 보도로 일정 상충. 공식 위원회 일정 미확인.",
+      "evidence_url": "https://www.aljazeera.com/amp/news/2026/11/13/nvidias-huang-lutnick-summoned-to-testify-to-us-senate"
+    },
+    {
+      "kind": "OPINION",
+      "text": "바이오 강세는 2년째 이어진 흐름이며 대형 제약사 M&A가 뒷받침",
+      "verification": "NOT_APPLICABLE"
+    }
+  ],
+  "thesis_impacts": [
+    {
+      "ticker": "NVDA",
+      "direction": "NEUTRAL",
+      "magnitude": "LOW",
+      "rationale": "청문회 헤드라인 리스크. 실적 변화 없음."
+    }
+  ],
+  "new_candidates": [],
+  "portfolio_implication": "변경 없음. 바이오는 비보유·비후보이며 단일 의견. 금리 5%대·인상 확률은 regime 모니터링 항목.",
+  "post_id": "235430",
+  "content_hash": "9d1823d5202c42f6421859546fc3b2462545e350dbd99890f3eb9a6cb110efed",
+  "title": "바이오 붐은 오고 있습니다. (12/2 데일리 시황)",
+  "author": "나스다큐",
+  "analyzed_at": "2026-12-04T03:00:00+09:00"
+}

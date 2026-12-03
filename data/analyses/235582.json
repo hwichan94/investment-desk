@@ -1,0 +1,40 @@
+{
+  "relevance": "LOW",
+  "summary": "17년간 움직이지 않던 사토시 시대 비트코인 지갑 4개가 이동했고, AI·빅테크 업체들이 양자내성보안(PQC) 전환 공동성명을 냈다는 이유로 RSA/ECC 취약 가능성을 추측한다. 사토시 물량 방출보다 심리 악화가 크며 8~12개월 약세 가능성을 본다는 시나리오 글.",
+  "claims": [
+    {
+      "kind": "FACT",
+      "text": "사토시 시대 지갑 4개가 17년 만에 이동",
+      "verification": "UNVERIFIED",
+      "evidence_note": "온체인 공식 근거 확인 못함."
+    },
+    {
+      "kind": "FACT",
+      "text": "Anthropic·OpenAI·Oracle·Cloudflare 등이 PQC 전환 촉구 공동성명",
+      "tickers": [
+        "ORCL"
+      ],
+      "verification": "UNVERIFIED",
+      "evidence_note": "2026-12-04 공식 자료 미확인(웹 도구 범위 내 시도하지 않은 항목은 아님: 상기 검색에서 관련 결과 없음)."
+    },
+    {
+      "kind": "PREDICTION",
+      "text": "비트코인 8개월~1년 약세 가능, 이후 커뮤니티 대응으로 회복",
+      "verification": "NOT_APPLICABLE",
+      "due": "2027-08-03"
+    },
+    {
+      "kind": "OPINION",
+      "text": "실제 물량 방출보다 심리적 충격이 더 크다",
+      "verification": "NOT_APPLICABLE"
+    }
+  ],
+  "thesis_impacts": [],
+  "new_candidates": [],
+  "portfolio_implication": "변경 없음. 암호화폐는 보유·후보 아님. ORCL 언급은 보안 성명 참여뿐이라 thesis 영향 없음.",
+  "post_id": "235582",
+  "content_hash": "58e5761dac3cdfca7440c3c180d2527adc1106c8dc8b6935a10426b461409bcc",
+  "title": "비트코인을 흔드는 또다른 '중대 발견'이 나왔나? (ft. 사토시)",
+  "author": "세상학개론 - 한정수 작가",
+  "analyzed_at": "2026-12-04T03:00:00+09:00"
+}

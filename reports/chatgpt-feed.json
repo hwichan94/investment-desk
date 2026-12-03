@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-03T22:07:37.064005+09:00",
+  "generated_at": "2026-12-04T01:07:20.731637+09:00",
   "horizon_hours": 72,
   "portfolio": {
     "as_of": "2026-12-03",
@@ -848,9 +848,9 @@
           "kind": "FACT",
           "text": "BAAJA 법안이 상하원을 통과, 환경영향평가·소송 기한 6년→150일 단축",
           "tickers": [],
-          "verification": "UNVERIFIED",
-          "evidence_url": null,
-          "evidence_note": "의회·백악관 공식 자료 검색으로 확인 못함.",
+          "verification": "PARTIAL",
+          "evidence_url": "https://www.bizpacreview.com/2026/11/20/senate-passes-landmark-permitting-reform-bill-1668304/",
+          "evidence_note": "2026-12-03 웹검색: 상원은 2026-11-19 62-33 통과, 소송 제기 기한 6년→150일 조항은 확인. 하원 표결은 확인되지 않아 \"상하원 통과\"는 미확인(언론 보도 기반, 의회 원문 아님).",
           "due": null
         },
         {
@@ -861,7 +861,7 @@
           ],
           "verification": "UNVERIFIED",
           "evidence_url": null,
-          "evidence_note": "검색에서 엔비디아-세레브라스 발표 확인 못함. 확인된 것은 AWS-Cerebras(2026-03, Trainium prefill/CS-3 decode)와 엔비디아 Groq 기반 decode 전략으로 글 서술과 상충 소지.",
+          "evidence_note": "2026-12-03 웹검색(NVIDIA/Cerebras 공식·IR 포함 결과)에서 NVIDIA–Cerebras 협력 확인 못함. 확인된 것은 AWS–Cerebras(Trainium prefill + CS-3 decode) 협력(https://press.aboutamazon.com/aws/2026/3/aws-and-cerebras-collaboration-aims-to-set-a-new-standard-for-ai-inference-speed-and-performance-in-the-cloud)이며 글의 주체 서술과 다를 수 있음. UNVERIFIED 유지.",
           "due": null
         },
         {
@@ -872,7 +872,7 @@
           ],
           "verification": "UNVERIFIED",
           "evidence_url": null,
-          "evidence_note": "AWS 공식 자료 확인 못함.",
+          "evidence_note": "2026-12-03 웹검색: Trainium3(2025-12 GA)는 확인되나 \"Ergo\" 아마존 오픈웨이트 모델 발표는 공식 자료에서 확인 못함. UNVERIFIED 유지.",
           "due": null
         },
         {
@@ -883,7 +883,7 @@
           ],
           "verification": "UNVERIFIED",
           "evidence_url": null,
-          "evidence_note": "IREN IR 확인 못함. 보유·후보 아님.",
+          "evidence_note": "IREN IR 확인 못함. 보유·후보 아님. (2026-12-03 재시도: 공식 근거 못 찾음.)",
           "due": null
         },
         {

@@ -1,72 +1,73 @@
 {
- "summary": "미국 인프라 인허가 완화 법안(BAAJA) 통과가 데이터센터 전력망 연결에 미치는 영향과 아이렌의 텍사스 부지 리스크를 분석한다. 엔비디아-세레브라스 협력, 아마존 Trainium3SR·오픈웨이트 모델 Ergo 발표를 근거로 AI 모델 경쟁이 심해질수록 AI 인프라(클라우드) 이익이 커진다고 본다. 프론티어 랩 해자는 아직 유지된다는 결론.",
- "relevance": "MEDIUM",
- "claims": [
-  {
-   "kind": "FACT",
-   "text": "BAAJA 법안이 상하원을 통과, 환경영향평가·소송 기한 6년→150일 단축",
-   "tickers": [],
-   "verification": "UNVERIFIED",
-   "evidence_note": "의회·백악관 공식 자료 검색으로 확인 못함."
-  },
-  {
-   "kind": "FACT",
-   "text": "엔비디아가 Cerebras와 다년 전략 협력, prefill은 GB300, decode는 CS-3",
-   "tickers": [
-    "NVDA"
-   ],
-   "verification": "UNVERIFIED",
-   "evidence_note": "검색에서 엔비디아-세레브라스 발표 확인 못함. 확인된 것은 AWS-Cerebras(2026-03, Trainium prefill/CS-3 decode)와 엔비디아 Groq 기반 decode 전략으로 글 서술과 상충 소지."
-  },
-  {
-   "kind": "FACT",
-   "text": "아마존이 Trainium3SR 칩과 오픈웨이트 모델 Ergo 발표",
-   "tickers": [
-    "AMZN"
-   ],
-   "verification": "UNVERIFIED",
-   "evidence_note": "AWS 공식 자료 확인 못함."
-  },
-  {
-   "kind": "FACT",
-   "text": "아이렌 Sweetwater 12/10 ERCOT 적격성 감사",
-   "tickers": [
+  "summary": "미국 인프라 인허가 완화 법안(BAAJA) 통과가 데이터센터 전력망 연결에 미치는 영향과 아이렌의 텍사스 부지 리스크를 분석한다. 엔비디아-세레브라스 협력, 아마존 Trainium3SR·오픈웨이트 모델 Ergo 발표를 근거로 AI 모델 경쟁이 심해질수록 AI 인프라(클라우드) 이익이 커진다고 본다. 프론티어 랩 해자는 아직 유지된다는 결론.",
+  "relevance": "MEDIUM",
+  "claims": [
+    {
+      "kind": "FACT",
+      "text": "BAAJA 법안이 상하원을 통과, 환경영향평가·소송 기한 6년→150일 단축",
+      "tickers": [],
+      "verification": "PARTIAL",
+      "evidence_note": "2026-12-03 웹검색: 상원은 2026-11-19 62-33 통과, 소송 제기 기한 6년→150일 조항은 확인. 하원 표결은 확인되지 않아 \"상하원 통과\"는 미확인(언론 보도 기반, 의회 원문 아님).",
+      "evidence_url": "https://www.bizpacreview.com/2026/11/20/senate-passes-landmark-permitting-reform-bill-1668304/"
+    },
+    {
+      "kind": "FACT",
+      "text": "엔비디아가 Cerebras와 다년 전략 협력, prefill은 GB300, decode는 CS-3",
+      "tickers": [
+        "NVDA"
+      ],
+      "verification": "UNVERIFIED",
+      "evidence_note": "2026-12-03 웹검색(NVIDIA/Cerebras 공식·IR 포함 결과)에서 NVIDIA–Cerebras 협력 확인 못함. 확인된 것은 AWS–Cerebras(Trainium prefill + CS-3 decode) 협력(https://press.aboutamazon.com/aws/2026/3/aws-and-cerebras-collaboration-aims-to-set-a-new-standard-for-ai-inference-speed-and-performance-in-the-cloud)이며 글의 주체 서술과 다를 수 있음. UNVERIFIED 유지."
+    },
+    {
+      "kind": "FACT",
+      "text": "아마존이 Trainium3SR 칩과 오픈웨이트 모델 Ergo 발표",
+      "tickers": [
+        "AMZN"
+      ],
+      "verification": "UNVERIFIED",
+      "evidence_note": "2026-12-03 웹검색: Trainium3(2025-12 GA)는 확인되나 \"Ergo\" 아마존 오픈웨이트 모델 발표는 공식 자료에서 확인 못함. UNVERIFIED 유지."
+    },
+    {
+      "kind": "FACT",
+      "text": "아이렌 Sweetwater 12/10 ERCOT 적격성 감사",
+      "tickers": [
+        "IREN"
+      ],
+      "verification": "UNVERIFIED",
+      "evidence_note": "IREN IR 확인 못함. 보유·후보 아님. (2026-12-03 재시도: 공식 근거 못 찾음.)"
+    },
+    {
+      "kind": "OPINION",
+      "text": "모델 경쟁 심화는 클라우드·인프라 이익에 유리하며 프론티어 랩 해자는 당분간 유지",
+      "tickers": [
+        "AMZN",
+        "NVDA"
+      ],
+      "verification": "NOT_APPLICABLE"
+    }
+  ],
+  "thesis_impacts": [
+    {
+      "ticker": "AMZN",
+      "direction": "NEUTRAL",
+      "magnitude": "LOW",
+      "rationale": "자체 칩·오픈 모델 전략 서술은 미검증 단일 의견."
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "NEUTRAL",
+      "magnitude": "LOW",
+      "rationale": "Cerebras 협력은 미확인. 추론 분리 구도 자체는 방향성 의견."
+    }
+  ],
+  "new_candidates": [
     "IREN"
-   ],
-   "verification": "UNVERIFIED",
-   "evidence_note": "IREN IR 확인 못함. 보유·후보 아님."
-  },
-  {
-   "kind": "OPINION",
-   "text": "모델 경쟁 심화는 클라우드·인프라 이익에 유리하며 프론티어 랩 해자는 당분간 유지",
-   "tickers": [
-    "AMZN",
-    "NVDA"
-   ],
-   "verification": "NOT_APPLICABLE"
-  }
- ],
- "thesis_impacts": [
-  {
-   "ticker": "AMZN",
-   "direction": "NEUTRAL",
-   "magnitude": "LOW",
-   "rationale": "자체 칩·오픈 모델 전략 서술은 미검증 단일 의견."
-  },
-  {
-   "ticker": "NVDA",
-   "direction": "NEUTRAL",
-   "magnitude": "LOW",
-   "rationale": "Cerebras 협력은 미확인. 추론 분리 구도 자체는 방향성 의견."
-  }
- ],
- "new_candidates": [
-  "IREN"
- ],
- "portfolio_implication": "변경 없음. IREN은 universe 밖이고 공식 근거 부족으로 관찰만. AI 인프라 동일 테마 집중도는 이미 높아 신규 편입 불필요.",
- "post_id": "235210",
- "content_hash": "dba06a978da07d486e12cab6056077f6c0361064be1d60419e54262c8746f9d7",
- "title": "엔비디아와 아마존이 무료로 AI 모델을 푸는 비밀 (ft. Ergo)",
- "author": "세상학개론 - 한정수 작가",
- "analyzed_at": "2026-12-03T01:20:00+09:00"
+  ],
+  "portfolio_implication": "변경 없음. IREN은 universe 밖이고 공식 근거 부족으로 관찰만. AI 인프라 동일 테마 집중도는 이미 높아 신규 편입 불필요.",
+  "post_id": "235210",
+  "content_hash": "dba06a978da07d486e12cab6056077f6c0361064be1d60419e54262c8746f9d7",
+  "title": "엔비디아와 아마존이 무료로 AI 모델을 푸는 비밀 (ft. Ergo)",
+  "author": "세상학개론 - 한정수 작가",
+  "analyzed_at": "2026-12-03T01:20:00+09:00"
 }

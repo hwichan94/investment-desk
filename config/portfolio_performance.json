@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-12-03",
+  "currency": "KRW",
+  "strategy_start": "2025-01-01",
+  "scope": "All four brokerage accounts; includes historical losses and withdrawals",
+  "method": "External deposits minus external withdrawals; excludes FX, securities trades, dividends, interest and internal settlement. Inter-broker transfers cancel in aggregate net contributions.",
+  "accounts": [
+    {
+      "broker": "나무증권",
+      "external_deposits_krw": 33781180,
+      "external_withdrawals_krw": 20188691,
+      "net_contributions_krw": 13592489,
+      "status": "reconciled_from_supplied_history",
+      "annual_net_contributions_krw": {
+        "2019": 80,
+        "2020": 2754514,
+        "2021": 1580325,
+        "2022": -139543,
+        "2023": 917,
+        "2024": 170425,
+        "2025": 7001000,
+        "2026": 2224771
+      },
+      "notes": [
+        "2020-08-24 withdrawal 3757000 verified; already included.",
+        "2024 same-day matching 200100 deposit/withdrawal included in both totals, with no net effect."
+      ]
+    },
+    {
+      "broker": "한국투자증권",
+      "external_deposits_krw": 13000000,
+      "external_withdrawals_krw": 0,
+      "net_contributions_krw": 13000000,
+      "status": "reconciled_from_supplied_history",
+      "annual_net_contributions_krw": {
+        "2025": 12000000,
+        "2026": 1000000
+      },
+      "notes": [
+        "No transactions before 2025, user confirmed."
+      ]
+    },
+    {
+      "broker": "토스증권",
+      "external_deposits_krw": 17110564,
+      "external_withdrawals_krw": 5154777,
+      "net_contributions_krw": 11955787,
+      "status": "reconciled_from_supplied_history",
+      "annual_net_contributions_krw": {
+        "2021": -4266,
+        "2025": -10000,
+        "2026": 11970053
+      },
+      "notes": [
+        "No external USD deposits/withdrawals reported; event awards excluded from contributions."
+      ]
+    },
+    {
+      "broker": "카카오페이증권",
+      "external_deposits_krw": null,
+      "external_withdrawals_krw": null,
+      "net_contributions_krw": -85297,
+      "status": "principal_and_profit_fully_withdrawn_user_confirmed; exact_net_cash_flow_estimated_from_realized_pnl",
+      "realized_pnl_2026_krw": 85297,
+      "annual_net_contributions_krw": {
+        "2026": -85297
+      },
+      "remaining_invested_cash_principal_krw": 0,
+      "notes": [
+        "All deposited principal and profits withdrawn, user confirmed. Actual cash-flow totals and timing not supplied; net contribution estimate assumes withdrawn net gain equals reported realized P&L, with no other income or cash-flow adjustments. Remaining holding is a free event award."
+      ]
+    }
+  ],
+  "net_contributions_krw": 38462979,
+  "net_contributions_before_2025_krw": 4362452,
+  "net_contributions_since_2025_krw": 34100527,
+  "net_contributions_status": "working_estimate_due_to_kakao_exact_cash_flow_not_provided",
+  "additional_domestic_holdings": [
+    {
+      "broker": "카카오페이증권",
+      "ticker": "000660",
+      "exchange": "KOSPI",
+      "name": "SK하이닉스",
+      "currency": "KRW",
+      "shares": 0.004,
+      "broker_display_average_cost_krw": 1405750,
+      "broker_display_cost_basis_krw": 5623,
+      "actual_cash_paid_krw": 0,
+      "snapshot_market_value_krw": 5348,
+      "source": "event award; user confirmed",
+      "cash_krw": 0,
+      "cash_usd": 0
+    }
+  ],
+  "notes": [
+    "Separate from USD trading engine config/portfolio.json. Do not use net contributions as individual stock acquisition costs or investable cash.",
+    "Use additional domestic holdings once, alongside USD portfolio; do not double count broker and consolidated holdings.",
+    "Full-period performance requires actual total assets; strategy performance since 2025 requires opening assets at 2024-12-31; XIRR requires dated external cash flows. Exact lifetime result assumes no earlier unreported assets or flows.",
+    "Possible matched inter-broker transfer on 2025-10-18 (2000000 KRW); net aggregate unaffected; gross totals not consolidated.",
+    "No account numbers or personal names stored."
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "post_id": "235762",
+  "content_hash": "e24e3d9ec69929a11f15123d4b2767ae2a3aae5a5209c4589c7a7dddc0343005",
+  "analyzed_at": "2026-12-05T06:10:00+09:00",
+  "title": "비트코인 폭락 정리 (feat. 대응법)",
+  "author": "T3chfeed_테크피드",
+  "summary": "12/2~12/3 양자내성암호(PQC) 전환 가속 뉴스가 비트코인 급락·연쇄청산을 불렀다는 정리. 코인베이스는 수탁 BTC 보호가 가능하나 비트코인 서명 체계는 커뮤니티가 해결해야 하며, 비트코인 개발자 목표는 2027년 1월 말 초안. 필자는 긍정 60%·부정 20~30%로 보고 IONQ와 BTC/COIN을 함께 보유한다고 밝힘. 보유·후보 종목(NVDA·PLTR·TSLA 등)과 직접 관련 없음.",
+  "relevance": "LOW",
+  "claims": [
+    {
+      "kind": "FACT",
+      "text": "코인베이스가 PQC 대응을 올해 초부터 준비(자문위원회·PQ-CoreKMS·BIP-360 참여)",
+      "verification": "PARTIAL",
+      "evidence_note": "WebSearch: Bitcoin Magazine·Quantum Insider 등이 PQ-CoreKMS와 BIP-360 참여를 보도. 일정 세부와 '코드 레드' 표현은 확인 못함(매체 간 날짜 불일치). 공식 Coinbase 원문 미확인.",
+      "evidence_url": "https://bitcoinmagazine.com/news/coinbase-building-post-quantum-solutions"
+    },
+    {
+      "kind": "FACT",
+      "text": "11/30 앤트로픽 격자암호 연구, 12/2 미 정부 권고, 빅테크 8개사 공동 성명",
+      "verification": "UNVERIFIED",
+      "evidence_note": "공식 원문을 검색으로 찾지 못함. 12/4 시황(235685)에서도 미확인이었던 항목."
+    },
+    {
+      "kind": "FACT",
+      "text": "비트코인 개발자 공동성명, 목표 2027년 1월 말 초안",
+      "verification": "UNVERIFIED",
+      "evidence_note": "공식 채널 확인 못함."
+    },
+    {
+      "kind": "PREDICTION",
+      "text": "긍정 시나리오 60%, 부정 20~30%",
+      "verification": "NOT_APPLICABLE",
+      "evidence_note": "필자 주관 확률."
+    },
+    {
+      "kind": "OPINION",
+      "text": "하나만 고른다면 양자컴퓨터(IONQ)가 BTC보다 범용적",
+      "verification": "NOT_APPLICABLE",
+      "evidence_note": "필자 의견."
+    }
+  ],
+  "thesis_impacts": [],
+  "new_candidates": [],
+  "portfolio_implication": "변경 없음. BTC/COIN/IONQ는 비보유·비후보이며 필자 베팅 성격이 강해 근거 부족. 보유 종목 thesis와 무관."
+}

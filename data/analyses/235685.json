@@ -1,0 +1,83 @@
+{
+  "post_id": "235685",
+  "content_hash": "8f1d50060a872ceb7fb108987cb8f606f068f24b78627b656b7c9b9e9a0a20e5",
+  "analyzed_at": "2026-12-04T19:10:00+09:00",
+  "title": "비트코인의 폭락 | 12-04 미국 시황 정리",
+  "author": "T3chfeed_테크피드",
+  "summary": "12/4 시황. NSA·빅테크의 양자내성암호(PQC) 전환 성명으로 비트코인 급락, 코인베이스 -9.9%, 아이온큐 +20%. 젠슨 황 청문회에서 칩이 중국에 있을 가능성은 인정했으나 결정적 위법 증거는 없다는 해석. 테슬라 주총에서 SpaceX 합병은 미합의, 팔란티어는 NATO 동부 AI 체계 확장. 필자는 비트코인을 처분하지 않고 관망.",
+  "relevance": "MEDIUM",
+  "claims": [
+    {
+      "kind": "FACT",
+      "text": "NSA가 PQC 전환을 권고하고 이는 '즉각적·광범위한 위협은 아니다'라는 입장",
+      "verification": "PARTIAL",
+      "evidence_url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/3498776/post-quantum-cryptography-cisa-nist-and-nsa-recommend-how-to-prepare-now/",
+      "evidence_note": "NSA 11/4 PQC 가이드는 확인했으나 12/2 권고문·빅테크 8곳 공동성명 원문은 검색에서 못 찾음."
+    },
+    {
+      "kind": "FACT",
+      "text": "젠슨 황이 공개 청문회에서 엔비디아 칩이 중국에 있을 가능성을 인정",
+      "verification": "UNVERIFIED",
+      "tickers": [
+        "NVDA"
+      ],
+      "evidence_url": "https://www.aljazeera.com/economy/2026/11/13/nvidias-huang-lutnick-summoned-to-testify-to-us-senate",
+      "evidence_note": "청문회 일정(12/3)만 확인. 발언 내용은 청문회 이후 공식 기록·보도를 찾지 못함."
+    },
+    {
+      "kind": "FACT",
+      "text": "테슬라: SpaceX 합병 미합의, 로보택시 라스베이거스·애리조나 진출 예정, 29년 1분기 태양광 공장 양산",
+      "verification": "PARTIAL",
+      "tickers": [
+        "TSLA"
+      ],
+      "evidence_url": "https://electrek.co/2026/10/19/tesla-tsla-proxy-annual-meeting-spacex-merger/",
+      "evidence_note": "주총 12/3 개최, 안건에 합병 표결 없음 확인. 주총 당일 발언·태양광 공장은 확인 못함."
+    },
+    {
+      "kind": "FACT",
+      "text": "팔란티어 MAVEN이 NATO 동부 전선 Kill Web에 사용",
+      "verification": "PARTIAL",
+      "tickers": [
+        "PLTR"
+      ],
+      "evidence_url": "https://thenextweb.com/news/nato-ai-kill-web-eastern-flank-deterrence-russia",
+      "evidence_note": "NATO MSS 도입(2025-03 계약, 2026-06 운영 개시)은 보도 확인. 12월 LANDEURO 발표 자체는 못 찾음. 2차 매체."
+    },
+    {
+      "kind": "OPINION",
+      "text": "테슬라 최근 강세는 합병 프리미엄 기대 때문이며 무산 시 하락 가능",
+      "verification": "NOT_APPLICABLE",
+      "tickers": [
+        "TSLA"
+      ]
+    },
+    {
+      "kind": "OPINION",
+      "text": "비트코인은 처분하지 않고 관망",
+      "verification": "NOT_APPLICABLE"
+    }
+  ],
+  "thesis_impacts": [
+    {
+      "ticker": "NVDA",
+      "direction": "NEUTRAL",
+      "magnitude": "LOW",
+      "rationale": "청문회 이벤트 위험은 유지되나 결정적 증거 없다는 단일 의견. 공식 기록 미확인."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "NEUTRAL",
+      "magnitude": "LOW",
+      "rationale": "합병 프리미엄은 투기적 요인. 합병 표결 안건 없음(proxy)."
+    },
+    {
+      "ticker": "PLTR",
+      "direction": "STRENGTHEN",
+      "magnitude": "LOW",
+      "rationale": "NATO 확장 보도는 기존 정부 부문 thesis와 일치하나 공식 확인 약함."
+    }
+  ],
+  "new_candidates": [],
+  "portfolio_implication": "변경 없음. 헤드라인·단일 의견이며 공식 근거로 보강된 thesis 변화 없음. 비트코인·양자 종목은 비보유."
+}

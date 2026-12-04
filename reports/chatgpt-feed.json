@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-04T18:43:20.795339+09:00",
+  "generated_at": "2026-12-04T19:07:33.193237+09:00",
   "horizon_hours": 72,
   "portfolio": {
     "as_of": "2026-12-03",
@@ -749,76 +749,6 @@
   },
   "recent_analyses": [
     {
-      "post_id": "235485",
-      "analyzed_at": "2026-12-04T03:00:00+09:00",
-      "title": "📌라이브 공지 : 12월 1주차 <투자학개론> 라이브!",
-      "author": "세상학개론 - 한정수 작가",
-      "summary": "12/3(목) 20시 투자학개론 라이브 공지(주요 시장 이벤트와 포트폴리오 관리). 투자 내용 없음.",
-      "relevance": "NONE",
-      "claims": [],
-      "thesis_impacts": [],
-      "new_candidates": [],
-      "portfolio_implication": "변경 없음. 공지 글."
-    },
-    {
-      "post_id": "235430",
-      "analyzed_at": "2026-12-04T03:00:00+09:00",
-      "title": "바이오 붐은 오고 있습니다. (12/2 데일리 시황)",
-      "author": "나스다큐",
-      "summary": "12/2 시황. 반도체(SOX -2.6%)와 바이오(XBI +2.5%)가 엇갈렸고 엔비디아 -3%가 반도체를 끌어내렸다. 10년물 5.08%, 연준 12·1월 연속 인상 확률 76% 반영, 바이오는 2년째 S&P500 초과성과이며 대형 제약사 M&A 수요가 상승을 받친다는 해석. 젠슨 황 청문회 결과를 확인한 뒤 판단하겠다는 입장.",
-      "relevance": "MEDIUM",
-      "claims": [
-        {
-          "kind": "FACT",
-          "text": "12/2 SOX -2.6%, XBI +2.5%, 나스닥 -0.45%",
-          "tickers": [],
-          "verification": "UNVERIFIED",
-          "evidence_url": null,
-          "evidence_note": "시장 데이터 공식 출처 미확인. data/market 가격 자료와 대조하지 않음.",
-          "due": null
-        },
-        {
-          "kind": "FACT",
-          "text": "10년물 5.08%, 12·1월 연속 인상 확률 76%",
-          "tickers": [],
-          "verification": "UNVERIFIED",
-          "evidence_url": null,
-          "evidence_note": "2026-12-04 웹검색 범위에서 확인 못함. data/market/regime.json 대조 필요.",
-          "due": null
-        },
-        {
-          "kind": "FACT",
-          "text": "젠슨 황 상원 은행위 공개청문회 12/3 예정",
-          "tickers": [
-            "NVDA"
-          ],
-          "verification": "PARTIAL",
-          "evidence_url": "https://www.aljazeera.com/amp/news/2026/11/13/nvidias-huang-lutnick-summoned-to-testify-to-us-senate",
-          "evidence_note": "상원 은행위원장이 12/3 출석 요청한 보도 확인, 이후 Lutnick은 12/10 출석 보도로 일정 상충. 공식 위원회 일정 미확인.",
-          "due": null
-        },
-        {
-          "kind": "OPINION",
-          "text": "바이오 강세는 2년째 이어진 흐름이며 대형 제약사 M&A가 뒷받침",
-          "tickers": [],
-          "verification": "NOT_APPLICABLE",
-          "evidence_url": null,
-          "evidence_note": null,
-          "due": null
-        }
-      ],
-      "thesis_impacts": [
-        {
-          "ticker": "NVDA",
-          "direction": "NEUTRAL",
-          "magnitude": "LOW",
-          "rationale": "청문회 헤드라인 리스크. 실적 변화 없음."
-        }
-      ],
-      "new_candidates": [],
-      "portfolio_implication": "변경 없음. 바이오는 비보유·비후보이며 단일 의견. 금리 5%대·인상 확률은 regime 모니터링 항목."
-    },
-    {
       "post_id": "235407",
       "analyzed_at": "2026-12-04T03:00:00+09:00",
       "title": "고용이 식어가지만 물가를 경계하는 시장 | 12-3 미국 시황 정리",
@@ -956,6 +886,164 @@
       "thesis_impacts": [],
       "new_candidates": [],
       "portfolio_implication": "변경 없음. 암호화폐는 보유·후보 아님. ORCL 언급은 보안 성명 참여뿐이라 thesis 영향 없음."
+    },
+    {
+      "post_id": "235430",
+      "analyzed_at": "2026-12-04T03:00:00+09:00",
+      "title": "바이오 붐은 오고 있습니다. (12/2 데일리 시황)",
+      "author": "나스다큐",
+      "summary": "12/2 시황. 반도체(SOX -2.6%)와 바이오(XBI +2.5%)가 엇갈렸고 엔비디아 -3%가 반도체를 끌어내렸다. 10년물 5.08%, 연준 12·1월 연속 인상 확률 76% 반영, 바이오는 2년째 S&P500 초과성과이며 대형 제약사 M&A 수요가 상승을 받친다는 해석. 젠슨 황 청문회 결과를 확인한 뒤 판단하겠다는 입장.",
+      "relevance": "MEDIUM",
+      "claims": [
+        {
+          "kind": "FACT",
+          "text": "12/2 SOX -2.6%, XBI +2.5%, 나스닥 -0.45%",
+          "tickers": [],
+          "verification": "UNVERIFIED",
+          "evidence_url": null,
+          "evidence_note": "시장 데이터 공식 출처 미확인. data/market 가격 자료와 대조하지 않음.",
+          "due": null
+        },
+        {
+          "kind": "FACT",
+          "text": "10년물 5.08%, 12·1월 연속 인상 확률 76%",
+          "tickers": [],
+          "verification": "UNVERIFIED",
+          "evidence_url": null,
+          "evidence_note": "2026-12-04 웹검색 범위에서 확인 못함. data/market/regime.json 대조 필요.",
+          "due": null
+        },
+        {
+          "kind": "FACT",
+          "text": "젠슨 황 상원 은행위 공개청문회 12/3 예정",
+          "tickers": [
+            "NVDA"
+          ],
+          "verification": "PARTIAL",
+          "evidence_url": "https://www.aljazeera.com/amp/news/2026/11/13/nvidias-huang-lutnick-summoned-to-testify-to-us-senate",
+          "evidence_note": "상원 은행위원장이 12/3 출석 요청한 보도 확인, 이후 Lutnick은 12/10 출석 보도로 일정 상충. 공식 위원회 일정 미확인.",
+          "due": null
+        },
+        {
+          "kind": "OPINION",
+          "text": "바이오 강세는 2년째 이어진 흐름이며 대형 제약사 M&A가 뒷받침",
+          "tickers": [],
+          "verification": "NOT_APPLICABLE",
+          "evidence_url": null,
+          "evidence_note": null,
+          "due": null
+        }
+      ],
+      "thesis_impacts": [
+        {
+          "ticker": "NVDA",
+          "direction": "NEUTRAL",
+          "magnitude": "LOW",
+          "rationale": "청문회 헤드라인 리스크. 실적 변화 없음."
+        }
+      ],
+      "new_candidates": [],
+      "portfolio_implication": "변경 없음. 바이오는 비보유·비후보이며 단일 의견. 금리 5%대·인상 확률은 regime 모니터링 항목."
+    },
+    {
+      "post_id": "235485",
+      "analyzed_at": "2026-12-04T03:00:00+09:00",
+      "title": "📌라이브 공지 : 12월 1주차 <투자학개론> 라이브!",
+      "author": "세상학개론 - 한정수 작가",
+      "summary": "12/3(목) 20시 투자학개론 라이브 공지(주요 시장 이벤트와 포트폴리오 관리). 투자 내용 없음.",
+      "relevance": "NONE",
+      "claims": [],
+      "thesis_impacts": [],
+      "new_candidates": [],
+      "portfolio_implication": "변경 없음. 공지 글."
+    },
+    {
+      "post_id": "234974",
+      "analyzed_at": "2026-12-03T01:20:00+09:00",
+      "title": "나스닥의 반등과 함께 올라가는 채권 금리 | 12-02 미국 시황 정리",
+      "author": "T3chfeed_테크피드",
+      "summary": "12/1 시황: JOLTS 구인 증가·채용 감소, 10년물 5% 재돌파로 금리 인상 우려 지속. 엔비디아 우주용 서버(카이버 갤럭시), 팔란티어 FIS 5년 계약, 앱셀레라·템퍼스 소식, 젠슨 황 의회 청문회 입장문을 전한다. 작성자는 블룸에너지를 전량 매도해 현금을 확보했고 금요일 고용보고서를 변수로 본다.",
+      "relevance": "MEDIUM",
+      "claims": [
+        {
+          "kind": "FACT",
+          "text": "JOLTS 10월 구인 773.9만 건(예상 745만), 채용 536.5만명 감소",
+          "tickers": [],
+          "verification": "UNVERIFIED",
+          "evidence_url": null,
+          "evidence_note": "BLS 검색에서 해당 수치 확인 못함(다른 연도 수치만 검색됨).",
+          "due": null
+        },
+        {
+          "kind": "FACT",
+          "text": "엔비디아가 스페이스X와 공동 설계한 우주 데이터센터용 슈퍼컴퓨터 카이버 갤럭시를 GTC에서 공개",
+          "tickers": [
+            "NVDA"
+          ],
+          "verification": "PARTIAL",
+          "evidence_url": "https://nvidianews.nvidia.com/news/space-computing",
+          "evidence_note": "엔비디아가 2026-03 GTC에서 우주 컴퓨팅 플랫폼(Vera Rubin Space Module)을 발표한 것은 공식 보도자료로 확인. 카이버 갤럭시·스페이스X 공동설계·12월 GTC 워싱턴 발표는 검색에서 확인 못함.",
+          "due": null
+        },
+        {
+          "kind": "FACT",
+          "text": "팔란티어가 FIS와 5년 전사 계약 체결(Bain Capital 계열)",
+          "tickers": [
+            "PLTR"
+          ],
+          "verification": "UNVERIFIED",
+          "evidence_url": null,
+          "evidence_note": "Palantir/FIS 공식 보도자료를 검색으로 찾지 못함(FIS-Anthropic 제휴만 검색됨).",
+          "due": null
+        },
+        {
+          "kind": "FACT",
+          "text": "젠슨 황이 비공개 청문회에서 수출통제 준수·우회수출 부인 입장문 공개",
+          "tickers": [
+            "NVDA"
+          ],
+          "verification": "UNVERIFIED",
+          "evidence_url": null,
+          "evidence_note": "공식 자료 확인 못함.",
+          "due": null
+        },
+        {
+          "kind": "OPINION",
+          "text": "금요일 고용보고서가 2027년 금리 인상 압박 완화 여부의 관건",
+          "tickers": [],
+          "verification": "NOT_APPLICABLE",
+          "evidence_url": null,
+          "evidence_note": null,
+          "due": null
+        },
+        {
+          "kind": "PREDICTION",
+          "text": "ABCL635 12주차·연장 임상 데이터 2027년 초 공개",
+          "tickers": [
+            "ABCL"
+          ],
+          "verification": "NOT_APPLICABLE",
+          "evidence_url": null,
+          "evidence_note": null,
+          "due": "2027-06-30"
+        }
+      ],
+      "thesis_impacts": [
+        {
+          "ticker": "PLTR",
+          "direction": "NEUTRAL",
+          "magnitude": "LOW",
+          "rationale": "FIS 계약은 미확인 단일 보도이며 규모 미공개. 판단 변경 근거 아님."
+        },
+        {
+          "ticker": "NVDA",
+          "direction": "NEUTRAL",
+          "magnitude": "LOW",
+          "rationale": "청문회 리스크 장기화 가능성은 의견·미검증. 우주 컴퓨팅은 장기 옵션."
+        }
+      ],
+      "new_candidates": [],
+      "portfolio_implication": "변경 없음. 금리 5% 재돌파·12/9 FOMC·금요일 고용보고서 불확실성은 기존 분할 실행 권고로 이미 처리. 공식 근거 없는 단일 의견으로 비중을 바꾸지 않는다."
     },
     {
       "post_id": "235210",
@@ -1121,118 +1209,44 @@
       "portfolio_implication": "변경 없음. RKLB는 공식 근거·비교 분석 없이 편입하지 않고, TSLA-스페이스X 합병은 공식 공시 확인 시 재심사."
     },
     {
-      "post_id": "234974",
-      "analyzed_at": "2026-12-03T01:20:00+09:00",
-      "title": "나스닥의 반등과 함께 올라가는 채권 금리 | 12-02 미국 시황 정리",
-      "author": "T3chfeed_테크피드",
-      "summary": "12/1 시황: JOLTS 구인 증가·채용 감소, 10년물 5% 재돌파로 금리 인상 우려 지속. 엔비디아 우주용 서버(카이버 갤럭시), 팔란티어 FIS 5년 계약, 앱셀레라·템퍼스 소식, 젠슨 황 의회 청문회 입장문을 전한다. 작성자는 블룸에너지를 전량 매도해 현금을 확보했고 금요일 고용보고서를 변수로 본다.",
-      "relevance": "MEDIUM",
+      "post_id": "234942",
+      "analyzed_at": "2026-12-02T01:30:00+09:00",
+      "title": "앤트로픽의 '중대 발견', 비트코인과 이더리움은 괜찮을까? (ft. PQC)",
+      "author": "세상학개론 - 한정수 작가",
+      "summary": "한정수 작가가 앤트로픽 발견이 RSA/ECC가 아니라 NIST 격자 기반 PQC(ML-KEM·ML-DSA)를 겨냥한 양자 알고리즘이며 당장 영향은 없고 하이브리드 암호·암호 민첩성 흐름이 가속된다고 정리한다. 비트코인은 서명(ECC) 전환이 2028~29년 이후라 이론적 위험은 있으나 물리적 안전마진이 있다고 본다. 레오폴드 펀드 3Q 보고서 등으로 AI 내러티브 회복, 12월 FOMC 이후 유동성 전망을 보겠다는 스탠스이다.",
+      "relevance": "LOW",
       "claims": [
         {
           "kind": "FACT",
-          "text": "JOLTS 10월 구인 773.9만 건(예상 745만), 채용 536.5만명 감소",
+          "text": "앤트로픽이 찾은 것은 RSA/ECC가 아니라 NIST 격자 기반 PQC 대상 양자 알고리즘이며 현재 표준 크기에선 기존 공격보다 느림",
           "tickers": [],
-          "verification": "UNVERIFIED",
-          "evidence_url": null,
-          "evidence_note": "BLS 검색에서 해당 수치 확인 못함(다른 연도 수치만 검색됨).",
-          "due": null
-        },
-        {
-          "kind": "FACT",
-          "text": "엔비디아가 스페이스X와 공동 설계한 우주 데이터센터용 슈퍼컴퓨터 카이버 갤럭시를 GTC에서 공개",
-          "tickers": [
-            "NVDA"
-          ],
           "verification": "PARTIAL",
-          "evidence_url": "https://nvidianews.nvidia.com/news/space-computing",
-          "evidence_note": "엔비디아가 2026-03 GTC에서 우주 컴퓨팅 플랫폼(Vera Rubin Space Module)을 발표한 것은 공식 보도자료로 확인. 카이버 갤럭시·스페이스X 공동설계·12월 GTC 워싱턴 발표는 검색에서 확인 못함.",
+          "evidence_url": "https://www.entrust.com/blog/2026/08/why-mythos-finding-a-flaw-in-hawk-is-good-for-pqc",
+          "evidence_note": "앤트로픽 모델의 격자 기반 PQC 공격 연구는 2차 자료로 확인, ML-KEM 비영향 일치. 11/30 공개분 원문은 미확인.",
           "due": null
         },
         {
           "kind": "FACT",
-          "text": "팔란티어가 FIS와 5년 전사 계약 체결(Bain Capital 계열)",
-          "tickers": [
-            "PLTR"
-          ],
-          "verification": "UNVERIFIED",
-          "evidence_url": null,
-          "evidence_note": "Palantir/FIS 공식 보도자료를 검색으로 찾지 못함(FIS-Anthropic 제휴만 검색됨).",
-          "due": null
-        },
-        {
-          "kind": "FACT",
-          "text": "젠슨 황이 비공개 청문회에서 수출통제 준수·우회수출 부인 입장문 공개",
-          "tickers": [
-            "NVDA"
-          ],
+          "text": "비트코인 서명 해독에 오류정정 논리 큐비트 1,200~1,500개 이상 필요, 퀀티뉴엄 2027 하반기 100개 목표",
+          "tickers": [],
           "verification": "UNVERIFIED",
           "evidence_url": null,
           "evidence_note": "공식 자료 확인 못함.",
           "due": null
         },
         {
-          "kind": "OPINION",
-          "text": "금요일 고용보고서가 2027년 금리 인상 압박 완화 여부의 관건",
+          "kind": "PREDICTION",
+          "text": "비트코인 PQ 서명 메인넷 전환은 빨라야 2028~2029년",
           "tickers": [],
           "verification": "NOT_APPLICABLE",
           "evidence_url": null,
           "evidence_note": null,
-          "due": null
-        },
-        {
-          "kind": "PREDICTION",
-          "text": "ABCL635 12주차·연장 임상 데이터 2027년 초 공개",
-          "tickers": [
-            "ABCL"
-          ],
-          "verification": "NOT_APPLICABLE",
-          "evidence_url": null,
-          "evidence_note": null,
-          "due": "2027-06-30"
-        }
-      ],
-      "thesis_impacts": [
-        {
-          "ticker": "PLTR",
-          "direction": "NEUTRAL",
-          "magnitude": "LOW",
-          "rationale": "FIS 계약은 미확인 단일 보도이며 규모 미공개. 판단 변경 근거 아님."
-        },
-        {
-          "ticker": "NVDA",
-          "direction": "NEUTRAL",
-          "magnitude": "LOW",
-          "rationale": "청문회 리스크 장기화 가능성은 의견·미검증. 우주 컴퓨팅은 장기 옵션."
-        }
-      ],
-      "new_candidates": [],
-      "portfolio_implication": "변경 없음. 금리 5% 재돌파·12/9 FOMC·금요일 고용보고서 불확실성은 기존 분할 실행 권고로 이미 처리. 공식 근거 없는 단일 의견으로 비중을 바꾸지 않는다."
-    },
-    {
-      "post_id": "234832",
-      "analyzed_at": "2026-12-02T01:30:00+09:00",
-      "title": "AI의 다음 칸 1탄｜분자의 세계엔 아직 '린'이 없습니다",
-      "author": "나스다큐",
-      "summary": "나스다큐가 'AI가 수학을 먼저 푼 이유는 린이라는 채점기 때문'이라며, 신약·신소재에는 아직 채점기가 없고 물리 기반 계산으로 실험 전에 후보를 걸러 주는 슈뢰딩거(SDGR)가 그 자리에 가장 가깝다고 본다. 시장은 SDGR을 'AI에 밀리는 회사'로 보지만 저자는 반대로 본다. 공개 부분은 여기까지이고 밸류에이션·실적 근거는 본문에 없다.",
-      "relevance": "LOW",
-      "claims": [
-        {
-          "kind": "FACT",
-          "text": "슈뢰딩거는 세계 상위 20개 제약사가 모두 고객이고 물리 기반 계산으로 합성 전 후보를 평가",
-          "tickers": [
-            "SDGR"
-          ],
-          "verification": "UNVERIFIED",
-          "evidence_url": null,
-          "evidence_note": "Q3 2026 보도자료(11/4)는 ACV 약 $45M(+17%)·연간 가이던스 상향까지 2차 요약으로 확인했으나 '상위 20개 고객' 주장은 확인 못함. https://www.sec.gov/Archives/edgar/data/0001490978/000149097826000075/sdgr-20260930x8kxexx991.htm 원문 미열람.",
-          "due": null
+          "due": "2029-12-31"
         },
         {
           "kind": "OPINION",
-          "text": "SDGR이 분자 세계에서 '린'에 가장 가까운 도구이며 시장 평가는 과도하게 비관적",
-          "tickers": [
-            "SDGR"
-          ],
+          "text": "12월 FOMC 이후에야 유동성 전망이 잡히며 AI 새 수요 개방 기대가 커지는 중",
+          "tickers": [],
           "verification": "NOT_APPLICABLE",
           "evidence_url": null,
           "evidence_note": null,
@@ -1240,10 +1254,8 @@
         }
       ],
       "thesis_impacts": [],
-      "new_candidates": [
-        "SDGR"
-      ],
-      "portfolio_implication": "변경 없음. SDGR은 universe 밖이며 가치판단·편입 5개 질문 근거(밸류에이션, 12개월 KPI, 재원)가 글에 없어 관찰만 한다. 사용자가 요청하면 별도 아이디어 평가."
+      "new_candidates": [],
+      "portfolio_implication": "변경 없음. 암호화폐·보안 주제는 보유와 무관하고 12/9 FOMC 전후 분할 실행 권고만 유지."
     },
     {
       "post_id": "234732",
@@ -1298,44 +1310,30 @@
       "portfolio_implication": "변경 없음. 공지 글."
     },
     {
-      "post_id": "234942",
+      "post_id": "234832",
       "analyzed_at": "2026-12-02T01:30:00+09:00",
-      "title": "앤트로픽의 '중대 발견', 비트코인과 이더리움은 괜찮을까? (ft. PQC)",
-      "author": "세상학개론 - 한정수 작가",
-      "summary": "한정수 작가가 앤트로픽 발견이 RSA/ECC가 아니라 NIST 격자 기반 PQC(ML-KEM·ML-DSA)를 겨냥한 양자 알고리즘이며 당장 영향은 없고 하이브리드 암호·암호 민첩성 흐름이 가속된다고 정리한다. 비트코인은 서명(ECC) 전환이 2028~29년 이후라 이론적 위험은 있으나 물리적 안전마진이 있다고 본다. 레오폴드 펀드 3Q 보고서 등으로 AI 내러티브 회복, 12월 FOMC 이후 유동성 전망을 보겠다는 스탠스이다.",
+      "title": "AI의 다음 칸 1탄｜분자의 세계엔 아직 '린'이 없습니다",
+      "author": "나스다큐",
+      "summary": "나스다큐가 'AI가 수학을 먼저 푼 이유는 린이라는 채점기 때문'이라며, 신약·신소재에는 아직 채점기가 없고 물리 기반 계산으로 실험 전에 후보를 걸러 주는 슈뢰딩거(SDGR)가 그 자리에 가장 가깝다고 본다. 시장은 SDGR을 'AI에 밀리는 회사'로 보지만 저자는 반대로 본다. 공개 부분은 여기까지이고 밸류에이션·실적 근거는 본문에 없다.",
       "relevance": "LOW",
       "claims": [
         {
           "kind": "FACT",
-          "text": "앤트로픽이 찾은 것은 RSA/ECC가 아니라 NIST 격자 기반 PQC 대상 양자 알고리즘이며 현재 표준 크기에선 기존 공격보다 느림",
-          "tickers": [],
-          "verification": "PARTIAL",
-          "evidence_url": "https://www.entrust.com/blog/2026/08/why-mythos-finding-a-flaw-in-hawk-is-good-for-pqc",
-          "evidence_note": "앤트로픽 모델의 격자 기반 PQC 공격 연구는 2차 자료로 확인, ML-KEM 비영향 일치. 11/30 공개분 원문은 미확인.",
-          "due": null
-        },
-        {
-          "kind": "FACT",
-          "text": "비트코인 서명 해독에 오류정정 논리 큐비트 1,200~1,500개 이상 필요, 퀀티뉴엄 2027 하반기 100개 목표",
-          "tickers": [],
+          "text": "슈뢰딩거는 세계 상위 20개 제약사가 모두 고객이고 물리 기반 계산으로 합성 전 후보를 평가",
+          "tickers": [
+            "SDGR"
+          ],
           "verification": "UNVERIFIED",
           "evidence_url": null,
-          "evidence_note": "공식 자료 확인 못함.",
+          "evidence_note": "Q3 2026 보도자료(11/4)는 ACV 약 $45M(+17%)·연간 가이던스 상향까지 2차 요약으로 확인했으나 '상위 20개 고객' 주장은 확인 못함. https://www.sec.gov/Archives/edgar/data/0001490978/000149097826000075/sdgr-20260930x8kxexx991.htm 원문 미열람.",
           "due": null
-        },
-        {
-          "kind": "PREDICTION",
-          "text": "비트코인 PQ 서명 메인넷 전환은 빨라야 2028~2029년",
-          "tickers": [],
-          "verification": "NOT_APPLICABLE",
-          "evidence_url": null,
-          "evidence_note": null,
-          "due": "2029-12-31"
         },
         {
           "kind": "OPINION",
-          "text": "12월 FOMC 이후에야 유동성 전망이 잡히며 AI 새 수요 개방 기대가 커지는 중",
-          "tickers": [],
+          "text": "SDGR이 분자 세계에서 '린'에 가장 가까운 도구이며 시장 평가는 과도하게 비관적",
+          "tickers": [
+            "SDGR"
+          ],
           "verification": "NOT_APPLICABLE",
           "evidence_url": null,
           "evidence_note": null,
@@ -1343,8 +1341,10 @@
         }
       ],
       "thesis_impacts": [],
-      "new_candidates": [],
-      "portfolio_implication": "변경 없음. 암호화폐·보안 주제는 보유와 무관하고 12/9 FOMC 전후 분할 실행 권고만 유지."
+      "new_candidates": [
+        "SDGR"
+      ],
+      "portfolio_implication": "변경 없음. SDGR은 universe 밖이며 가치판단·편입 5개 질문 근거(밸류에이션, 12개월 KPI, 재원)가 글에 없어 관찰만 한다. 사용자가 요청하면 별도 아이디어 평가."
     }
   ],
   "new_candidates": [

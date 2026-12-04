@@ -1,0 +1,45 @@
+{
+  "post_id": "235707",
+  "content_hash": "28f8ce17aa52dd4d737ce96526c36dc6570c8b342cda0507a25bd01cf5748e27",
+  "analyzed_at": "2026-12-04T19:10:00+09:00",
+  "title": "10월 양자 1탄 이야기가 하루 만에 당겨졌습니다 (12/3 데일리 시황)",
+  "author": "나스다큐",
+  "summary": "12/3 시황. 지수는 조용했고(나스닥 +0.34%) NSA와 빅테크 8곳의 PQC 전환 권고로 비트코인이 하루 9% 이상 급락, 클라우드플레어·크라우드스트라이크 +13%. 필자는 정부(당장 위협 아님)와 빅테크(서둘러라)를 같은 메시지, 즉 전환 일정이 당겨졌다는 뜻으로 해석. PQC 연결 비율 72.7%.",
+  "relevance": "LOW",
+  "claims": [
+    {
+      "kind": "FACT",
+      "text": "NSA 등 정부가 PQC 즉시 전환 권고, '당장 광범위한 위협은 아니다'",
+      "verification": "PARTIAL",
+      "evidence_url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/3498776/post-quantum-cryptography-cisa-nist-and-nsa-recommend-how-to-prepare-now/",
+      "evidence_note": "NSA PQC 관련 공식 가이드는 확인, 12/2 권고문 원문은 미확인."
+    },
+    {
+      "kind": "FACT",
+      "text": "나스닥 +0.34%, S&P500 +0.06%, 비트코인 -9%, 클라우드플레어 +13.2%",
+      "verification": "UNVERIFIED",
+      "tickers": [
+        "NET",
+        "CRWD"
+      ],
+      "evidence_note": "시장 수치 공식 출처 대조 안 함. 비보유 종목."
+    },
+    {
+      "kind": "FACT",
+      "text": "전 세계 HTTPS 요청 중 PQC 연결 비율 72.7%",
+      "verification": "UNVERIFIED",
+      "evidence_note": "Cloudflare Radar 수치, 검증 시도 못함."
+    },
+    {
+      "kind": "OPINION",
+      "text": "PQC 대비 지출은 양자컴퓨터 지연과 무관하게 앞당겨짐",
+      "verification": "NOT_APPLICABLE"
+    }
+  ],
+  "thesis_impacts": [],
+  "new_candidates": [
+    "NET",
+    "CRWD"
+  ],
+  "portfolio_implication": "변경 없음. 보유 종목과 직접 관련 없음. 사이버·양자 테마는 관찰."
+}

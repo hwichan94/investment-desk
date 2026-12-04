@@ -1,0 +1,32 @@
+{
+  "post_id": "235836",
+  "content_hash": "609276fca01fe6fcd9b07dd89814be696252e6b1d2816a24903bddb53f6a34e4",
+  "analyzed_at": "2026-12-04T19:10:00+09:00",
+  "title": "🐹 AI 정리본: 사이버 보안 문제에 관하여",
+  "author": "세상학개론 - 한정수 작가",
+  "summary": "세상학개론 12/3 라이브 AI 정리본(사이버 보안). NSA PQC 권고와 클라우드플레어 CEO 경고, 사토시 시대 지갑 이동, 비트코인 59K→53K 급락을 정리. ECC 서명이 위협이며 구체 발견 내용은 미공개라 방향 판단 불가. 비트코인 사이클 저점 부근이라는 해석.",
+  "relevance": "LOW",
+  "claims": [
+    {
+      "kind": "FACT",
+      "text": "NSA가 모든 기관·기업에 PQC 즉시 업그레이드 권고, 빅테크 동참",
+      "verification": "PARTIAL",
+      "evidence_url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/3498776/post-quantum-cryptography-cisa-nist-and-nsa-recommend-how-to-prepare-now/",
+      "evidence_note": "NSA PQC 관련 가이드 확인, 12/2 권고·공동성명은 미확인."
+    },
+    {
+      "kind": "FACT",
+      "text": "17년 휴면 비트코인 지갑에서 50BTC 이동",
+      "verification": "UNVERIFIED",
+      "evidence_note": "온체인 데이터 직접 확인 못함. 비보유."
+    },
+    {
+      "kind": "OPINION",
+      "text": "비트코인은 반감기 사이클상 저점 부근",
+      "verification": "NOT_APPLICABLE"
+    }
+  ],
+  "thesis_impacts": [],
+  "new_candidates": [],
+  "portfolio_implication": "변경 없음. 비트코인·사이버 테마는 비보유, 정보 미공개 상태."
+}

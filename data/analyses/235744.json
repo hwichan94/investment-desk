@@ -1,0 +1,67 @@
+{
+  "post_id": "235744",
+  "content_hash": "7bc674bdb14d96cd7483bd3c634c1e8493420a6c39703ea97254b08203739aa1",
+  "analyzed_at": "2026-12-04T19:10:00+09:00",
+  "title": "[녹화본 & 정리본] T3chfeed Thursday Live🎙️",
+  "author": "T3chfeed_테크피드",
+  "summary": "T3chfeed 라이브 Q&A 정리본. 팔란티어는 클라우드 호스팅에 분기 1.35억 달러(매출 23억 대비 5.8%)를 쓴다고 설명, 오라클은 부채·FCF 적자로 하이퍼스케일러를 선호, 구글은 수직 통합으로 긍정, 조비·테슬라·엔비디아 장기 보유 태도, 비트코인은 보험성 소액 보유, 매수 판단은 RSI·지지선·공포탐욕지수 종합.",
+  "relevance": "MEDIUM",
+  "claims": [
+    {
+      "kind": "FACT",
+      "text": "팔란티어 10-Q에 클라우드 호스팅 1.35억 달러 지출, 분기 매출 23억 달러의 약 5.8%",
+      "verification": "CONFLICT",
+      "tickers": [
+        "PLTR"
+      ],
+      "evidence_url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm",
+      "evidence_note": "10-Q 3Q26에서 $135M은 클라우드 호스팅의 '전년 대비 증가분'(매출원가 증가 $176M 중)이지 총지출이 아님. 매출 $2.313B(+96% YoY)는 8-K로 확인. 총 호스팅 비중 5.8%는 근거 없음. 같은 10-Q에서 매출원가는 +85% 증가."
+    },
+    {
+      "kind": "FACT",
+      "text": "팔란티어 분기 매출 약 23억 달러",
+      "verification": "CONFIRMED",
+      "tickers": [
+        "PLTR"
+      ],
+      "evidence_url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000045/a2026q3ex991pressrelease.htm",
+      "evidence_note": "3Q26 매출 $2.313B, 전년 +96%, 전분기 +20%."
+    },
+    {
+      "kind": "FACT",
+      "text": "오라클은 구글·MS 대비 부채가 가장 많고 FCF 적자",
+      "verification": "UNVERIFIED",
+      "tickers": [
+        "ORCL"
+      ],
+      "evidence_note": "ORCL 최신 10-Q/8-K는 data/market/docs에서 확인 가능하나 비보유·비후보라 대조 생략."
+    },
+    {
+      "kind": "FACT",
+      "text": "테슬라 12/3 주총에서 합병 발표 나올 가능성 낮음",
+      "verification": "PARTIAL",
+      "tickers": [
+        "TSLA"
+      ],
+      "evidence_url": "https://electrek.co/2026/10/19/tesla-tsla-proxy-annual-meeting-spacex-merger/",
+      "evidence_note": "합병 표결 안건 없음 확인."
+    },
+    {
+      "kind": "OPINION",
+      "text": "구글·조비·엔비디아·테슬라 장기 긍정, 앤트로픽은 판단 어려움",
+      "verification": "NOT_APPLICABLE"
+    }
+  ],
+  "thesis_impacts": [
+    {
+      "ticker": "PLTR",
+      "direction": "NEUTRAL",
+      "magnitude": "LOW",
+      "rationale": "호스팅 비용 비중 논거는 오독이며 마진 강점 주장 근거로 쓸 수 없음. 매출 +96%는 공식 확인된 기존 강점."
+    }
+  ],
+  "new_candidates": [
+    "GOOG"
+  ],
+  "portfolio_implication": "변경 없음. PLTR 비용구조 주장은 CONFLICT라 반영하지 않음. GOOG는 기존 후보 여부 universe에서 별도 확인 대상."
+}

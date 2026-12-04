@@ -1,89 +1,89 @@
 {
-  "fetched_at": "2026-12-04T18:43:14.112470+09:00",
+  "fetched_at": "2026-12-05T05:52:50.681728+09:00",
   "quotes": {
     "AMZN": {
-      "price": 258.78,
+      "price": 254.1,
       "currency": "USD",
-      "previous_close": 244.43,
-      "market_time": "2026-12-03T21:00:01+00:00"
+      "previous_close": 254.12,
+      "market_time": "2026-12-04T20:52:50+00:00"
     },
     "ANET": {
-      "price": 201.15,
+      "price": 195.62,
       "currency": "USD",
-      "previous_close": 163.99,
-      "market_time": "2026-12-03T21:00:03+00:00"
+      "previous_close": 174.73,
+      "market_time": "2026-12-04T20:52:50+00:00"
     },
     "AVGO": {
-      "price": 344.08,
+      "price": 317.085,
       "currency": "USD",
-      "previous_close": 300.86,
-      "market_time": "2026-12-03T21:00:01+00:00"
+      "previous_close": 312.34,
+      "market_time": "2026-12-04T20:52:50+00:00"
     },
     "AXON": {
-      "price": 360.56,
+      "price": 366.87,
       "currency": "USD",
-      "previous_close": 343.05,
-      "market_time": "2026-12-03T21:00:00+00:00"
+      "previous_close": 363.48,
+      "market_time": "2026-12-04T20:52:50+00:00"
     },
     "CCJ": {
-      "price": 68.07,
+      "price": 66.005,
       "currency": "USD",
-      "previous_close": 61.55,
-      "market_time": "2026-12-03T21:00:02+00:00"
+      "previous_close": 63.97,
+      "market_time": "2026-12-04T20:52:46+00:00"
     },
     "CRWV": {
-      "price": 54.62,
+      "price": 47.91,
       "currency": "USD",
-      "previous_close": 42.57,
-      "market_time": "2026-12-03T21:00:01+00:00"
+      "previous_close": 44.15,
+      "market_time": "2026-12-04T20:52:50+00:00"
     },
     "ETN": {
-      "price": 356.01,
+      "price": 342.62,
       "currency": "USD",
-      "previous_close": 317.81,
-      "market_time": "2026-12-03T21:00:02+00:00"
+      "previous_close": 325.92,
+      "market_time": "2026-12-04T20:52:49+00:00"
     },
     "GOOG": {
-      "price": 287.74,
+      "price": 281.74,
       "currency": "USD",
-      "previous_close": 270.98,
-      "market_time": "2026-12-03T21:00:01+00:00"
+      "previous_close": 272.44,
+      "market_time": "2026-12-04T20:52:50+00:00"
     },
     "INTC": {
-      "price": 63.06,
+      "price": 58.805,
       "currency": "USD",
-      "previous_close": 54.47,
-      "market_time": "2026-12-03T21:00:01+00:00"
+      "previous_close": 57.4,
+      "market_time": "2026-12-04T20:52:50+00:00"
     },
     "NVDA": {
-      "price": 150.57,
+      "price": 138.24,
       "currency": "USD",
-      "previous_close": 149.3,
-      "market_time": "2026-12-03T21:00:00+00:00"
+      "previous_close": 150.49,
+      "market_time": "2026-12-04T20:52:50+00:00"
     },
     "ORCL": {
-      "price": 107.69,
+      "price": 97.845,
       "currency": "USD",
-      "previous_close": 103.88,
-      "market_time": "2026-12-03T21:03:23+00:00"
+      "previous_close": 107.13,
+      "market_time": "2026-12-04T20:52:51+00:00"
     },
     "PLTR": {
-      "price": 181.77,
+      "price": 178.275,
       "currency": "USD",
-      "previous_close": 163.59,
-      "market_time": "2026-12-03T21:00:00+00:00"
+      "previous_close": 172.17,
+      "market_time": "2026-12-04T20:52:51+00:00"
     },
     "TSLA": {
-      "price": 424.76,
+      "price": 412.27,
       "currency": "USD",
-      "previous_close": 380.14,
-      "market_time": "2026-12-03T21:00:00+00:00"
+      "previous_close": 400.0,
+      "market_time": "2026-12-04T20:52:50+00:00"
     },
     "VRT": {
-      "price": 205.54,
+      "price": 191.01,
       "currency": "USD",
-      "previous_close": 173.37,
-      "market_time": "2026-12-03T21:00:02+00:00"
+      "previous_close": 178.71,
+      "market_time": "2026-12-04T20:52:50+00:00"
     }
   },
   "errors": {}

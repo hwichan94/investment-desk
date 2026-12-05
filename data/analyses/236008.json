@@ -1,0 +1,49 @@
+{
+  "post_id": "236008",
+  "content_hash": "82c0ee96ce52bee44de4d557158b3f16fa1229e36d9d75828856c66007bf5357",
+  "analyzed_at": "2026-12-05T21:05:00+09:00",
+  "title": "비트코인 상황",
+  "author": "T3chfeed_테크피드",
+  "summary": "양자컴퓨터가 비트코인 암호를 깨는 시점에 대한 전망을 정리한 글. IonQ 2028, Google 2029, 예측시장 2027년 말까지 10.5% 등을 인용하고, BIP-360 초안이 2027년 1월 나올 것으로 본다. 필자는 개인지갑(렛저) 보유자로서 소프트포크 합의를 기다리면 된다고 보며 소액 이전 방법을 추후 안내하겠다고 한다. 보유·후보 종목과 직접 관련 없음.",
+  "relevance": "LOW",
+  "claims": [
+    {
+      "kind": "FACT",
+      "text": "BIP-360 초안이 2027년 1월 나올 것으로 보임",
+      "tickers": [],
+      "verification": "PARTIAL",
+      "evidence_note": "WebSearch: BIP-360은 이미 BIP 저장소에 병합돼 있고 활성화 일정은 없음(뉴스 2차 출처). 글의 '2027년 1월 초안'과 시점 표현이 다름.",
+      "evidence_url": "https://cryptoslate.com/bitcoins-quantum-migration-plan-forces-the-community-to-choose-between-frozen-and-stolen-coins/"
+    },
+    {
+      "kind": "FACT",
+      "text": "Justin Drake가 양자 위협 전망을 2032→2029로 수정(12/2 인터뷰)",
+      "tickers": [],
+      "verification": "UNVERIFIED",
+      "evidence_note": "검색에서 Drake의 2029 발언 원문을 찾지 못함(2029는 이더리움 L1 업그레이드 목표로만 확인)."
+    },
+    {
+      "kind": "FACT",
+      "text": "폴리마켓: 2027년 말까지 양자컴퓨터의 비트코인 파괴 확률 10.5%",
+      "tickers": [],
+      "verification": "UNVERIFIED",
+      "evidence_note": "예측시장 수치 원문 미확인."
+    },
+    {
+      "kind": "PREDICTION",
+      "text": "IonQ 2028, Google 2029 등 양자컴퓨터 위협 시점",
+      "tickers": [],
+      "verification": "NOT_APPLICABLE",
+      "due": "2029-12-31",
+      "evidence_note": "독립 연구자 다수는 2029 CRQC 도달에 회의적이라는 2차 보도."
+    },
+    {
+      "kind": "OPINION",
+      "text": "첫 소프트포크는 비교적 무난히 합의될 것",
+      "verification": "NOT_APPLICABLE"
+    }
+  ],
+  "thesis_impacts": [],
+  "new_candidates": [],
+  "portfolio_implication": "변경 없음. 보유(TSLA·PLTR·AVGO·CCJ·INTC·VRT·NVDA·AMZN) 및 후보와 무관한 비트코인 양자 보안 글."
+}

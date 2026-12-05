@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-05T07:07:32.193587+09:00",
+  "generated_at": "2026-12-05T11:56:37.724622+09:00",
   "horizon_hours": 72,
   "portfolio": {
     "as_of": "2026-12-03",
     "confirmed_at": "2026-12-03",
     "currency": "USD",
-    "total_portfolio_value": 27981.285,
-    "equity_value": 27981.285,
-    "investable_total": 27981.285,
+    "total_portfolio_value": 27941.22,
+    "equity_value": 27941.22,
+    "investable_total": 27941.22,
     "cash_available_for_investing": 0.0,
     "cash_reserved_for_debt": 0.0,
     "reserved_cash_included_in_total": true,
@@ -18,8 +18,8 @@
         "ticker": "TSLA",
         "shares": 23.0,
         "average_cost": 419.799565,
-        "current_value": 9482.21,
-        "current_weight": 0.33887686,
+        "current_value": 9444.95,
+        "current_weight": 0.33802926,
         "category": "AI / Robotics",
         "themes": [
           "Autonomy",
@@ -31,8 +31,8 @@
         "ticker": "PLTR",
         "shares": 45.0,
         "average_cost": 160.890222,
-        "current_value": 8022.375,
-        "current_weight": 0.28670502,
+        "current_value": 8006.4,
+        "current_weight": 0.2865444,
         "category": "AI Software",
         "themes": [
           "AI Applications",
@@ -44,8 +44,8 @@
         "ticker": "AVGO",
         "shares": 12.0,
         "average_cost": 378.243333,
-        "current_value": 3805.02,
-        "current_weight": 0.13598446,
+        "current_value": 3806.16,
+        "current_weight": 0.13622025,
         "category": "Semiconductors / Networking",
         "themes": [
           "AI CAPEX",
@@ -57,8 +57,8 @@
         "ticker": "CCJ",
         "shares": 21.0,
         "average_cost": 96.7914,
-        "current_value": 1386.105,
-        "current_weight": 0.04953686,
+        "current_value": 1387.05,
+        "current_weight": 0.04964171,
         "category": "Nuclear Energy",
         "themes": [
           "Nuclear Renaissance",
@@ -70,8 +70,8 @@
         "ticker": "INTC",
         "shares": 11.0,
         "average_cost": 137.33,
-        "current_value": 646.855,
-        "current_weight": 0.02311742,
+        "current_value": 643.61,
+        "current_weight": 0.02303443,
         "category": "Semiconductors",
         "themes": [
           "AI Compute",
@@ -83,8 +83,8 @@
         "ticker": "VRT",
         "shares": 4.0,
         "average_cost": 290.98,
-        "current_value": 764.04,
-        "current_weight": 0.02730539,
+        "current_value": 766.16,
+        "current_weight": 0.02742042,
         "category": "Data Center Infrastructure",
         "themes": [
           "AI CAPEX",
@@ -97,8 +97,8 @@
         "ticker": "NVDA",
         "shares": 17.0,
         "average_cost": 191.896471,
-        "current_value": 2350.08,
-        "current_weight": 0.08398757,
+        "current_value": 2359.77,
+        "current_weight": 0.08445479,
         "category": "Semiconductors / AI Compute",
         "themes": [
           "AI CAPEX",
@@ -110,8 +110,8 @@
         "ticker": "AMZN",
         "shares": 6.0,
         "average_cost": 251.173333,
-        "current_value": 1524.6,
-        "current_weight": 0.05448642,
+        "current_value": 1527.12,
+        "current_weight": 0.05465474,
         "category": "Cloud / E-commerce",
         "themes": [
           "AWS",
@@ -130,14 +130,14 @@
     "portfolio_score": {
       "total": 69.3,
       "components": {
-        "quality": 68.3,
+        "quality": 68.4,
         "thesis": 89.4,
-        "concentration": 94.9,
+        "concentration": 95.1,
         "cash": 0.0,
-        "alignment": 49.8
+        "alignment": 49.9
       },
       "notes": [
-        "상위 2종목 합 63%"
+        "상위 2종목 합 62%"
       ]
     },
     "target_portfolio_score": {
@@ -156,25 +156,25 @@
     ],
     "target_errors": [],
     "funding": {
-      "cash_target_amount": 1399.06,
+      "cash_target_amount": 1397.06,
       "cash_available_for_buys_after_target": 0.0,
-      "desired_buy_amount": 2698.87,
-      "recommended_buy_amount": 2698.87,
-      "planned_sell_proceeds": 4123.07,
+      "desired_buy_amount": 2693.35,
+      "recommended_buy_amount": 2693.35,
+      "planned_sell_proceeds": 4111.24,
       "cash_first_allocations": {},
-      "sales_funded_buy_amount": 2698.87,
+      "sales_funded_buy_amount": 2693.35,
       "funding_shortfall": 0.0,
       "cash_is_not_an_automatic_buy_signal": true
     },
     "actions": [
       {
         "ticker": "TSLA",
-        "current_weight": 0.33887686,
+        "current_weight": 0.33802926,
         "target_weight": 0.24,
-        "change_weight": -0.09887686,
+        "change_weight": -0.09802926,
         "action": "축소",
         "urgency": "높음",
-        "estimated_amount": -2766.7,
+        "estimated_amount": -2739.06,
         "fundamentals": "STABLE",
         "estimate_revisions": "UNKNOWN",
         "expectations_gap": "UNKNOWN",
@@ -198,7 +198,7 @@
           "as_of": "2026-12-04",
           "above_sma_50": true,
           "above_sma_200": true,
-          "relative_volume_20": 0.727811,
+          "relative_volume_20": 0.905135,
           "relative_strength_qqq_trend": "RISING",
           "relative_momentum": "STRONG"
         },
@@ -216,7 +216,7 @@
         "change_weight": 0.05,
         "action": "현금 조정",
         "urgency": "중간",
-        "estimated_amount": 1399.06,
+        "estimated_amount": 1397.06,
         "fundamentals": "NOT_APPLICABLE",
         "estimate_revisions": "NOT_APPLICABLE",
         "expectations_gap": "NOT_APPLICABLE",
@@ -239,12 +239,12 @@
       },
       {
         "ticker": "PLTR",
-        "current_weight": 0.28670502,
+        "current_weight": 0.2865444,
         "target_weight": 0.33,
-        "change_weight": 0.04329498,
+        "change_weight": 0.0434556,
         "action": "추가매수",
         "urgency": "중간",
-        "estimated_amount": 1211.45,
+        "estimated_amount": 1214.2,
         "fundamentals": "STRENGTHENING",
         "estimate_revisions": "UNKNOWN",
         "expectations_gap": "UNKNOWN",
@@ -268,7 +268,7 @@
           "as_of": "2026-12-04",
           "above_sma_50": false,
           "above_sma_200": true,
-          "relative_volume_20": 0.471286,
+          "relative_volume_20": 0.6537,
           "relative_strength_qqq_trend": "RISING",
           "relative_momentum": "NEUTRAL"
         },
@@ -281,12 +281,12 @@
       },
       {
         "ticker": "VRT",
-        "current_weight": 0.02730539,
+        "current_weight": 0.02742042,
         "target_weight": 0.07,
-        "change_weight": 0.04269461,
+        "change_weight": 0.04257958,
         "action": "추가매수",
         "urgency": "중간",
-        "estimated_amount": 1194.65,
+        "estimated_amount": 1189.73,
         "fundamentals": "STRENGTHENING",
         "estimate_revisions": "UNKNOWN",
         "expectations_gap": "UNKNOWN",
@@ -310,7 +310,7 @@
           "as_of": "2026-12-04",
           "above_sma_50": false,
           "above_sma_200": false,
-          "relative_volume_20": 0.562297,
+          "relative_volume_20": 0.81755,
           "relative_strength_qqq_trend": "RISING",
           "relative_momentum": "NEUTRAL"
         },
@@ -323,12 +323,12 @@
       },
       {
         "ticker": "NVDA",
-        "current_weight": 0.08398757,
+        "current_weight": 0.08445479,
         "target_weight": 0.05,
-        "change_weight": -0.03398757,
+        "change_weight": -0.03445479,
         "action": "축소",
         "urgency": "중간",
-        "estimated_amount": -951.02,
+        "estimated_amount": -962.71,
         "fundamentals": "STRENGTHENING",
         "estimate_revisions": "UNKNOWN",
         "expectations_gap": "UNKNOWN",
@@ -352,7 +352,7 @@
           "as_of": "2026-12-04",
           "above_sma_50": false,
           "above_sma_200": false,
-          "relative_volume_20": 0.762028,
+          "relative_volume_20": 0.901204,
           "relative_strength_qqq_trend": "FALLING",
           "relative_momentum": "WEAK"
         },
@@ -365,12 +365,12 @@
       },
       {
         "ticker": "AMZN",
-        "current_weight": 0.05448642,
+        "current_weight": 0.05465474,
         "target_weight": 0.04,
-        "change_weight": -0.01448642,
+        "change_weight": -0.01465474,
         "action": "소폭 조정 검토",
         "urgency": "낮음",
-        "estimated_amount": -405.35,
+        "estimated_amount": -409.47,
         "fundamentals": "STRENGTHENING",
         "estimate_revisions": "UNKNOWN",
         "expectations_gap": "UNKNOWN",
@@ -394,7 +394,7 @@
           "as_of": "2026-12-04",
           "above_sma_50": false,
           "above_sma_200": true,
-          "relative_volume_20": 0.579645,
+          "relative_volume_20": 0.793056,
           "relative_strength_qqq_trend": "FALLING",
           "relative_momentum": "NEUTRAL"
         },
@@ -407,12 +407,12 @@
       },
       {
         "ticker": "CCJ",
-        "current_weight": 0.04953686,
+        "current_weight": 0.04964171,
         "target_weight": 0.06,
-        "change_weight": 0.01046314,
+        "change_weight": 0.01035829,
         "action": "소폭 조정 검토",
         "urgency": "낮음",
-        "estimated_amount": 292.77,
+        "estimated_amount": 289.42,
         "fundamentals": "STABLE",
         "estimate_revisions": "UNKNOWN",
         "expectations_gap": "UNKNOWN",
@@ -436,7 +436,7 @@
           "as_of": "2026-12-04",
           "above_sma_50": false,
           "above_sma_200": false,
-          "relative_volume_20": 0.921876,
+          "relative_volume_20": 1.08687,
           "relative_strength_qqq_trend": "FLAT",
           "relative_momentum": "NEUTRAL"
         },
@@ -449,9 +449,9 @@
       },
       {
         "ticker": "AVGO",
-        "current_weight": 0.13598446,
+        "current_weight": 0.13622025,
         "target_weight": 0.14,
-        "change_weight": 0.00401554,
+        "change_weight": 0.00377975,
         "action": "유지",
         "urgency": "없음",
         "estimated_amount": 0.0,
@@ -478,7 +478,7 @@
           "as_of": "2026-12-04",
           "above_sma_50": false,
           "above_sma_200": false,
-          "relative_volume_20": 0.586281,
+          "relative_volume_20": 0.872935,
           "relative_strength_qqq_trend": "FLAT",
           "relative_momentum": "NEUTRAL"
         },
@@ -491,9 +491,9 @@
       },
       {
         "ticker": "INTC",
-        "current_weight": 0.02311742,
+        "current_weight": 0.02303443,
         "target_weight": 0.02,
-        "change_weight": -0.00311742,
+        "change_weight": -0.00303443,
         "action": "유지",
         "urgency": "없음",
         "estimated_amount": 0.0,
@@ -520,7 +520,7 @@
           "as_of": "2026-12-04",
           "above_sma_50": false,
           "above_sma_200": false,
-          "relative_volume_20": 0.674343,
+          "relative_volume_20": 0.854691,
           "relative_strength_qqq_trend": "RISING",
           "relative_momentum": "NEUTRAL"
         },
@@ -562,7 +562,7 @@
           "as_of": "2026-12-04",
           "above_sma_50": false,
           "above_sma_200": false,
-          "relative_volume_20": 0.456542,
+          "relative_volume_20": 0.567108,
           "relative_strength_qqq_trend": "FLAT",
           "relative_momentum": "NEUTRAL"
         },
@@ -604,7 +604,7 @@
           "as_of": "2026-12-04",
           "above_sma_50": false,
           "above_sma_200": false,
-          "relative_volume_20": 0.645884,
+          "relative_volume_20": 0.733693,
           "relative_strength_qqq_trend": "FLAT",
           "relative_momentum": "NEUTRAL"
         },
@@ -646,7 +646,7 @@
           "as_of": "2026-12-04",
           "above_sma_50": false,
           "above_sma_200": false,
-          "relative_volume_20": 0.521536,
+          "relative_volume_20": 0.734556,
           "relative_strength_qqq_trend": "RISING",
           "relative_momentum": "NEUTRAL"
         },
@@ -688,7 +688,7 @@
           "as_of": "2026-12-04",
           "above_sma_50": false,
           "above_sma_200": false,
-          "relative_volume_20": 1.639173,
+          "relative_volume_20": 1.86524,
           "relative_strength_qqq_trend": "FALLING",
           "relative_momentum": "WEAK"
         },
@@ -730,7 +730,7 @@
     ]
   },
   "technical_context": {
-    "generated_at": "2026-12-05T05:52:50.681728+09:00",
+    "generated_at": "2026-12-05T11:56:29.986160+09:00",
     "key_signals": [
       "NVDA | Relative Momentum WEAK | 50/200MA 하단 | QQQ 대비 상대강도 하락",
       "ORCL | Relative Momentum WEAK | 50/200MA 하단 | QQQ 대비 상대강도 하락 | 대량 거래 하락",
@@ -807,6 +807,46 @@
       "portfolio_implication": "변경 없음. BTC/COIN/IONQ는 비보유·비후보이며 필자 베팅 성격이 강해 근거 부족. 보유 종목 thesis와 무관."
     },
     {
+      "post_id": "235836",
+      "analyzed_at": "2026-12-04T19:10:00+09:00",
+      "title": "🐹 AI 정리본: 사이버 보안 문제에 관하여",
+      "author": "세상학개론 - 한정수 작가",
+      "summary": "세상학개론 12/3 라이브 AI 정리본(사이버 보안). NSA PQC 권고와 클라우드플레어 CEO 경고, 사토시 시대 지갑 이동, 비트코인 59K→53K 급락을 정리. ECC 서명이 위협이며 구체 발견 내용은 미공개라 방향 판단 불가. 비트코인 사이클 저점 부근이라는 해석.",
+      "relevance": "LOW",
+      "claims": [
+        {
+          "kind": "FACT",
+          "text": "NSA가 모든 기관·기업에 PQC 즉시 업그레이드 권고, 빅테크 동참",
+          "tickers": [],
+          "verification": "PARTIAL",
+          "evidence_url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/3498776/post-quantum-cryptography-cisa-nist-and-nsa-recommend-how-to-prepare-now/",
+          "evidence_note": "NSA PQC 관련 가이드 확인, 12/2 권고·공동성명은 미확인.",
+          "due": null
+        },
+        {
+          "kind": "FACT",
+          "text": "17년 휴면 비트코인 지갑에서 50BTC 이동",
+          "tickers": [],
+          "verification": "UNVERIFIED",
+          "evidence_url": null,
+          "evidence_note": "온체인 데이터 직접 확인 못함. 비보유.",
+          "due": null
+        },
+        {
+          "kind": "OPINION",
+          "text": "비트코인은 반감기 사이클상 저점 부근",
+          "tickers": [],
+          "verification": "NOT_APPLICABLE",
+          "evidence_url": null,
+          "evidence_note": null,
+          "due": null
+        }
+      ],
+      "thesis_impacts": [],
+      "new_candidates": [],
+      "portfolio_implication": "변경 없음. 비트코인·사이버 테마는 비보유, 정보 미공개 상태."
+    },
+    {
       "post_id": "235734",
       "analyzed_at": "2026-12-04T19:10:00+09:00",
       "title": "🎓12월 1주차 투자학개론 라이브 (26.12.03)",
@@ -817,81 +857,6 @@
       "thesis_impacts": [],
       "new_candidates": [],
       "portfolio_implication": "변경 없음. 공지."
-    },
-    {
-      "post_id": "235744",
-      "analyzed_at": "2026-12-04T19:10:00+09:00",
-      "title": "[녹화본 & 정리본] T3chfeed Thursday Live🎙️",
-      "author": "T3chfeed_테크피드",
-      "summary": "T3chfeed 라이브 Q&A 정리본. 팔란티어는 클라우드 호스팅에 분기 1.35억 달러(매출 23억 대비 5.8%)를 쓴다고 설명, 오라클은 부채·FCF 적자로 하이퍼스케일러를 선호, 구글은 수직 통합으로 긍정, 조비·테슬라·엔비디아 장기 보유 태도, 비트코인은 보험성 소액 보유, 매수 판단은 RSI·지지선·공포탐욕지수 종합.",
-      "relevance": "MEDIUM",
-      "claims": [
-        {
-          "kind": "FACT",
-          "text": "팔란티어 10-Q에 클라우드 호스팅 1.35억 달러 지출, 분기 매출 23억 달러의 약 5.8%",
-          "tickers": [
-            "PLTR"
-          ],
-          "verification": "CONFLICT",
-          "evidence_url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm",
-          "evidence_note": "10-Q 3Q26에서 $135M은 클라우드 호스팅의 '전년 대비 증가분'(매출원가 증가 $176M 중)이지 총지출이 아님. 매출 $2.313B(+96% YoY)는 8-K로 확인. 총 호스팅 비중 5.8%는 근거 없음. 같은 10-Q에서 매출원가는 +85% 증가.",
-          "due": null
-        },
-        {
-          "kind": "FACT",
-          "text": "팔란티어 분기 매출 약 23억 달러",
-          "tickers": [
-            "PLTR"
-          ],
-          "verification": "CONFIRMED",
-          "evidence_url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000045/a2026q3ex991pressrelease.htm",
-          "evidence_note": "3Q26 매출 $2.313B, 전년 +96%, 전분기 +20%.",
-          "due": null
-        },
-        {
-          "kind": "FACT",
-          "text": "오라클은 구글·MS 대비 부채가 가장 많고 FCF 적자",
-          "tickers": [
-            "ORCL"
-          ],
-          "verification": "UNVERIFIED",
-          "evidence_url": null,
-          "evidence_note": "ORCL 최신 10-Q/8-K는 data/market/docs에서 확인 가능하나 비보유·비후보라 대조 생략.",
-          "due": null
-        },
-        {
-          "kind": "FACT",
-          "text": "테슬라 12/3 주총에서 합병 발표 나올 가능성 낮음",
-          "tickers": [
-            "TSLA"
-          ],
-          "verification": "PARTIAL",
-          "evidence_url": "https://electrek.co/2026/10/19/tesla-tsla-proxy-annual-meeting-spacex-merger/",
-          "evidence_note": "합병 표결 안건 없음 확인.",
-          "due": null
-        },
-        {
-          "kind": "OPINION",
-          "text": "구글·조비·엔비디아·테슬라 장기 긍정, 앤트로픽은 판단 어려움",
-          "tickers": [],
-          "verification": "NOT_APPLICABLE",
-          "evidence_url": null,
-          "evidence_note": null,
-          "due": null
-        }
-      ],
-      "thesis_impacts": [
-        {
-          "ticker": "PLTR",
-          "direction": "NEUTRAL",
-          "magnitude": "LOW",
-          "rationale": "호스팅 비용 비중 논거는 오독이며 마진 강점 주장 근거로 쓸 수 없음. 매출 +96%는 공식 확인된 기존 강점."
-        }
-      ],
-      "new_candidates": [
-        "GOOG"
-      ],
-      "portfolio_implication": "변경 없음. PLTR 비용구조 주장은 CONFLICT라 반영하지 않음. GOOG는 기존 후보 여부 universe에서 별도 확인 대상."
     },
     {
       "post_id": "235851",
@@ -1090,34 +1055,60 @@
       "portfolio_implication": "변경 없음. 헤드라인·단일 의견이며 공식 근거로 보강된 thesis 변화 없음. 비트코인·양자 종목은 비보유."
     },
     {
-      "post_id": "235836",
+      "post_id": "235744",
       "analyzed_at": "2026-12-04T19:10:00+09:00",
-      "title": "🐹 AI 정리본: 사이버 보안 문제에 관하여",
-      "author": "세상학개론 - 한정수 작가",
-      "summary": "세상학개론 12/3 라이브 AI 정리본(사이버 보안). NSA PQC 권고와 클라우드플레어 CEO 경고, 사토시 시대 지갑 이동, 비트코인 59K→53K 급락을 정리. ECC 서명이 위협이며 구체 발견 내용은 미공개라 방향 판단 불가. 비트코인 사이클 저점 부근이라는 해석.",
-      "relevance": "LOW",
+      "title": "[녹화본 & 정리본] T3chfeed Thursday Live🎙️",
+      "author": "T3chfeed_테크피드",
+      "summary": "T3chfeed 라이브 Q&A 정리본. 팔란티어는 클라우드 호스팅에 분기 1.35억 달러(매출 23억 대비 5.8%)를 쓴다고 설명, 오라클은 부채·FCF 적자로 하이퍼스케일러를 선호, 구글은 수직 통합으로 긍정, 조비·테슬라·엔비디아 장기 보유 태도, 비트코인은 보험성 소액 보유, 매수 판단은 RSI·지지선·공포탐욕지수 종합.",
+      "relevance": "MEDIUM",
       "claims": [
         {
           "kind": "FACT",
-          "text": "NSA가 모든 기관·기업에 PQC 즉시 업그레이드 권고, 빅테크 동참",
-          "tickers": [],
-          "verification": "PARTIAL",
-          "evidence_url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/3498776/post-quantum-cryptography-cisa-nist-and-nsa-recommend-how-to-prepare-now/",
-          "evidence_note": "NSA PQC 관련 가이드 확인, 12/2 권고·공동성명은 미확인.",
+          "text": "팔란티어 10-Q에 클라우드 호스팅 1.35억 달러 지출, 분기 매출 23억 달러의 약 5.8%",
+          "tickers": [
+            "PLTR"
+          ],
+          "verification": "CONFLICT",
+          "evidence_url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm",
+          "evidence_note": "10-Q 3Q26에서 $135M은 클라우드 호스팅의 '전년 대비 증가분'(매출원가 증가 $176M 중)이지 총지출이 아님. 매출 $2.313B(+96% YoY)는 8-K로 확인. 총 호스팅 비중 5.8%는 근거 없음. 같은 10-Q에서 매출원가는 +85% 증가.",
           "due": null
         },
         {
           "kind": "FACT",
-          "text": "17년 휴면 비트코인 지갑에서 50BTC 이동",
-          "tickers": [],
+          "text": "팔란티어 분기 매출 약 23억 달러",
+          "tickers": [
+            "PLTR"
+          ],
+          "verification": "CONFIRMED",
+          "evidence_url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000045/a2026q3ex991pressrelease.htm",
+          "evidence_note": "3Q26 매출 $2.313B, 전년 +96%, 전분기 +20%.",
+          "due": null
+        },
+        {
+          "kind": "FACT",
+          "text": "오라클은 구글·MS 대비 부채가 가장 많고 FCF 적자",
+          "tickers": [
+            "ORCL"
+          ],
           "verification": "UNVERIFIED",
           "evidence_url": null,
-          "evidence_note": "온체인 데이터 직접 확인 못함. 비보유.",
+          "evidence_note": "ORCL 최신 10-Q/8-K는 data/market/docs에서 확인 가능하나 비보유·비후보라 대조 생략.",
+          "due": null
+        },
+        {
+          "kind": "FACT",
+          "text": "테슬라 12/3 주총에서 합병 발표 나올 가능성 낮음",
+          "tickers": [
+            "TSLA"
+          ],
+          "verification": "PARTIAL",
+          "evidence_url": "https://electrek.co/2026/10/19/tesla-tsla-proxy-annual-meeting-spacex-merger/",
+          "evidence_note": "합병 표결 안건 없음 확인.",
           "due": null
         },
         {
           "kind": "OPINION",
-          "text": "비트코인은 반감기 사이클상 저점 부근",
+          "text": "구글·조비·엔비디아·테슬라 장기 긍정, 앤트로픽은 판단 어려움",
           "tickers": [],
           "verification": "NOT_APPLICABLE",
           "evidence_url": null,
@@ -1125,9 +1116,88 @@
           "due": null
         }
       ],
+      "thesis_impacts": [
+        {
+          "ticker": "PLTR",
+          "direction": "NEUTRAL",
+          "magnitude": "LOW",
+          "rationale": "호스팅 비용 비중 논거는 오독이며 마진 강점 주장 근거로 쓸 수 없음. 매출 +96%는 공식 확인된 기존 강점."
+        }
+      ],
+      "new_candidates": [
+        "GOOG"
+      ],
+      "portfolio_implication": "변경 없음. PLTR 비용구조 주장은 CONFLICT라 반영하지 않음. GOOG는 기존 후보 여부 universe에서 별도 확인 대상."
+    },
+    {
+      "post_id": "235485",
+      "analyzed_at": "2026-12-04T03:00:00+09:00",
+      "title": "📌라이브 공지 : 12월 1주차 <투자학개론> 라이브!",
+      "author": "세상학개론 - 한정수 작가",
+      "summary": "12/3(목) 20시 투자학개론 라이브 공지(주요 시장 이벤트와 포트폴리오 관리). 투자 내용 없음.",
+      "relevance": "NONE",
+      "claims": [],
       "thesis_impacts": [],
       "new_candidates": [],
-      "portfolio_implication": "변경 없음. 비트코인·사이버 테마는 비보유, 정보 미공개 상태."
+      "portfolio_implication": "변경 없음. 공지 글."
+    },
+    {
+      "post_id": "235430",
+      "analyzed_at": "2026-12-04T03:00:00+09:00",
+      "title": "바이오 붐은 오고 있습니다. (12/2 데일리 시황)",
+      "author": "나스다큐",
+      "summary": "12/2 시황. 반도체(SOX -2.6%)와 바이오(XBI +2.5%)가 엇갈렸고 엔비디아 -3%가 반도체를 끌어내렸다. 10년물 5.08%, 연준 12·1월 연속 인상 확률 76% 반영, 바이오는 2년째 S&P500 초과성과이며 대형 제약사 M&A 수요가 상승을 받친다는 해석. 젠슨 황 청문회 결과를 확인한 뒤 판단하겠다는 입장.",
+      "relevance": "MEDIUM",
+      "claims": [
+        {
+          "kind": "FACT",
+          "text": "12/2 SOX -2.6%, XBI +2.5%, 나스닥 -0.45%",
+          "tickers": [],
+          "verification": "UNVERIFIED",
+          "evidence_url": null,
+          "evidence_note": "시장 데이터 공식 출처 미확인. data/market 가격 자료와 대조하지 않음.",
+          "due": null
+        },
+        {
+          "kind": "FACT",
+          "text": "10년물 5.08%, 12·1월 연속 인상 확률 76%",
+          "tickers": [],
+          "verification": "UNVERIFIED",
+          "evidence_url": null,
+          "evidence_note": "2026-12-04 웹검색 범위에서 확인 못함. data/market/regime.json 대조 필요.",
+          "due": null
+        },
+        {
+          "kind": "FACT",
+          "text": "젠슨 황 상원 은행위 공개청문회 12/3 예정",
+          "tickers": [
+            "NVDA"
+          ],
+          "verification": "PARTIAL",
+          "evidence_url": "https://www.aljazeera.com/amp/news/2026/11/13/nvidias-huang-lutnick-summoned-to-testify-to-us-senate",
+          "evidence_note": "상원 은행위원장이 12/3 출석 요청한 보도 확인, 이후 Lutnick은 12/10 출석 보도로 일정 상충. 공식 위원회 일정 미확인.",
+          "due": null
+        },
+        {
+          "kind": "OPINION",
+          "text": "바이오 강세는 2년째 이어진 흐름이며 대형 제약사 M&A가 뒷받침",
+          "tickers": [],
+          "verification": "NOT_APPLICABLE",
+          "evidence_url": null,
+          "evidence_note": null,
+          "due": null
+        }
+      ],
+      "thesis_impacts": [
+        {
+          "ticker": "NVDA",
+          "direction": "NEUTRAL",
+          "magnitude": "LOW",
+          "rationale": "청문회 헤드라인 리스크. 실적 변화 없음."
+        }
+      ],
+      "new_candidates": [],
+      "portfolio_implication": "변경 없음. 바이오는 비보유·비후보이며 단일 의견. 금리 5%대·인상 확률은 regime 모니터링 항목."
     },
     {
       "post_id": "235407",
@@ -1267,164 +1337,6 @@
       "thesis_impacts": [],
       "new_candidates": [],
       "portfolio_implication": "변경 없음. 암호화폐는 보유·후보 아님. ORCL 언급은 보안 성명 참여뿐이라 thesis 영향 없음."
-    },
-    {
-      "post_id": "235430",
-      "analyzed_at": "2026-12-04T03:00:00+09:00",
-      "title": "바이오 붐은 오고 있습니다. (12/2 데일리 시황)",
-      "author": "나스다큐",
-      "summary": "12/2 시황. 반도체(SOX -2.6%)와 바이오(XBI +2.5%)가 엇갈렸고 엔비디아 -3%가 반도체를 끌어내렸다. 10년물 5.08%, 연준 12·1월 연속 인상 확률 76% 반영, 바이오는 2년째 S&P500 초과성과이며 대형 제약사 M&A 수요가 상승을 받친다는 해석. 젠슨 황 청문회 결과를 확인한 뒤 판단하겠다는 입장.",
-      "relevance": "MEDIUM",
-      "claims": [
-        {
-          "kind": "FACT",
-          "text": "12/2 SOX -2.6%, XBI +2.5%, 나스닥 -0.45%",
-          "tickers": [],
-          "verification": "UNVERIFIED",
-          "evidence_url": null,
-          "evidence_note": "시장 데이터 공식 출처 미확인. data/market 가격 자료와 대조하지 않음.",
-          "due": null
-        },
-        {
-          "kind": "FACT",
-          "text": "10년물 5.08%, 12·1월 연속 인상 확률 76%",
-          "tickers": [],
-          "verification": "UNVERIFIED",
-          "evidence_url": null,
-          "evidence_note": "2026-12-04 웹검색 범위에서 확인 못함. data/market/regime.json 대조 필요.",
-          "due": null
-        },
-        {
-          "kind": "FACT",
-          "text": "젠슨 황 상원 은행위 공개청문회 12/3 예정",
-          "tickers": [
-            "NVDA"
-          ],
-          "verification": "PARTIAL",
-          "evidence_url": "https://www.aljazeera.com/amp/news/2026/11/13/nvidias-huang-lutnick-summoned-to-testify-to-us-senate",
-          "evidence_note": "상원 은행위원장이 12/3 출석 요청한 보도 확인, 이후 Lutnick은 12/10 출석 보도로 일정 상충. 공식 위원회 일정 미확인.",
-          "due": null
-        },
-        {
-          "kind": "OPINION",
-          "text": "바이오 강세는 2년째 이어진 흐름이며 대형 제약사 M&A가 뒷받침",
-          "tickers": [],
-          "verification": "NOT_APPLICABLE",
-          "evidence_url": null,
-          "evidence_note": null,
-          "due": null
-        }
-      ],
-      "thesis_impacts": [
-        {
-          "ticker": "NVDA",
-          "direction": "NEUTRAL",
-          "magnitude": "LOW",
-          "rationale": "청문회 헤드라인 리스크. 실적 변화 없음."
-        }
-      ],
-      "new_candidates": [],
-      "portfolio_implication": "변경 없음. 바이오는 비보유·비후보이며 단일 의견. 금리 5%대·인상 확률은 regime 모니터링 항목."
-    },
-    {
-      "post_id": "235485",
-      "analyzed_at": "2026-12-04T03:00:00+09:00",
-      "title": "📌라이브 공지 : 12월 1주차 <투자학개론> 라이브!",
-      "author": "세상학개론 - 한정수 작가",
-      "summary": "12/3(목) 20시 투자학개론 라이브 공지(주요 시장 이벤트와 포트폴리오 관리). 투자 내용 없음.",
-      "relevance": "NONE",
-      "claims": [],
-      "thesis_impacts": [],
-      "new_candidates": [],
-      "portfolio_implication": "변경 없음. 공지 글."
-    },
-    {
-      "post_id": "234974",
-      "analyzed_at": "2026-12-03T01:20:00+09:00",
-      "title": "나스닥의 반등과 함께 올라가는 채권 금리 | 12-02 미국 시황 정리",
-      "author": "T3chfeed_테크피드",
-      "summary": "12/1 시황: JOLTS 구인 증가·채용 감소, 10년물 5% 재돌파로 금리 인상 우려 지속. 엔비디아 우주용 서버(카이버 갤럭시), 팔란티어 FIS 5년 계약, 앱셀레라·템퍼스 소식, 젠슨 황 의회 청문회 입장문을 전한다. 작성자는 블룸에너지를 전량 매도해 현금을 확보했고 금요일 고용보고서를 변수로 본다.",
-      "relevance": "MEDIUM",
-      "claims": [
-        {
-          "kind": "FACT",
-          "text": "JOLTS 10월 구인 773.9만 건(예상 745만), 채용 536.5만명 감소",
-          "tickers": [],
-          "verification": "UNVERIFIED",
-          "evidence_url": null,
-          "evidence_note": "BLS 검색에서 해당 수치 확인 못함(다른 연도 수치만 검색됨).",
-          "due": null
-        },
-        {
-          "kind": "FACT",
-          "text": "엔비디아가 스페이스X와 공동 설계한 우주 데이터센터용 슈퍼컴퓨터 카이버 갤럭시를 GTC에서 공개",
-          "tickers": [
-            "NVDA"
-          ],
-          "verification": "PARTIAL",
-          "evidence_url": "https://nvidianews.nvidia.com/news/space-computing",
-          "evidence_note": "엔비디아가 2026-03 GTC에서 우주 컴퓨팅 플랫폼(Vera Rubin Space Module)을 발표한 것은 공식 보도자료로 확인. 카이버 갤럭시·스페이스X 공동설계·12월 GTC 워싱턴 발표는 검색에서 확인 못함.",
-          "due": null
-        },
-        {
-          "kind": "FACT",
-          "text": "팔란티어가 FIS와 5년 전사 계약 체결(Bain Capital 계열)",
-          "tickers": [
-            "PLTR"
-          ],
-          "verification": "UNVERIFIED",
-          "evidence_url": null,
-          "evidence_note": "Palantir/FIS 공식 보도자료를 검색으로 찾지 못함(FIS-Anthropic 제휴만 검색됨).",
-          "due": null
-        },
-        {
-          "kind": "FACT",
-          "text": "젠슨 황이 비공개 청문회에서 수출통제 준수·우회수출 부인 입장문 공개",
-          "tickers": [
-            "NVDA"
-          ],
-          "verification": "UNVERIFIED",
-          "evidence_url": null,
-          "evidence_note": "공식 자료 확인 못함.",
-          "due": null
-        },
-        {
-          "kind": "OPINION",
-          "text": "금요일 고용보고서가 2027년 금리 인상 압박 완화 여부의 관건",
-          "tickers": [],
-          "verification": "NOT_APPLICABLE",
-          "evidence_url": null,
-          "evidence_note": null,
-          "due": null
-        },
-        {
-          "kind": "PREDICTION",
-          "text": "ABCL635 12주차·연장 임상 데이터 2027년 초 공개",
-          "tickers": [
-            "ABCL"
-          ],
-          "verification": "NOT_APPLICABLE",
-          "evidence_url": null,
-          "evidence_note": null,
-          "due": "2027-06-30"
-        }
-      ],
-      "thesis_impacts": [
-        {
-          "ticker": "PLTR",
-          "direction": "NEUTRAL",
-          "magnitude": "LOW",
-          "rationale": "FIS 계약은 미확인 단일 보도이며 규모 미공개. 판단 변경 근거 아님."
-        },
-        {
-          "ticker": "NVDA",
-          "direction": "NEUTRAL",
-          "magnitude": "LOW",
-          "rationale": "청문회 리스크 장기화 가능성은 의견·미검증. 우주 컴퓨팅은 장기 옵션."
-        }
-      ],
-      "new_candidates": [],
-      "portfolio_implication": "변경 없음. 금리 5% 재돌파·12/9 FOMC·금요일 고용보고서 불확실성은 기존 분할 실행 권고로 이미 처리. 공식 근거 없는 단일 의견으로 비중을 바꾸지 않는다."
     },
     {
       "post_id": "235210",
@@ -1588,12 +1500,100 @@
         "RKLB"
       ],
       "portfolio_implication": "변경 없음. RKLB는 공식 근거·비교 분석 없이 편입하지 않고, TSLA-스페이스X 합병은 공식 공시 확인 시 재심사."
+    },
+    {
+      "post_id": "234974",
+      "analyzed_at": "2026-12-03T01:20:00+09:00",
+      "title": "나스닥의 반등과 함께 올라가는 채권 금리 | 12-02 미국 시황 정리",
+      "author": "T3chfeed_테크피드",
+      "summary": "12/1 시황: JOLTS 구인 증가·채용 감소, 10년물 5% 재돌파로 금리 인상 우려 지속. 엔비디아 우주용 서버(카이버 갤럭시), 팔란티어 FIS 5년 계약, 앱셀레라·템퍼스 소식, 젠슨 황 의회 청문회 입장문을 전한다. 작성자는 블룸에너지를 전량 매도해 현금을 확보했고 금요일 고용보고서를 변수로 본다.",
+      "relevance": "MEDIUM",
+      "claims": [
+        {
+          "kind": "FACT",
+          "text": "JOLTS 10월 구인 773.9만 건(예상 745만), 채용 536.5만명 감소",
+          "tickers": [],
+          "verification": "UNVERIFIED",
+          "evidence_url": null,
+          "evidence_note": "BLS 검색에서 해당 수치 확인 못함(다른 연도 수치만 검색됨).",
+          "due": null
+        },
+        {
+          "kind": "FACT",
+          "text": "엔비디아가 스페이스X와 공동 설계한 우주 데이터센터용 슈퍼컴퓨터 카이버 갤럭시를 GTC에서 공개",
+          "tickers": [
+            "NVDA"
+          ],
+          "verification": "PARTIAL",
+          "evidence_url": "https://nvidianews.nvidia.com/news/space-computing",
+          "evidence_note": "엔비디아가 2026-03 GTC에서 우주 컴퓨팅 플랫폼(Vera Rubin Space Module)을 발표한 것은 공식 보도자료로 확인. 카이버 갤럭시·스페이스X 공동설계·12월 GTC 워싱턴 발표는 검색에서 확인 못함.",
+          "due": null
+        },
+        {
+          "kind": "FACT",
+          "text": "팔란티어가 FIS와 5년 전사 계약 체결(Bain Capital 계열)",
+          "tickers": [
+            "PLTR"
+          ],
+          "verification": "UNVERIFIED",
+          "evidence_url": null,
+          "evidence_note": "Palantir/FIS 공식 보도자료를 검색으로 찾지 못함(FIS-Anthropic 제휴만 검색됨).",
+          "due": null
+        },
+        {
+          "kind": "FACT",
+          "text": "젠슨 황이 비공개 청문회에서 수출통제 준수·우회수출 부인 입장문 공개",
+          "tickers": [
+            "NVDA"
+          ],
+          "verification": "UNVERIFIED",
+          "evidence_url": null,
+          "evidence_note": "공식 자료 확인 못함.",
+          "due": null
+        },
+        {
+          "kind": "OPINION",
+          "text": "금요일 고용보고서가 2027년 금리 인상 압박 완화 여부의 관건",
+          "tickers": [],
+          "verification": "NOT_APPLICABLE",
+          "evidence_url": null,
+          "evidence_note": null,
+          "due": null
+        },
+        {
+          "kind": "PREDICTION",
+          "text": "ABCL635 12주차·연장 임상 데이터 2027년 초 공개",
+          "tickers": [
+            "ABCL"
+          ],
+          "verification": "NOT_APPLICABLE",
+          "evidence_url": null,
+          "evidence_note": null,
+          "due": "2027-06-30"
+        }
+      ],
+      "thesis_impacts": [
+        {
+          "ticker": "PLTR",
+          "direction": "NEUTRAL",
+          "magnitude": "LOW",
+          "rationale": "FIS 계약은 미확인 단일 보도이며 규모 미공개. 판단 변경 근거 아님."
+        },
+        {
+          "ticker": "NVDA",
+          "direction": "NEUTRAL",
+          "magnitude": "LOW",
+          "rationale": "청문회 리스크 장기화 가능성은 의견·미검증. 우주 컴퓨팅은 장기 옵션."
+        }
+      ],
+      "new_candidates": [],
+      "portfolio_implication": "변경 없음. 금리 5% 재돌파·12/9 FOMC·금요일 고용보고서 불확실성은 기존 분할 실행 권고로 이미 처리. 공식 근거 없는 단일 의견으로 비중을 바꾸지 않는다."
     }
   ],
   "new_candidates": [
-    "GOOG",
     "NET",
     "CRWD",
+    "GOOG",
     "IREN",
     "RKLB"
   ],

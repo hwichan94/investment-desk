@@ -24,6 +24,18 @@
     },
     {
       "form": "8-K",
+      "filed": "2026-12-04",
+      "report_date": "2026-12-01",
+      "accession": "0001104659-26-134848",
+      "path": "data/market/docs/AMZN/2026-12-04-8-K-0001104659-26-134848.txt",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_ex99-1.htm",
+        "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_ex99-2.htm"
+      ],
+      "chars": 21190
+    },
+    {
+      "form": "8-K",
       "filed": "2026-10-29",
       "report_date": "2026-10-29",
       "accession": "0001018724-26-000038",
@@ -45,18 +57,6 @@
       "filed": "2026-09-09",
       "accession": "0001018724-26-000036",
       "path": null
-    },
-    {
-      "form": "8-K",
-      "filed": "2026-07-30",
-      "report_date": "2026-07-30",
-      "accession": "0001018724-26-000024",
-      "path": "data/market/docs/AMZN/2026-07-30-8-K-0001018724-26-000024.txt",
-      "sources": [
-        "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000024/amzn-20260630xex991.htm",
-        "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000024/amzn-20260630xex992.htm"
-      ],
-      "chars": 40343
     }
   ],
   "ANET": [

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-05T11:56:29.986160+09:00",
+  "generated_at": "2026-12-05T20:58:36.516409+09:00",
   "as_of": "2026-12-04",
   "regime": "NEUTRAL",
   "score": 0,
@@ -29,10 +29,10 @@
     },
     "dollar": {
       "as_of": "2026-12-04",
-      "price": 104.898003,
-      "sma_20": 103.698901,
-      "sma_50": 102.61436,
-      "return_20d": 0.032969,
+      "price": 104.900002,
+      "sma_20": 103.699001,
+      "sma_50": 102.6144,
+      "return_20d": 0.032989,
       "reason": "Dollar index rising over 20 sessions (+3.3%)"
     },
     "qqq": {

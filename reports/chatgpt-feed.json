@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-06T05:31:20.431796+09:00",
+  "generated_at": "2026-12-06T11:23:05.533790+09:00",
   "horizon_hours": 72,
   "portfolio": {
     "as_of": "2026-12-03",
@@ -730,7 +730,7 @@
     ]
   },
   "technical_context": {
-    "generated_at": "2026-12-06T05:31:13.807551+09:00",
+    "generated_at": "2026-12-06T11:22:58.664474+09:00",
     "key_signals": [
       "NVDA | Relative Momentum WEAK | 50/200MA 하단 | QQQ 대비 상대강도 하락",
       "ORCL | Relative Momentum WEAK | 50/200MA 하단 | QQQ 대비 상대강도 하락 | 대량 거래 하락",

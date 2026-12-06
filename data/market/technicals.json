@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-06T20:55:27.964316+09:00",
+  "generated_at": "2026-12-07T05:32:31.333392+09:00",
   "benchmark": "QQQ",
   "securities": {
     "AMZN": {
@@ -219,7 +219,7 @@
       "rsi_14": 44.774979,
       "sma_20": 282.616501,
       "sma_50": 308.454599,
-      "sma_200": 333.308811,
+      "sma_200": 333.30881,
       "above_sma_20": false,
       "above_sma_50": false,
       "above_sma_200": false,
@@ -399,7 +399,7 @@
       "rsi_14": 47.169755,
       "sma_20": 191.098605,
       "sma_50": 212.957543,
-      "sma_200": 269.628666,
+      "sma_200": 269.628665,
       "above_sma_20": true,
       "above_sma_50": false,
       "above_sma_200": false,

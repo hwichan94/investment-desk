@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T11:35:25.412783+09:00",
+  "fetched_at": "2026-12-07T22:26:37.836471+09:00",
   "filings": {
     "AMZN": [
       {
@@ -1468,6 +1468,14 @@
     "TSLA": [
       {
         "form": "8-K",
+        "filed": "2026-12-07",
+        "report_date": "2026-12-07",
+        "cik": "0001318605",
+        "accession": "0001628280-26-077532",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm"
+      },
+      {
+        "form": "8-K",
         "filed": "2026-12-04",
         "report_date": "2026-12-03",
         "cik": "0001318605",
@@ -1577,14 +1585,6 @@
         "cik": "0001318605",
         "accession": "0001628280-26-000016",
         "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026000016/tsla-20260102.htm"
-      },
-      {
-        "form": "8-K",
-        "filed": "2025-11-07",
-        "report_date": "2025-11-06",
-        "cik": "0001318605",
-        "accession": "0001104659-25-108507",
-        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465925108507/tm2530590d1_8k.htm"
       }
     ],
     "VRT": [

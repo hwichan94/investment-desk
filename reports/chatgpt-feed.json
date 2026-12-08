@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-08T13:25:39.997322+09:00",
+  "generated_at": "2026-12-09T03:27:20.662500+09:00",
   "horizon_hours": 72,
   "portfolio": {
     "as_of": "2026-12-03",
     "confirmed_at": "2026-12-03",
     "currency": "USD",
-    "total_portfolio_value": 26612.7,
-    "equity_value": 26612.7,
-    "investable_total": 26612.7,
+    "total_portfolio_value": 26634.91,
+    "equity_value": 26634.91,
+    "investable_total": 26634.91,
     "cash_available_for_investing": 0.0,
     "cash_reserved_for_debt": 0.0,
     "reserved_cash_included_in_total": true,
@@ -18,8 +18,8 @@
         "ticker": "TSLA",
         "shares": 23.0,
         "average_cost": 419.799565,
-        "current_value": 8466.76,
-        "current_weight": 0.31814735,
+        "current_value": 8232.62,
+        "current_weight": 0.30909134,
         "category": "AI / Robotics",
         "themes": [
           "Autonomy",
@@ -31,8 +31,8 @@
         "ticker": "PLTR",
         "shares": 45.0,
         "average_cost": 160.890222,
-        "current_value": 7990.2,
-        "current_weight": 0.30024011,
+        "current_value": 8266.725,
+        "current_weight": 0.3103718,
         "category": "AI Software",
         "themes": [
           "AI Applications",
@@ -44,8 +44,8 @@
         "ticker": "AVGO",
         "shares": 12.0,
         "average_cost": 378.243333,
-        "current_value": 3722.64,
-        "current_weight": 0.13988209,
+        "current_value": 3686.94,
+        "current_weight": 0.1384251,
         "category": "Semiconductors / Networking",
         "themes": [
           "AI CAPEX",
@@ -57,8 +57,8 @@
         "ticker": "CCJ",
         "shares": 21.0,
         "average_cost": 96.7914,
-        "current_value": 1365.63,
-        "current_weight": 0.05131497,
+        "current_value": 1366.68,
+        "current_weight": 0.05131161,
         "category": "Nuclear Energy",
         "themes": [
           "Nuclear Renaissance",
@@ -70,8 +70,8 @@
         "ticker": "INTC",
         "shares": 11.0,
         "average_cost": 137.33,
-        "current_value": 612.04,
-        "current_weight": 0.02299804,
+        "current_value": 601.205,
+        "current_weight": 0.02257207,
         "category": "Semiconductors",
         "themes": [
           "AI Compute",
@@ -83,8 +83,8 @@
         "ticker": "VRT",
         "shares": 4.0,
         "average_cost": 290.98,
-        "current_value": 699.08,
-        "current_weight": 0.02626866,
+        "current_value": 702.72,
+        "current_weight": 0.02638342,
         "category": "Data Center Infrastructure",
         "themes": [
           "AI CAPEX",
@@ -97,8 +97,8 @@
         "ticker": "NVDA",
         "shares": 17.0,
         "average_cost": 191.896471,
-        "current_value": 2224.79,
-        "current_weight": 0.08359881,
+        "current_value": 2216.97,
+        "current_weight": 0.0832355,
         "category": "Semiconductors / AI Compute",
         "themes": [
           "AI CAPEX",
@@ -110,8 +110,8 @@
         "ticker": "AMZN",
         "shares": 6.0,
         "average_cost": 251.173333,
-        "current_value": 1531.56,
-        "current_weight": 0.05754997,
+        "current_value": 1561.05,
+        "current_weight": 0.05860917,
         "category": "Cloud / E-commerce",
         "themes": [
           "AWS",
@@ -128,13 +128,13 @@
     "objective": "maximize expected return within acceptable loss and concentration constraints",
     "cash_target": 0.05,
     "portfolio_score": {
-      "total": 70.7,
+      "total": 71.3,
       "components": {
-        "quality": 68.9,
-        "thesis": 89.8,
-        "concentration": 96.3,
+        "quality": 69.1,
+        "thesis": 90.1,
+        "concentration": 96.1,
         "cash": 0.0,
-        "alignment": 55.9
+        "alignment": 58.8
       },
       "notes": [
         "상위 2종목 합 62%"
@@ -152,29 +152,30 @@
       "notes": []
     },
     "alerts": [
+      "AMZN 축소를 차단했습니다: 펀더멘털·추정치 수정·상대 모멘텀이 모두 개선 중입니다.",
       "투자 가능 현금 0.0%가 최소 5%보다 낮습니다."
     ],
     "target_errors": [],
     "funding": {
-      "cash_target_amount": 1330.64,
+      "cash_target_amount": 1331.75,
       "cash_available_for_buys_after_target": 0.0,
-      "desired_buy_amount": 1955.8,
-      "recommended_buy_amount": 1955.8,
-      "planned_sell_proceeds": 3440.92,
+      "desired_buy_amount": 1684.52,
+      "recommended_buy_amount": 1684.52,
+      "planned_sell_proceeds": 2725.47,
       "cash_first_allocations": {},
-      "sales_funded_buy_amount": 1955.8,
+      "sales_funded_buy_amount": 1684.52,
       "funding_shortfall": 0.0,
       "cash_is_not_an_automatic_buy_signal": true
     },
     "actions": [
       {
         "ticker": "TSLA",
-        "current_weight": 0.31814735,
+        "current_weight": 0.30909134,
         "target_weight": 0.24,
-        "change_weight": -0.07814735,
+        "change_weight": -0.06909134,
         "action": "축소",
         "urgency": "높음",
-        "estimated_amount": -2079.71,
+        "estimated_amount": -1840.24,
         "fundamentals": "STABLE",
         "estimate_revisions": "UNKNOWN",
         "expectations_gap": "UNKNOWN",
@@ -192,14 +193,14 @@
         "winner_protection_blocked": false,
         "winner_protection_source": null,
         "asymmetric_starter": false,
-        "technical_signal": "TSLA | Relative Momentum NEUTRAL | 50/200MA 하단 | 대량 거래 하락",
+        "technical_signal": "TSLA | Relative Momentum NEUTRAL | 50/200MA 하단 | QQQ 대비 상대강도 하락",
         "timing_note": null,
         "key_technicals": {
-          "as_of": "2026-12-07",
+          "as_of": "2026-12-08",
           "above_sma_50": false,
           "above_sma_200": false,
-          "relative_volume_20": 2.293608,
-          "relative_strength_qqq_trend": "FLAT",
+          "relative_volume_20": 0.70685,
+          "relative_strength_qqq_trend": "FALLING",
           "relative_momentum": "NEUTRAL"
         },
         "winner_protection_override_reason": null,
@@ -216,7 +217,7 @@
         "change_weight": 0.05,
         "action": "현금 조정",
         "urgency": "중간",
-        "estimated_amount": 1330.64,
+        "estimated_amount": 1331.75,
         "fundamentals": "NOT_APPLICABLE",
         "estimate_revisions": "NOT_APPLICABLE",
         "expectations_gap": "NOT_APPLICABLE",
@@ -239,12 +240,12 @@
       },
       {
         "ticker": "VRT",
-        "current_weight": 0.02626866,
+        "current_weight": 0.02638342,
         "target_weight": 0.07,
-        "change_weight": 0.04373134,
+        "change_weight": 0.04361658,
         "action": "추가매수",
         "urgency": "중간",
-        "estimated_amount": 1163.81,
+        "estimated_amount": 1161.72,
         "fundamentals": "STRENGTHENING",
         "estimate_revisions": "UNKNOWN",
         "expectations_gap": "UNKNOWN",
@@ -265,10 +266,10 @@
         "technical_signal": "VRT | Relative Momentum WEAK | 50/200MA 하단 | QQQ 대비 상대강도 하락",
         "timing_note": "Relative Momentum WEAK: 추격매수 금지, 분할·반전 확인",
         "key_technicals": {
-          "as_of": "2026-12-07",
+          "as_of": "2026-12-08",
           "above_sma_50": false,
           "above_sma_200": false,
-          "relative_volume_20": 1.178161,
+          "relative_volume_20": 0.379236,
           "relative_strength_qqq_trend": "FALLING",
           "relative_momentum": "WEAK"
         },
@@ -281,12 +282,12 @@
       },
       {
         "ticker": "NVDA",
-        "current_weight": 0.08359881,
+        "current_weight": 0.0832355,
         "target_weight": 0.05,
-        "change_weight": -0.03359881,
+        "change_weight": -0.0332355,
         "action": "축소",
         "urgency": "중간",
-        "estimated_amount": -894.15,
+        "estimated_amount": -885.22,
         "fundamentals": "STRENGTHENING",
         "estimate_revisions": "UNKNOWN",
         "expectations_gap": "UNKNOWN",
@@ -307,10 +308,10 @@
         "technical_signal": "NVDA | Relative Momentum WEAK | 50/200MA 하단 | QQQ 대비 상대강도 하락",
         "timing_note": null,
         "key_technicals": {
-          "as_of": "2026-12-07",
+          "as_of": "2026-12-08",
           "above_sma_50": false,
           "above_sma_200": false,
-          "relative_volume_20": 0.862595,
+          "relative_volume_20": 0.36852,
           "relative_strength_qqq_trend": "FALLING",
           "relative_momentum": "WEAK"
         },
@@ -323,38 +324,38 @@
       },
       {
         "ticker": "PLTR",
-        "current_weight": 0.30024011,
+        "current_weight": 0.3103718,
         "target_weight": 0.33,
-        "change_weight": 0.02975989,
+        "change_weight": 0.0196282,
         "action": "소폭 조정 검토",
         "urgency": "낮음",
-        "estimated_amount": 791.99,
+        "estimated_amount": 522.8,
         "fundamentals": "STRENGTHENING",
         "estimate_revisions": "UNKNOWN",
         "expectations_gap": "UNKNOWN",
-        "relative_momentum": "NEUTRAL",
+        "relative_momentum": "STRONG",
         "position_and_correlation_risk": {
           "risk_control": 55.0,
           "portfolio_fit": 85.0
         },
-        "regime_alignment": "NEGATIVE",
+        "regime_alignment": "NEUTRAL",
         "asymmetry": "UNKNOWN",
         "core_floor_weight": 0.3,
         "tactical_weight": 0.03,
         "trim_source": null,
-        "winner_protection_active": false,
+        "winner_protection_active": true,
         "winner_protection_blocked": false,
-        "winner_protection_source": null,
+        "winner_protection_source": "TECHNICAL_CONFIRMATION",
         "asymmetric_starter": false,
-        "technical_signal": "PLTR | Relative Momentum NEUTRAL | QQQ 대비 상대강도 상승",
+        "technical_signal": "PLTR — Winner Protection ON | Relative Momentum STRONG | 50/200MA 상단 | QQQ 대비 상대강도 상승 → RSI 과열만으로 축소 금지",
         "timing_note": null,
         "key_technicals": {
-          "as_of": "2026-12-07",
-          "above_sma_50": false,
+          "as_of": "2026-12-08",
+          "above_sma_50": true,
           "above_sma_200": true,
-          "relative_volume_20": 0.681701,
+          "relative_volume_20": 0.477662,
           "relative_strength_qqq_trend": "RISING",
-          "relative_momentum": "NEUTRAL"
+          "relative_momentum": "STRONG"
         },
         "winner_protection_override_reason": null,
         "invalidation_signals": [
@@ -365,38 +366,38 @@
       },
       {
         "ticker": "AMZN",
-        "current_weight": 0.05754997,
+        "current_weight": 0.05860917,
         "target_weight": 0.04,
-        "change_weight": -0.01754997,
-        "action": "소폭 조정 검토",
-        "urgency": "낮음",
-        "estimated_amount": -467.05,
+        "change_weight": -0.01860917,
+        "action": "유지",
+        "urgency": "없음",
+        "estimated_amount": 0.0,
         "fundamentals": "STRENGTHENING",
         "estimate_revisions": "UNKNOWN",
         "expectations_gap": "UNKNOWN",
-        "relative_momentum": "NEUTRAL",
+        "relative_momentum": "STRONG",
         "position_and_correlation_risk": {
           "risk_control": 70.0,
           "portfolio_fit": 80.0
         },
-        "regime_alignment": "NEGATIVE",
+        "regime_alignment": "NEUTRAL",
         "asymmetry": "UNKNOWN",
         "core_floor_weight": null,
         "tactical_weight": null,
         "trim_source": "UNSPECIFIED",
-        "winner_protection_active": false,
-        "winner_protection_blocked": false,
-        "winner_protection_source": null,
+        "winner_protection_active": true,
+        "winner_protection_blocked": true,
+        "winner_protection_source": "TECHNICAL_CONFIRMATION",
         "asymmetric_starter": false,
-        "technical_signal": "AMZN | Relative Momentum NEUTRAL | QQQ 대비 상대강도 상승",
+        "technical_signal": "AMZN — Winner Protection ON | Relative Momentum STRONG | 50/200MA 상단 | QQQ 대비 상대강도 상승 → RSI 과열만으로 축소 금지",
         "timing_note": null,
         "key_technicals": {
-          "as_of": "2026-12-07",
-          "above_sma_50": false,
+          "as_of": "2026-12-08",
+          "above_sma_50": true,
           "above_sma_200": true,
-          "relative_volume_20": 0.668261,
+          "relative_volume_20": 0.346368,
           "relative_strength_qqq_trend": "RISING",
-          "relative_momentum": "NEUTRAL"
+          "relative_momentum": "STRONG"
         },
         "winner_protection_override_reason": null,
         "invalidation_signals": [
@@ -407,9 +408,9 @@
       },
       {
         "ticker": "CCJ",
-        "current_weight": 0.05131497,
+        "current_weight": 0.05131161,
         "target_weight": 0.06,
-        "change_weight": 0.00868503,
+        "change_weight": 0.00868839,
         "action": "유지",
         "urgency": "없음",
         "estimated_amount": 0.0,
@@ -433,10 +434,10 @@
         "technical_signal": "CCJ | Relative Momentum NEUTRAL | 50/200MA 하단",
         "timing_note": null,
         "key_technicals": {
-          "as_of": "2026-12-07",
+          "as_of": "2026-12-08",
           "above_sma_50": false,
           "above_sma_200": false,
-          "relative_volume_20": 0.601436,
+          "relative_volume_20": 0.213246,
           "relative_strength_qqq_trend": "FLAT",
           "relative_momentum": "NEUTRAL"
         },
@@ -449,16 +450,16 @@
       },
       {
         "ticker": "INTC",
-        "current_weight": 0.02299804,
+        "current_weight": 0.02257207,
         "target_weight": 0.02,
-        "change_weight": -0.00299804,
+        "change_weight": -0.00257207,
         "action": "유지",
         "urgency": "없음",
         "estimated_amount": 0.0,
         "fundamentals": "EMERGING",
         "estimate_revisions": "UNKNOWN",
         "expectations_gap": "UNKNOWN",
-        "relative_momentum": "NEUTRAL",
+        "relative_momentum": "WEAK",
         "position_and_correlation_risk": {
           "risk_control": 35.0,
           "portfolio_fit": 60.0
@@ -472,15 +473,15 @@
         "winner_protection_blocked": false,
         "winner_protection_source": null,
         "asymmetric_starter": false,
-        "technical_signal": "INTC | Relative Momentum NEUTRAL | 50/200MA 하단",
+        "technical_signal": "INTC | Relative Momentum WEAK | 50/200MA 하단 | QQQ 대비 상대강도 하락",
         "timing_note": null,
         "key_technicals": {
-          "as_of": "2026-12-07",
+          "as_of": "2026-12-08",
           "above_sma_50": false,
           "above_sma_200": false,
-          "relative_volume_20": 0.713117,
-          "relative_strength_qqq_trend": "FLAT",
-          "relative_momentum": "NEUTRAL"
+          "relative_volume_20": 0.342616,
+          "relative_strength_qqq_trend": "FALLING",
+          "relative_momentum": "WEAK"
         },
         "winner_protection_override_reason": null,
         "invalidation_signals": [
@@ -491,9 +492,9 @@
       },
       {
         "ticker": "AVGO",
-        "current_weight": 0.13988209,
+        "current_weight": 0.1384251,
         "target_weight": 0.14,
-        "change_weight": 0.00011791,
+        "change_weight": 0.0015749,
         "action": "유지",
         "urgency": "없음",
         "estimated_amount": 0.0,
@@ -517,10 +518,10 @@
         "technical_signal": "AVGO | Relative Momentum NEUTRAL | 50/200MA 하단",
         "timing_note": null,
         "key_technicals": {
-          "as_of": "2026-12-07",
+          "as_of": "2026-12-08",
           "above_sma_50": false,
           "above_sma_200": false,
-          "relative_volume_20": 0.723922,
+          "relative_volume_20": 0.262189,
           "relative_strength_qqq_trend": "FLAT",
           "relative_momentum": "NEUTRAL"
         },
@@ -559,10 +560,10 @@
         "technical_signal": "AXON | Relative Momentum NEUTRAL | QQQ 대비 상대강도 상승",
         "timing_note": null,
         "key_technicals": {
-          "as_of": "2026-12-07",
+          "as_of": "2026-12-08",
           "above_sma_50": true,
           "above_sma_200": false,
-          "relative_volume_20": 0.743862,
+          "relative_volume_20": 0.503141,
           "relative_strength_qqq_trend": "RISING",
           "relative_momentum": "NEUTRAL"
         },
@@ -601,10 +602,10 @@
         "technical_signal": "CRWV | Relative Momentum WEAK | 50/200MA 하단 | QQQ 대비 상대강도 하락",
         "timing_note": null,
         "key_technicals": {
-          "as_of": "2026-12-07",
+          "as_of": "2026-12-08",
           "above_sma_50": false,
           "above_sma_200": false,
-          "relative_volume_20": 0.824326,
+          "relative_volume_20": 0.350654,
           "relative_strength_qqq_trend": "FALLING",
           "relative_momentum": "WEAK"
         },
@@ -643,10 +644,10 @@
         "technical_signal": "ETN | Relative Momentum WEAK | 50/200MA 하단 | QQQ 대비 상대강도 하락",
         "timing_note": null,
         "key_technicals": {
-          "as_of": "2026-12-07",
+          "as_of": "2026-12-08",
           "above_sma_50": false,
           "above_sma_200": false,
-          "relative_volume_20": 1.003364,
+          "relative_volume_20": 0.453158,
           "relative_strength_qqq_trend": "FALLING",
           "relative_momentum": "WEAK"
         },
@@ -682,13 +683,13 @@
         "winner_protection_blocked": false,
         "winner_protection_source": null,
         "asymmetric_starter": false,
-        "technical_signal": "ORCL | Relative Momentum WEAK | 50/200MA 하단 | QQQ 대비 상대강도 하락 | 대량 거래 하락",
+        "technical_signal": "ORCL | Relative Momentum WEAK | 50/200MA 하단 | QQQ 대비 상대강도 하락",
         "timing_note": null,
         "key_technicals": {
-          "as_of": "2026-12-07",
+          "as_of": "2026-12-08",
           "above_sma_50": false,
           "above_sma_200": false,
-          "relative_volume_20": 1.283411,
+          "relative_volume_20": 0.601091,
           "relative_strength_qqq_trend": "FALLING",
           "relative_momentum": "WEAK"
         },
@@ -730,11 +731,11 @@
     ]
   },
   "technical_context": {
-    "generated_at": "2026-12-08T13:25:32.924141+09:00",
+    "generated_at": "2026-12-09T03:27:09.716640+09:00",
     "key_signals": [
-      "CRWV | Relative Momentum WEAK | 50/200MA 하단 | QQQ 대비 상대강도 하락",
-      "ETN | Relative Momentum WEAK | 50/200MA 하단 | QQQ 대비 상대강도 하락",
-      "NVDA | Relative Momentum WEAK | 50/200MA 하단 | QQQ 대비 상대강도 하락"
+      "AMZN — Winner Protection ON | Relative Momentum STRONG | 50/200MA 상단 | QQQ 대비 상대강도 상승 → RSI 과열만으로 축소 금지",
+      "PLTR — Winner Protection ON | Relative Momentum STRONG | 50/200MA 상단 | QQQ 대비 상대강도 상승 → RSI 과열만으로 축소 금지",
+      "CRWV | Relative Momentum WEAK | 50/200MA 하단 | QQQ 대비 상대강도 하락"
     ],
     "regime": {
       "state": "RISK_OFF",
@@ -747,66 +748,7 @@
       "core_auto_sell": false
     }
   },
-  "recent_analyses": [
-    {
-      "post_id": "236008",
-      "analyzed_at": "2026-12-05T21:05:00+09:00",
-      "title": "비트코인 상황",
-      "author": "T3chfeed_테크피드",
-      "summary": "양자컴퓨터가 비트코인 암호를 깨는 시점에 대한 전망을 정리한 글. IonQ 2028, Google 2029, 예측시장 2027년 말까지 10.5% 등을 인용하고, BIP-360 초안이 2027년 1월 나올 것으로 본다. 필자는 개인지갑(렛저) 보유자로서 소프트포크 합의를 기다리면 된다고 보며 소액 이전 방법을 추후 안내하겠다고 한다. 보유·후보 종목과 직접 관련 없음.",
-      "relevance": "LOW",
-      "claims": [
-        {
-          "kind": "FACT",
-          "text": "BIP-360 초안이 2027년 1월 나올 것으로 보임",
-          "tickers": [],
-          "verification": "PARTIAL",
-          "evidence_url": "https://cryptoslate.com/bitcoins-quantum-migration-plan-forces-the-community-to-choose-between-frozen-and-stolen-coins/",
-          "evidence_note": "WebSearch: BIP-360은 이미 BIP 저장소에 병합돼 있고 활성화 일정은 없음(뉴스 2차 출처). 글의 '2027년 1월 초안'과 시점 표현이 다름.",
-          "due": null
-        },
-        {
-          "kind": "FACT",
-          "text": "Justin Drake가 양자 위협 전망을 2032→2029로 수정(12/2 인터뷰)",
-          "tickers": [],
-          "verification": "UNVERIFIED",
-          "evidence_url": null,
-          "evidence_note": "검색에서 Drake의 2029 발언 원문을 찾지 못함(2029는 이더리움 L1 업그레이드 목표로만 확인).",
-          "due": null
-        },
-        {
-          "kind": "FACT",
-          "text": "폴리마켓: 2027년 말까지 양자컴퓨터의 비트코인 파괴 확률 10.5%",
-          "tickers": [],
-          "verification": "UNVERIFIED",
-          "evidence_url": null,
-          "evidence_note": "예측시장 수치 원문 미확인.",
-          "due": null
-        },
-        {
-          "kind": "PREDICTION",
-          "text": "IonQ 2028, Google 2029 등 양자컴퓨터 위협 시점",
-          "tickers": [],
-          "verification": "NOT_APPLICABLE",
-          "evidence_url": null,
-          "evidence_note": "독립 연구자 다수는 2029 CRQC 도달에 회의적이라는 2차 보도.",
-          "due": "2029-12-31"
-        },
-        {
-          "kind": "OPINION",
-          "text": "첫 소프트포크는 비교적 무난히 합의될 것",
-          "tickers": [],
-          "verification": "NOT_APPLICABLE",
-          "evidence_url": null,
-          "evidence_note": null,
-          "due": null
-        }
-      ],
-      "thesis_impacts": [],
-      "new_candidates": [],
-      "portfolio_implication": "변경 없음. 보유(TSLA·PLTR·AVGO·CCJ·INTC·VRT·NVDA·AMZN) 및 후보와 무관한 비트코인 양자 보안 글."
-    }
-  ],
+  "recent_analyses": [],
   "new_candidates": [],
   "report_paths": {
     "analyst_latest": "reports/analyst-latest.md",

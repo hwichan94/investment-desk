@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-12-03",
-  "confirmed_at": "2026-12-03",
+  "as_of": "2026-12-09",
+  "confirmed_at": "2026-12-09",
   "currency": "USD",
   "cash_available_for_investing": 0,
   "cash_reserved_for_debt": 0,
   "positions": [
     {
       "ticker": "TSLA",
-      "shares": 23,
-      "average_cost": 419.799565,
+      "shares": 25,
+      "average_cost": 414.9796,
       "market_value": null,
       "thesis": "",
       "category": "AI / Robotics",
@@ -58,36 +58,9 @@
       "core_position": false
     },
     {
-      "ticker": "INTC",
-      "shares": 11,
-      "average_cost": 137.33,
-      "market_value": null,
-      "thesis": "",
-      "category": "Semiconductors",
-      "themes": [
-        "AI Compute",
-        "Foundry"
-      ],
-      "core_position": false
-    },
-    {
-      "ticker": "VRT",
-      "shares": 4,
-      "average_cost": 290.98,
-      "market_value": null,
-      "thesis": "",
-      "category": "Data Center Infrastructure",
-      "themes": [
-        "AI CAPEX",
-        "Data Center Power",
-        "Cooling"
-      ],
-      "core_position": false
-    },
-    {
       "ticker": "NVDA",
-      "shares": 17,
-      "average_cost": 191.896471,
+      "shares": 22,
+      "average_cost": 177.905,
       "market_value": null,
       "thesis": "",
       "category": "Semiconductors / AI Compute",

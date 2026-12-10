@@ -576,5 +576,48 @@
         }
       ]
     }
+  },
+  {
+    "detected_at": "2026-12-10T18:38:56.529393+09:00",
+    "filings": {
+      "AVGO": [
+        {
+          "form": "8-K",
+          "filed": "2026-12-09",
+          "report_date": "2026-12-09",
+          "cik": "0001730168",
+          "accession": "0001730168-26-000089",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm"
+        }
+      ],
+      "CRWV": [
+        {
+          "form": "8-K",
+          "filed": "2026-12-09",
+          "report_date": "2026-12-07",
+          "cik": "0001769628",
+          "accession": "0001769628-26-000490",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/crwv-20261207.htm"
+        }
+      ],
+      "NVDA": [
+        {
+          "form": "10-Q",
+          "filed": "2026-12-09",
+          "report_date": "2026-10-25",
+          "cik": "0001045810",
+          "accession": "0001045810-26-000101",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+        },
+        {
+          "form": "8-K",
+          "filed": "2026-12-09",
+          "report_date": "2026-12-07",
+          "cik": "0001045810",
+          "accession": "0001045810-26-000100",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm"
+        }
+      ]
+    }
   }
 ]

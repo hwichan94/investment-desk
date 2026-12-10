@@ -147,6 +147,17 @@
     },
     {
       "form": "8-K",
+      "filed": "2026-12-09",
+      "report_date": "2026-12-09",
+      "accession": "0001730168-26-000089",
+      "path": "data/market/docs/AVGO/2026-12-09-8-K-0001730168-26-000089.txt",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
+      ],
+      "chars": 24272
+    },
+    {
+      "form": "8-K",
       "filed": "2026-10-27",
       "accession": "0001193125-26-434271",
       "path": null
@@ -167,18 +178,6 @@
       "filed": "2026-07-06",
       "accession": "0001193125-26-295589",
       "path": null
-    },
-    {
-      "form": "8-K",
-      "filed": "2026-06-18",
-      "report_date": "2026-06-17",
-      "accession": "0001193125-26-275077",
-      "path": "data/market/docs/AVGO/2026-06-18-8-K-0001193125-26-275077.txt",
-      "sources": [
-        "https://www.sec.gov/Archives/edgar/data/1730168/000119312526275077/d149683dex991.htm",
-        "https://www.sec.gov/Archives/edgar/data/1730168/000119312526275077/d149683dex992.htm"
-      ],
-      "chars": 16590
     }
   ],
   "AXON": [
@@ -317,6 +316,12 @@
     },
     {
       "form": "8-K",
+      "filed": "2026-12-09",
+      "accession": "0001769628-26-000490",
+      "path": null
+    },
+    {
+      "form": "8-K",
       "filed": "2026-11-10",
       "accession": "0001769628-26-000461",
       "path": null
@@ -342,12 +347,6 @@
         "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000429/ex9911.htm"
       ],
       "chars": 8850
-    },
-    {
-      "form": "8-K",
-      "filed": "2026-08-11",
-      "accession": "0001769628-26-000362",
-      "path": null
     }
   ],
   "ETN": [
@@ -557,6 +556,17 @@
   "NVDA": [
     {
       "form": "10-Q",
+      "filed": "2026-12-09",
+      "report_date": "2026-10-25",
+      "accession": "0001045810-26-000101",
+      "path": "data/market/docs/NVDA/2026-12-09-10-Q-0001045810-26-000101.txt",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+      ],
+      "chars": 234982
+    },
+    {
+      "form": "10-Q",
       "filed": "2026-08-26",
       "report_date": "2026-07-26",
       "accession": "0001045810-26-000075",
@@ -567,15 +577,10 @@
       "chars": 148087
     },
     {
-      "form": "10-Q",
-      "filed": "2026-05-20",
-      "report_date": "2026-04-26",
-      "accession": "0001045810-26-000052",
-      "path": "data/market/docs/NVDA/2026-05-20-10-Q-0001045810-26-000052.txt",
-      "sources": [
-        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm"
-      ],
-      "chars": 136268
+      "form": "8-K",
+      "filed": "2026-12-09",
+      "accession": "0001045810-26-000100",
+      "path": null
     },
     {
       "form": "8-K",
@@ -593,12 +598,6 @@
       "form": "8-K",
       "filed": "2026-11-12",
       "accession": "0001045810-26-000082",
-      "path": null
-    },
-    {
-      "form": "8-K",
-      "filed": "2026-09-03",
-      "accession": "0001045810-26-000078",
       "path": null
     }
   ],

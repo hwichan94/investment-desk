@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-10",
   "currency": "KRW",
   "strategy_start": "2025-01-01",
   "scope": "All four brokerage accounts; includes historical losses and withdrawals",
@@ -9,8 +9,8 @@
     {
       "broker": "나무증권",
       "external_deposits_krw": 33781180,
-      "external_withdrawals_krw": 20188691,
-      "net_contributions_krw": 13592489,
+      "external_withdrawals_krw": 20982285,
+      "net_contributions_krw": 12798895,
       "status": "reconciled_from_supplied_history",
       "annual_net_contributions_krw": {
         "2019": 80,
@@ -20,11 +20,12 @@
         "2023": 917,
         "2024": 170425,
         "2025": 7001000,
-        "2026": 2224771
+        "2026": 1431177
       },
       "notes": [
         "2020-08-24 withdrawal 3757000 verified; already included.",
-        "2024 same-day matching 200100 deposit/withdrawal included in both totals, with no net effect."
+        "2024 same-day matching 200100 deposit/withdrawal included in both totals, with no net effect.",
+        "2026-12-10 withdrawal 793594 KRW after FX conversion of INTC sale proceeds; user confirmed."
       ]
     },
     {
@@ -43,17 +44,18 @@
     },
     {
       "broker": "토스증권",
-      "external_deposits_krw": 17110564,
+      "external_deposits_krw": 17910564,
       "external_withdrawals_krw": 5154777,
-      "net_contributions_krw": 11955787,
+      "net_contributions_krw": 12755787,
       "status": "reconciled_from_supplied_history",
       "annual_net_contributions_krw": {
         "2021": -4266,
         "2025": -10000,
-        "2026": 11970053
+        "2026": 12770053
       },
       "notes": [
-        "No external USD deposits/withdrawals reported; event awards excluded from contributions."
+        "No external USD deposits/withdrawals reported; event awards excluded from contributions.",
+        "2026-12-09 deposit 800000 KRW as temporary funding for NVDA purchase; user confirmed."
       ]
     },
     {
@@ -72,9 +74,9 @@
       ]
     }
   ],
-  "net_contributions_krw": 38462979,
+  "net_contributions_krw": 38469385,
   "net_contributions_before_2025_krw": 4362452,
-  "net_contributions_since_2025_krw": 34100527,
+  "net_contributions_since_2025_krw": 34106933,
   "net_contributions_status": "working_estimate_due_to_kakao_exact_cash_flow_not_provided",
   "additional_domestic_holdings": [
     {
@@ -98,6 +100,7 @@
     "Use additional domestic holdings once, alongside USD portfolio; do not double count broker and consolidated holdings.",
     "Full-period performance requires actual total assets; strategy performance since 2025 requires opening assets at 2024-12-31; XIRR requires dated external cash flows. Exact lifetime result assumes no earlier unreported assets or flows.",
     "Possible matched inter-broker transfer on 2025-10-18 (2000000 KRW); net aggregate unaffected; gross totals not consolidated.",
-    "No account numbers or personal names stored."
+    "No account numbers or personal names stored.",
+    "2026-12-09/10 inter-broker funding bridge reconciled: Toss deposit KRW 800000 (2026-12-09), Namu withdrawal KRW 793594 (2026-12-10), net external contribution KRW 6406; user confirmed actual amounts."
   ]
 }

@@ -73,6 +73,9 @@ UNVERIFIED로 남기고 보고서에 이유를 적는다.
   Base Case로 검토한다.
 - `data/market/technicals.json`의 자동 Relative Momentum과 `regime.json`을 확인한다. 수동 lens가
   `UNKNOWN`일 때만 자동값을 사용하며 RSI 과매수만으로 WEAK/축소를 만들지 않는다.
+- `data/market/tradingview.json`의 TradingView 스냅샷도 함께 확인한다. 1일 Summary·RSI·이평선·피벗·뉴스를
+  Relative Momentum과 이벤트 반응 판단의 보조 근거로 쓰되, 같은 규칙이 적용된다(RSI·Summary만으로
+  WEAK/축소를 만들지 않는다). 스냅샷 기준일(`as_of`)이 1거래일보다 오래됐으면 보고서 데이터 상태에 밝힌다.
 - `RISK_OFF`는 신규 Starter, Tactical 크기와 매수 타이밍을 줄이는 신호다. 강한 Core를 자동 매도하지 않는다.
 - 실적·뉴스 이후 시장반응을 평가할 때 `desk.technicals.calculate_event_reaction`으로 당일/익일 수익률,
   QQQ 초과수익과 거래량 배수를 계산할 수 있다. 뉴스 방향과 결합하기 전에는 반응 분류를 임의 생성하지 않는다.
@@ -157,7 +160,8 @@ exit 3(STALE)이면 보유 수량·현금이 분석 도중 바뀐 것이다. 기
 
 검증이 통과하면 커밋한다. 메시지 예: `analyst: 3 posts, AVGO target 14%→15%`.
 푸시 충돌 시 `git pull --rebase` 후 재시도한다. `data/posts`, `data/status`, `data/market`은
-수집기 소유이므로 내용을 직접 고치지 않는다.
+수집기 소유이므로 내용을 직접 고치지 않는다. `data/market/tradingview.json`은 TradingView 브라우저 수집이
+쓰는 파일이다. 루틴은 읽만 하고 고치지 않는다.
 
 ## 하지 말 것
 

@@ -64,7 +64,8 @@ config/
 data/posts/<id>.json      수집된 Fanding 글
 data/analyses/<id>.json   Claude 분석 결과 (content_hash로 재분석 필요 여부 판단)
 data/status/              수집 상태·이력·글별 실패
-data/market/              quotes/technicals/regime/filings JSON, docs/ (SEC 원문 텍스트)
+data/market/              quotes/technicals/regime/filings JSON, docs/ (SEC 원문 텍스트),
+                          tradingview.json (보유종목 대상 TradingView 기술지표·뉴스 스냅샷, 브라우저 수집)
 reports/                  decision-latest.md, archive/
 docs/ROUTINE.md           클라우드 분석 루틴 작업 지침
 docs/decision-log.md      목표 비중·점수 변경 이력 (변경마다 한 항목)
@@ -131,3 +132,6 @@ python -m pytest
 - `reports/chatgpt-feed.json`에는 구조화 분석만 넣고 `data/posts/*`의 paid article 원문은 절대 넣지 않는다.
 - Technical/Regime은 Fundamental thesis를 대체하지 않는다. RSI 과매수만으로 약세·매도를 만들지 않고,
   `RISK_OFF`만으로 Core를 자동 축소하지 않는다. 관측 데이터가 부족하면 `UNKNOWN`을 유지한다.
+- TradingView 스냅샷(`data/market/tradingview.json`)도 같은 취급이다. Summary·RSI만으로 약세·매도를 만들지 않고,
+  스냅샷 기준일(`as_of`)이 오래됐으면 보고서에 기준일을 밝힌다. 이 파일은 브라우저 수집(사용자 Chrome 로그인
+  TradingView)이 쓰고, 수집기·루틴은 읽만 하고 고치지 않는다.

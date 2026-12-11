@@ -3,19 +3,15 @@
   "message": "",
   "discovered": 20,
   "created": [
-    "237409",
-    "237363",
-    "237330",
-    "237314",
-    "236993",
-    "237244"
+    "237430",
+    "237394"
   ],
   "updated": [],
-  "unchanged": 14,
+  "unchanged": 18,
   "locked": 0,
   "locked_ids": [],
   "failures": [],
-  "last_run_at": "2026-12-11T14:52:57.811942+09:00",
-  "last_success_at": "2026-12-11T14:52:57.811942+09:00",
+  "last_run_at": "2026-12-12T08:30:29.671156+09:00",
+  "last_success_at": "2026-12-12T08:30:29.671156+09:00",
   "consecutive_failures": 0
 }
